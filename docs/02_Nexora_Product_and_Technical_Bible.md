@@ -130,6 +130,14 @@ Autonomy modes are supervised, balanced, and autonomous, with **Balanced as the 
 | PDF inspection | PyMuPDF or equivalent | Deterministic PDF checks |
 | Local orchestration | Docker Compose | Local multi-service development |
 | Real time | WebSockets | Progress/task notifications; database remains authoritative |
+| Python tests | pytest | Python unit and integration tests |
+| Python lint/format | Ruff | Python linting and formatting |
+| Frontend tests | Vitest | TypeScript/React unit and component tests |
+| Browser E2E | Playwright | Critical browser-based user journeys |
+| Static security analysis | Semgrep | Static code-security and pattern checks |
+| Secret scanning | Gitleaks | Detect credentials and secrets in source/history |
+| Filesystem/container scanning | Trivy | Scan applicable filesystems, configurations, dependencies, and images |
+| Dependency vulnerability scanning | OSV-Scanner | Identify known vulnerabilities in dependency manifests/lockfiles |
 
 These are architectural defaults, not a requirement to introduce every technology immediately. Confirm concrete versions, hosting, queue topology, OAuth/session strategy, sandboxing, and provider choices with implementation evidence. Avoid Kubernetes, microservice sprawl, and enterprise infrastructure for MVP.
 
@@ -197,6 +205,8 @@ Long-running tasks are asynchronous. Durable task state lives in PostgreSQL; Red
 ## 14. Testing and completion standard
 
 Test domain logic, validation, database/service boundaries, API authorization, frontend workflows, and regression cases. Add E2E, security/dependency, and load/performance testing progressively. Review migrations for data preservation and recovery. Do not weaken tests just to get a green build. Report tests not run and why.
+
+Use pytest and Ruff for the Python service, Vitest for TypeScript/React unit and component tests, and Playwright for browser E2E tests. Use Semgrep for static security analysis, Gitleaks for secret scanning, Trivy for applicable filesystem/configuration/container scans, and OSV-Scanner for dependency vulnerability checks. Introduce each tool when its target code or artifact exists, run it locally and/or in CI as appropriate, and record exact results. These tools complement rather than replace manual review and application-specific security tests.
 
 A feature is not done because code was generated or a screen renders. It is done when the relevant vertical slice works end-to-end, acceptance criteria are met, tests/checks have run, security/authorization is covered where relevant, documentation is updated, and limitations are reported.
 

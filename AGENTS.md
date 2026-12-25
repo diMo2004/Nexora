@@ -17,41 +17,49 @@ and propose an explicit resolution.
 
 ## 2. Product principles
 
-1.  The structured master career profile is the source of truth. LaTeX
+1. The structured master career profile is the source of truth. LaTeX
     and PDF are rendering outputs, not the primary data store.
-2.  Accuracy and provenance take priority over convenience or keyword
+2. Accuracy and provenance take priority over convenience or keyword
     scores.
-3.  Preserve the candidate's original meaning and wording wherever
+3. Preserve the candidate's original meaning and wording wherever
     possible.
-4.  Users approve proposed profile and resume-content changes in batches
+4. Users approve proposed profile and resume-content changes in batches
     before they are committed.
-5.  Existing generated resumes are immutable snapshots. Updating the
+5. Existing generated resumes are immutable snapshots. Updating the
     master profile never silently changes an old resume.
-6.  Every meaningful operation should be observable, auditable, and
+6. Every meaningful operation should be observable, auditable, and
     recoverable.
-7.  Build a polished, usable product in vertical slices. Avoid
+7. Build a polished, usable product in vertical slices. Avoid
     speculative infrastructure and overengineering.
-8.  Do not introduce regressions. Existing behavior must continue to
+8. Do not introduce regressions. Existing behavior must continue to
     work when new features are added.
 
 ## 3. Architecture boundaries
 
 The initial proposed stack is:
 
--   Frontend: React, TypeScript, Vite, Tailwind CSS.
--   Application API: Node.js and Express.
--   AI/document service: Python and FastAPI.
--   Database: PostgreSQL; pgvector may be used where semantic retrieval
+- Frontend: React, TypeScript, Vite, Tailwind CSS.
+- Application API: Node.js and Express.
+- AI/document service: Python and FastAPI.
+- Database: PostgreSQL; pgvector may be used where semantic retrieval
     is justified.
--   Background processing: Redis-backed queue and worker processes.
+- Background processing: Redis-backed queue and worker processes.
     Celery is a proposed Python worker option; select and document the
     concrete queue topology before implementation.
--   Resume rendering: structured data + template engine (for example
+- Resume rendering: structured data + template engine (for example
     Jinja2) + LaTeX compilation using Tectonic or TeX Live.
--   PDF inspection: PyMuPDF or an equivalent deterministic PDF
+- PDF inspection: PyMuPDF or an equivalent deterministic PDF
     inspection tool.
--   File storage: private S3-compatible object storage.
--   Local orchestration: Docker Compose.
+- File storage: private S3-compatible object storage.
+- Local orchestration: Docker Compose.
+- Python testing and quality: pytest for unit/integration tests; Ruff for
+    Python linting and formatting.
+- Frontend testing: Vitest for TypeScript/React unit and component tests;
+    Playwright for browser-based end-to-end tests.
+- Static analysis and security tooling: Semgrep for code security analysis;
+    Gitleaks for secret detection; Trivy for filesystem, dependency,
+    configuration, and container-image scanning; OSV-Scanner for known
+    open-source dependency vulnerabilities.
 
 These are architectural defaults, not permission to add every technology
 immediately. Keep the system modular, but prefer the simplest
@@ -61,21 +69,21 @@ are not MVP requirements.
 
 ### Service responsibilities
 
--   **Frontend:** User interface, agent workspace, profile editing,
+- **Frontend:** User interface, agent workspace, profile editing,
     review/diff UI, template selection, and PDF preview.
--   **Node/Express API:** Authentication/session boundary, user-facing
+- **Node/Express API:** Authentication/session boundary, user-facing
     API, authorization, orchestration, and integration between
     application domains.
--   **Python/FastAPI service:** Resume/JD parsing, structured AI tasks,
+- **Python/FastAPI service:** Resume/JD parsing, structured AI tasks,
     matching and content selection, LaTeX rendering, compilation, and
     PDF validation.
--   **Workers:** Long-running imports, parsing, AI operations,
+- **Workers:** Long-running imports, parsing, AI operations,
     compilation, validation, retries, and cleanup.
--   **PostgreSQL:** Authoritative structured records, ownership, version
+- **PostgreSQL:** Authoritative structured records, ownership, version
     history, task state, and audit data.
--   **Object storage:** Original uploads, generated PDFs, template
+- **Object storage:** Original uploads, generated PDFs, template
     assets, and other binary artifacts.
--   **Redis:** Queue/broker and short-lived coordination/cache use only;
+- **Redis:** Queue/broker and short-lived coordination/cache use only;
     it is not the source of truth for durable task state.
 
 Use explicit API contracts between services. Do not allow frontend code
@@ -93,14 +101,14 @@ resume string.
 
 Each important claim should preserve, where applicable:
 
--   Source type (uploaded resume, manual entry, natural-language update,
+- Source type (uploaded resume, manual entry, natural-language update,
     or other source).
--   Supporting project or experience.
--   Verification state (for example extracted, user-confirmed, or
+- Supporting project or experience.
+- Verification state (for example extracted, user-confirmed, or
     evidence-supported).
--   Creation and modification history.
--   Profile version in which it became active.
--   Resume versions that used the claim.
+- Creation and modification history.
+- Profile version in which it became active.
+- Resume versions that used the claim.
 
 Do not imply that every claim requires a certificate. User confirmation
 and supporting context can establish provenance. Never mark extracted
@@ -109,18 +117,18 @@ returned it.
 
 ### Fact integrity
 
--   Never fabricate skills, tools, employers, dates, responsibilities,
+- Never fabricate skills, tools, employers, dates, responsibilities,
     metrics, achievements, education, or project outcomes.
--   Never convert an unverified skill into a claimed skill simply
+- Never convert an unverified skill into a claimed skill simply
     because a JD contains that keyword.
--   Keep evidence and confidence metadata distinct from the actual
+- Keep evidence and confidence metadata distinct from the actual
     claim.
--   Do not silently infer missing dates, performance metrics, or role
+- Do not silently infer missing dates, performance metrics, or role
     details.
--   If an update could belong to multiple experiences/projects, ask the
+- If an update could belong to multiple experiences/projects, ask the
     user which one they mean. Do not guess or attach it to the most
     likely record.
--   Keep unresolved information out of committed profile records until
+- Keep unresolved information out of committed profile records until
     clarified.
 
 ### AI-generated proposals
@@ -142,12 +150,12 @@ unsupported claim is not a reason for the system to accept it.
 
 The tailoring engine must prioritize:
 
-1.  Exact wording and keywords from the job description when factually
+1. Exact wording and keywords from the job description when factually
     supported.
-2.  Semantic relevance where the candidate's experience is equivalent
+2. Semantic relevance where the candidate's experience is equivalent
     but phrased differently.
-3.  Relevance to the target role and selected career track.
-4.  Clear, concise presentation of existing contributions.
+3. Relevance to the target role and selected career track.
+4. Clear, concise presentation of existing contributions.
 
 Use exact JD terms only when they accurately describe the candidate's
 established experience. Do not keyword-stuff or add unsupported terms.
@@ -273,14 +281,14 @@ deterministic checks and user preview as separate gates.
 OpenAI is the initial provider. Design a provider-independent interface
 so other providers (for example Anthropic or Google) can be added later.
 
--   Keep provider-specific SDK calls behind adapters.
--   Normalize structured outputs, errors, usage metadata, and retries.
--   Do not leak provider-specific types through domain logic.
--   Do not build user-managed API-key configuration in the initial
+- Keep provider-specific SDK calls behind adapters.
+- Normalize structured outputs, errors, usage metadata, and retries.
+- Do not leak provider-specific types through domain logic.
+- Do not build user-managed API-key configuration in the initial
     scope.
--   Obtain explicit consent before sending personal career data to
+- Obtain explicit consent before sending personal career data to
     external AI providers.
--   Do not use user career data for model training without explicit
+- Do not use user career data for model training without explicit
     consent.
 
 ## 11. Background jobs and real-time updates
@@ -343,6 +351,31 @@ Progressively add: - End-to-end browser tests. - Security and dependency
 testing. - Load/performance testing. - Coverage thresholds and stricter
 merge gates.
 
+### Selected test, quality, and security tools
+
+Use the following tools for their intended purposes; they complement rather
+than replace code review and application-specific tests:
+
+- **pytest:** Python unit and integration tests, including FastAPI/service
+    and domain behavior.
+- **Ruff:** Python linting and formatting. Run it locally and in CI.
+- **Vitest:** TypeScript/React unit and component tests.
+- **Playwright:** Browser-based end-to-end tests for critical user journeys.
+    Introduce it when a browser workflow exists to exercise.
+- **Semgrep:** Static application-security analysis and code-pattern checks.
+- **Gitleaks:** Detect secrets and credentials in working trees and Git history;
+    run before commits and in CI where practical.
+- **Trivy:** Scan filesystems, dependencies, configuration, and container
+    images as those artifacts are introduced.
+- **OSV-Scanner:** Detect known vulnerabilities in supported dependency
+    manifests and lockfiles.
+
+Add each tool to the relevant service and CI workflow progressively. Do not
+claim a scan or test passed unless it was actually run; record tool versions,
+commands, results, and any accepted findings. A clean automated scan is not
+proof that the application is secure. Keep security-sensitive findings and
+false-positive suppressions reviewable.
+
 Database migrations must preserve user data, be reviewed, and have a
 documented rollback/recovery strategy where feasible.
 
@@ -378,23 +411,23 @@ be testable and must not break existing workflows.
 
 ## 16. Coding practices
 
--   Use TypeScript types and runtime validation at trust boundaries.
--   Use Python type hints and Pydantic (or equivalent) for service
+- Use TypeScript types and runtime validation at trust boundaries.
+- Use Python type hints and Pydantic (or equivalent) for service
     contracts.
--   Validate all external input; never trust client-side validation
+- Validate all external input; never trust client-side validation
     alone.
--   Keep domain logic out of controllers and UI components.
--   Prefer small, cohesive modules and explicit interfaces.
--   Avoid premature abstractions and duplicated sources of truth.
--   Use database transactions for multi-record commits.
--   Make background tasks idempotent.
--   Use structured logs; never log passwords, tokens, secrets, or
+- Keep domain logic out of controllers and UI components.
+- Prefer small, cohesive modules and explicit interfaces.
+- Avoid premature abstractions and duplicated sources of truth.
+- Use database transactions for multi-record commits.
+- Make background tasks idempotent.
+- Use structured logs; never log passwords, tokens, secrets, or
     unnecessary personal data.
--   Store secrets in environment/secret management, never in source
+- Store secrets in environment/secret management, never in source
     control.
--   Use safe, parameterized database queries.
--   Keep dependencies maintained and pin/review versions appropriately.
--   Make errors actionable without exposing internals or sensitive data.
+- Use safe, parameterized database queries.
+- Keep dependencies maintained and pin/review versions appropriately.
+- Make errors actionable without exposing internals or sensitive data.
 
 ## 17. Scope discipline
 
@@ -423,3 +456,36 @@ capabilities. - Open technical decisions requiring validation.
 
 Do not silently expand scope or claim that a future feature is already
 implemented.
+
+## graphify
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+When the user types `/graphify`, use the installed graphify skill or instructions before doing anything else.
+
+Rules:
+
+- When graphify-out/graph.json exists, run `graphify query "<question>"` before your first grep, search or source-file read for a codebase question, and put this rule in every subagent prompt that explores code. Read raw files only for lines the graph or an earlier read already located. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. When the answer is under a Markdown heading, `graphify section "<heading>"` prints that section's text, so the .md need not be opened. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- Dirty graphify-out/ files are expected after hooks or incremental updates; dirty graph files are not a reason to skip graphify. Only skip graphify if the task is about stale or incorrect graph output, or the user explicitly says not to use it.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
+- A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
+
+## AI-Assisted Development and Model-Efficiency Policy
+
+1. The repository is the source of truth, not conversational memory.
+2. Read only the documentation relevant to the assigned task, using the documentation index.
+3. Never invent requirements, APIs, database fields, environment variables or completed functionality.
+4. Before implementation, state the task scope, relevant dependencies and acceptance criteria.
+5. Prefer the smallest change that correctly satisfies the requirements.
+6. Do not introduce dependencies or architectural abstractions without justification.
+7. Do not duplicate existing functionality.
+8. Use deterministic tools, tests and static analysis instead of repeatedly asking an LLM to verify the same behavior.
+9. Never mark work complete without running the relevant checks and reporting evidence.
+10. Do not silently modify authoritative product or architecture documents.
+11. Keep changes small, reviewable and reversible.
+12. Never expose credentials, personal information or secrets in prompts, logs or commits.
+13. Require human approval for security-sensitive changes, database migrations and material architectural decisions.
+14. Do not allow multiple agents to modify the same working tree concurrently.
+15. Update the implementation tracker after verified completion, not merely after generating code.

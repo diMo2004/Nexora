@@ -1,0 +1,328 @@
+# Graph Report - Nexora  (2026-12-25)
+
+## Corpus Check
+- 68 files · ~68,526 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 13 file(s) not represented in the graph (top: (none) 10, .example 1, .css 1)
+
+## Summary
+- 589 nodes · 546 edges · 68 communities (50 shown, 18 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `4f3702cf`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
+
+## Community Hubs (Navigation)
+- web/package.json
+- api/package.json
+- AGENTS.md --- Nexora Engineering Instructions
+- Nexora — Product & Technical Bible
+- What You Must Do When Invoked
+- What You Must Do When Invoked
+- What You Must Do When Invoked
+- What You Must Do When Invoked
+- scripts
+- Nexora — Master Development Checklist
+- compilerOptions
+- DESIGN.md --- Nexora Product & System Design
+- compilerOptions
+- devDependencies
+- Nexora — Implementation Tracker
+- graphify reference: extra exports and benchmark
+- graphify reference: extra exports and benchmark
+- 14. Application screens and navigation
+- graphify reference: extra exports and benchmark
+- graphify reference: extra exports and benchmark
+- graphify.js
+- main.py
+- graphify reference: query, path, explain
+- graphify reference: query, path, explain
+- 12. Templates and document generation
+- graphify reference: query, path, explain
+- graphify reference: query, path, explain
+- graphify reference: commit hook and native CLAUDE.md integration
+- graphify reference: commit hook and native CLAUDE.md integration
+- 10. Resume tailoring engine
+- 15. System architecture
+- 5. Visual and interaction design
+- 7. Master career profile
+- graphify reference: commit hook and native CLAUDE.md integration
+- graphify reference: commit hook and native CLAUDE.md integration
+- graphify reference: add a URL and watch a folder
+- graphify reference: incremental update and cluster-only
+- graphify reference: add a URL and watch a folder
+- graphify reference: incremental update and cluster-only
+- 11. Resume editor and review
+- 19. MVP scope
+- 6. Agent workspace
+- 9. Job description management
+- graphify reference: add a URL and watch a folder
+- graphify reference: incremental update and cluster-only
+- graphify reference: add a URL and watch a folder
+- graphify reference: incremental update and cluster-only
+- Nexora
+- graphify reference: GitHub clone and cross-repo merge
+- graphify reference: transcribe video and audio
+- graphify reference: GitHub clone and cross-repo merge
+- graphify reference: transcribe video and audio
+- 13. Version control and virtual file organization
+- 4. Information architecture
+- graphify reference: GitHub clone and cross-repo merge
+- graphify reference: transcribe video and audio
+- graphify reference: GitHub clone and cross-repo merge
+- graphify reference: transcribe video and audio
+- .prettierrc.json
+- web/tsconfig.json
+- rules/graphify.md
+- .agents/skills/graphify/references/extraction-spec.md
+- workflows/graphify.md
+- .codex/skills/graphify/references/extraction-spec.md
+- GEMINI.md
+- .gemini/skills/graphify/references/extraction-spec.md
+- .opencode/skills/graphify/references/extraction-spec.md
+
+## God Nodes (most connected - your core abstractions)
+1. `DESIGN.md --- Nexora Product & System Design` - 22 edges
+2. `AGENTS.md --- Nexora Engineering Instructions` - 21 edges
+3. `Nexora — Product & Technical Bible` - 17 edges
+4. `Nexora — Master Development Checklist` - 16 edges
+5. `compilerOptions` - 15 edges
+6. `What You Must Do When Invoked` - 12 edges
+7. `What You Must Do When Invoked` - 12 edges
+8. `What You Must Do When Invoked` - 12 edges
+9. `What You Must Do When Invoked` - 12 edges
+10. `/graphify` - 11 edges
+
+## Surprising Connections (you probably didn't know these)
+- None detected - all connections are within the same source files.
+
+## Import Cycles
+- None detected.
+
+## Communities (68 total, 18 thin omitted)
+
+### Community 0 - "web/package.json"
+Cohesion: 0.05
+Nodes (39): @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, jsdom, react, react-dom, tailwindcss (+31 more)
+
+### Community 1 - "api/package.json"
+Cohesion: 0.05
+Nodes (40): cors, express, ref_node_assert, ref_node_test, ref_node_url, tsx, @types/cors, @types/express (+32 more)
+
+### Community 2 - "AGENTS.md --- Nexora Engineering Instructions"
+Cohesion: 0.07
+Nodes (29): 10. AI provider abstraction, 11. Background jobs and real-time updates, 12. Authentication, privacy, and authorization, 13. Testing and no-regression policy, 14. Documentation, 15. Development workflow, 16. Coding practices, 17. Scope discipline (+21 more)
+
+### Community 3 - "Nexora — Product & Technical Bible"
+Cohesion: 0.07
+Nodes (26): 10. MVP scope, 11. Import and security rules, 12. Background processing and real-time behavior, 13. Security and privacy baseline, 14. Testing and completion standard, 15. Open decisions — do not hallucinate answers, 16. AI coding-agent operating instructions, 1. Source-of-truth hierarchy (+18 more)
+
+### Community 4 - "What You Must Do When Invoked"
+Cohesion: 0.08
+Nodes (25): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Graphify Cloud (hosted), Honesty Rules, Interpreter guard for subcommands (+17 more)
+
+### Community 5 - "What You Must Do When Invoked"
+Cohesion: 0.08
+Nodes (25): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Graphify Cloud (hosted), Honesty Rules, Interpreter guard for subcommands (+17 more)
+
+### Community 6 - "What You Must Do When Invoked"
+Cohesion: 0.08
+Nodes (25): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Graphify Cloud (hosted), Honesty Rules, Interpreter guard for subcommands (+17 more)
+
+### Community 7 - "What You Must Do When Invoked"
+Cohesion: 0.08
+Nodes (25): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Graphify Cloud (hosted), Honesty Rules, Interpreter guard for subcommands (+17 more)
+
+### Community 8 - "scripts"
+Cohesion: 0.10
+Nodes (19): devDependencies, prettier, typescript, typescript, name, private, scripts, build (+11 more)
+
+### Community 9 - "Nexora — Master Development Checklist"
+Cohesion: 0.12
+Nodes (16): Broader roadmap (after core MVP or as separately approved work), Definition of Done for every feature, Explicit MVP exclusions — do not add without a scope decision, Nexora — Master Development Checklist, Phase 0 — Repository and project-context audit, Phase 10 — Deployment and MVP release, Phase 1 — Foundation, authentication, and local development, Phase 2 — Master career profile and provenance (+8 more)
+
+### Community 10 - "compilerOptions"
+Cohesion: 0.12
+Nodes (16): compilerOptions, allowImportingTsExtensions, isolatedModules, jsx, lib, module, moduleResolution, noEmit (+8 more)
+
+### Community 11 - "DESIGN.md --- Nexora Product & System Design"
+Cohesion: 0.14
+Nodes (13): 16. Conceptual data model, 17. Security, privacy, and data ownership, 18. Quality and reliability, 1. Product overview, 20. MVP delivery strategy, 21. Open implementation decisions, 2. Product principles, 3. Target users and workspace model (+5 more)
+
+### Community 12 - "compilerOptions"
+Cohesion: 0.17
+Nodes (11): compilerOptions, esModuleInterop, forceConsistentCasingInFileNames, module, moduleResolution, outDir, rootDir, skipLibCheck (+3 more)
+
+### Community 13 - "devDependencies"
+Cohesion: 0.14
+Nodes (14): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, jsdom, @testing-library/jest-dom (+6 more)
+
+### Community 14 - "Nexora — Implementation Tracker"
+Cohesion: 0.20
+Nodes (9): Current known documentation state, Deferred / out-of-MVP tracker, Developer tooling setup status, Feature execution record template, [ID] Feature name, MVP workstream tracker, Nexora — Implementation Tracker, Status definitions (+1 more)
+
+### Community 15 - "graphify reference: extra exports and benchmark"
+Cohesion: 0.22
+Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
+
+### Community 16 - "graphify reference: extra exports and benchmark"
+Cohesion: 0.22
+Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
+
+### Community 17 - "14. Application screens and navigation"
+Cohesion: 0.22
+Nodes (9): 14. Application screens and navigation, Agent, Career Profile, Career Tracks, Home / Workspace, Jobs, Resumes, Settings (+1 more)
+
+### Community 18 - "graphify reference: extra exports and benchmark"
+Cohesion: 0.22
+Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
+
+### Community 19 - "graphify reference: extra exports and benchmark"
+Cohesion: 0.22
+Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
+
+### Community 20 - "graphify.js"
+Cohesion: 0.32
+Nodes (7): hasGraph(), location, IMPORTANT: keep the reminder string free of backticks and $(...) constructs., server(), setup(), ref_fs, ref_path
+
+### Community 21 - "main.py"
+Cohesion: 0.29
+Nodes (4): fastapi, fastapi_testclient, get, health()
+
+### Community 22 - "graphify reference: query, path, explain"
+Cohesion: 0.33
+Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
+
+### Community 23 - "graphify reference: query, path, explain"
+Cohesion: 0.33
+Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
+
+### Community 24 - "12. Templates and document generation"
+Cohesion: 0.33
+Nodes (6): 12. Templates and document generation, Customization, Output format, Page-limit handling, Preview-first generation, Template library
+
+### Community 25 - "graphify reference: query, path, explain"
+Cohesion: 0.33
+Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
+
+### Community 26 - "graphify reference: query, path, explain"
+Cohesion: 0.33
+Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
+
+### Community 27 - "graphify reference: commit hook and native CLAUDE.md integration"
+Cohesion: 0.40
+Nodes (4): For git commit hook, For native CLAUDE.md integration, graphify reference: commit hook and native CLAUDE.md integration, Source-read freshness
+
+### Community 28 - "graphify reference: commit hook and native CLAUDE.md integration"
+Cohesion: 0.40
+Nodes (4): For git commit hook, For native CLAUDE.md integration, graphify reference: commit hook and native CLAUDE.md integration, Source-read freshness
+
+### Community 29 - "10. Resume tailoring engine"
+Cohesion: 0.40
+Nodes (5): 10. Resume tailoring engine, Conservative rewriting, Content selection, Missing-skill workflow, Tailoring hierarchy
+
+### Community 30 - "15. System architecture"
+Cohesion: 0.40
+Nodes (5): 15. System architecture, Background processing, Deployment, Logical components, Proposed initial stack
+
+### Community 31 - "5. Visual and interaction design"
+Cohesion: 0.40
+Nodes (5): 5. Visual and interaction design, Design philosophy, Navigation patterns, Themes, Visual identity
+
+### Community 32 - "7. Master career profile"
+Cohesion: 0.40
+Nodes (5): 7. Master career profile, Natural-language updates, Profile creation, Provenance and verification, Suggested profile domains
+
+### Community 33 - "graphify reference: commit hook and native CLAUDE.md integration"
+Cohesion: 0.40
+Nodes (4): For git commit hook, For native CLAUDE.md integration, graphify reference: commit hook and native CLAUDE.md integration, Source-read freshness
+
+### Community 34 - "graphify reference: commit hook and native CLAUDE.md integration"
+Cohesion: 0.40
+Nodes (4): For git commit hook, For native CLAUDE.md integration, graphify reference: commit hook and native CLAUDE.md integration, Source-read freshness
+
+### Community 35 - "graphify reference: add a URL and watch a folder"
+Cohesion: 0.50
+Nodes (3): For /graphify add, For --watch, graphify reference: add a URL and watch a folder
+
+### Community 36 - "graphify reference: incremental update and cluster-only"
+Cohesion: 0.50
+Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
+
+### Community 37 - "graphify reference: add a URL and watch a folder"
+Cohesion: 0.50
+Nodes (3): For /graphify add, For --watch, graphify reference: add a URL and watch a folder
+
+### Community 38 - "graphify reference: incremental update and cluster-only"
+Cohesion: 0.50
+Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
+
+### Community 39 - "11. Resume editor and review"
+Cohesion: 0.50
+Nodes (4): 11. Resume editor and review, Advanced mode, Batch approval UI, Standard mode
+
+### Community 40 - "19. MVP scope"
+Cohesion: 0.50
+Nodes (4): 19. MVP scope, Broader roadmap / staged capabilities, Explicitly out of initial scope, Included in core MVP
+
+### Community 41 - "6. Agent workspace"
+Cohesion: 0.50
+Nodes (4): 6. Agent workspace, Autonomy and approval, Persistent agent preferences, Workspace regions
+
+### Community 42 - "9. Job description management"
+Cohesion: 0.50
+Nodes (4): 9. Job description management, Canonical job representation, Import channels, Import safeguards
+
+### Community 43 - "graphify reference: add a URL and watch a folder"
+Cohesion: 0.50
+Nodes (3): For /graphify add, For --watch, graphify reference: add a URL and watch a folder
+
+### Community 44 - "graphify reference: incremental update and cluster-only"
+Cohesion: 0.50
+Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
+
+### Community 45 - "graphify reference: add a URL and watch a folder"
+Cohesion: 0.50
+Nodes (3): For /graphify add, For --watch, graphify reference: add a URL and watch a folder
+
+### Community 46 - "graphify reference: incremental update and cluster-only"
+Cohesion: 0.50
+Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
+
+### Community 47 - "Nexora"
+Cohesion: 0.50
+Nodes (3): Current limits, Local development, Nexora
+
+### Community 52 - "13. Version control and virtual file organization"
+Cohesion: 0.67
+Nodes (3): 13. Version control and virtual file organization, Git-inspired model, Virtual company/role directories
+
+### Community 53 - "4. Information architecture"
+Cohesion: 0.67
+Nodes (3): 4. Information architecture, Dashboard, Primary navigation
+
+## Knowledge Gaps
+- **415 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+410 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 475 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+
+## Suggested Questions
+_Questions this graph is uniquely positioned to answer:_
+
+- **Why does `DESIGN.md --- Nexora Product & System Design` connect `DESIGN.md --- Nexora Product & System Design` to `7. Master career profile`, `11. Resume editor and review`, `19. MVP scope`, `6. Agent workspace`, `9. Job description management`, `14. Application screens and navigation`, `13. Version control and virtual file organization`, `4. Information architecture`, `12. Templates and document generation`, `10. Resume tailoring engine`, `15. System architecture`, `5. Visual and interaction design`?**
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+- **Why does `devDependencies` connect `devDependencies` to `web/package.json`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `14. Application screens and navigation` connect `14. Application screens and navigation` to `DESIGN.md --- Nexora Product & System Design`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+- **What connects `location`, `singleQuote`, `semi` to the rest of the system?**
+  _415 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `web/package.json` be split into smaller, more focused modules?**
+  _Cohesion score 0.04902867715078631 - nodes in this community are weakly interconnected._
+- **Should `api/package.json` be split into smaller, more focused modules?**
+  _Cohesion score 0.048625792811839326 - nodes in this community are weakly interconnected._
+- **Should `AGENTS.md --- Nexora Engineering Instructions` be split into smaller, more focused modules?**
+  _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._

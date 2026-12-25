@@ -531,6 +531,14 @@ Suggested areas:
   Binary storage        Private S3-compatible object storage
   Local orchestration   Docker Compose
   Real-time             WebSockets
+  Python tests          pytest
+  Python lint/format    Ruff
+  Frontend tests        Vitest
+  Browser E2E tests     Playwright
+  Static security      Semgrep
+  Secret scanning       Gitleaks
+  Filesystem/image scan Trivy
+  Dependency scanning  OSV-Scanner
 
 Confirm library/provider versions and operational choices during
 implementation. Do not add all technologies before the relevant vertical
@@ -637,6 +645,23 @@ checks.
 Progressively add: - End-to-end browser tests. - Security testing. -
 Load/performance testing. - Coverage thresholds and stricter merge
 gates.
+
+### Selected quality and security tooling
+
+- **pytest:** Python unit and integration tests.
+- **Ruff:** Python linting and formatting.
+- **Vitest:** TypeScript/React unit and component tests.
+- **Playwright:** Browser-based end-to-end tests for critical user journeys.
+- **Semgrep:** Static application-security analysis.
+- **Gitleaks:** Secret and credential scanning.
+- **Trivy:** Filesystem, dependency, configuration, and container-image
+    scanning as relevant artifacts are introduced.
+- **OSV-Scanner:** Known open-source dependency vulnerability scanning.
+
+Introduce tools progressively as their corresponding services, manifests,
+workflows, and container images exist. Run appropriate checks locally and
+in CI. Record exact commands/results and review findings; automated tools
+complement but do not replace manual security review and application tests.
 
 **No-regression requirement:** Every fixed bug should gain a regression
 test. Existing functionality must remain intact as features are added.

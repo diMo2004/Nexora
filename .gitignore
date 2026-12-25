@@ -1,0 +1,10 @@
+node_modules/
+dist/
+services/ai/.venv/
+services/ai/__pycache__/
+services/ai/.pytest_cache/
+services/ai/.ruff_cache/
+.env
+.env.*
+!.env.example
+

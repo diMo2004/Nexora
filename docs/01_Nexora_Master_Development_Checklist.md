@@ -16,25 +16,32 @@
 
 ## Phase 0 — Repository and project-context audit
 
-- [ ] Read the repository's current `AGENTS.md` and `DESIGN.md` before planning changes.
-- [ ] Inspect the existing repository tree, package manifests, services, routes, database migrations, tests, and deployment files.
-- [ ] Record what is already implemented, partially implemented, stubbed, mocked, or absent.
-- [ ] Compare actual implementation against the approved product documents; list discrepancies rather than silently changing either side.
-- [ ] Identify existing conventions and reuse them; do not create parallel implementations.
-- [ ] Record open decisions and distinguish confirmed decisions from proposals.
-- [ ] Establish a baseline: existing tests, type checks, lint, formatting, and known failures.
+- [x] Read the repository's current `AGENTS.md` and `DESIGN.md` before planning changes (2026-12-24).
+- [x] Inspect the existing repository tree, package manifests, services, routes, database migrations, tests, and deployment files (2026-12-24; `rg --files` found documentation and agent configuration only).
+- [x] Record what is already implemented, partially implemented, stubbed, mocked, or absent (2026-12-24; no application implementation or package/infrastructure/test/CI files found).
+- [x] Compare actual implementation against the approved product documents; list discrepancies rather than silently changing either side (2026-12-24; product features remain unimplemented; no documentation conflict identified).
+- [x] Identify existing conventions and reuse them; do not create parallel implementations (2026-12-24; no code conventions or application scaffold exist yet).
+- [x] Record open decisions and distinguish confirmed decisions from proposals (2026-12-24; concrete dependency versions, hosting, queue topology, OAuth/session, migrations, sandbox, and related choices remain open as documented).
+- [x] Establish a baseline: existing tests, type checks, lint, formatting, and known failures (2026-12-24; none runnable because no source or manifests exist; available tools recorded in implementation tracker).
 
 **Gate:** A repository audit exists, current behavior is understood, and the next vertical slice is selected. Do not assume a clean/empty codebase.
 
 ## Phase 1 — Foundation, authentication, and local development
 
 - [ ] Confirm the current stack against `AGENTS.md`: React + TypeScript + Vite + Tailwind; Node.js/Express application API; Python/FastAPI AI/document service; PostgreSQL; Redis-backed background queue when needed; private S3-compatible object storage; Docker Compose.
+- [ ] Confirm the quality toolchain: pytest and Ruff for Python; Vitest for frontend unit/component tests; Playwright for browser E2E; Semgrep for static security analysis; Gitleaks for secret scanning; Trivy for filesystem/configuration/container scanning; OSV-Scanner for dependency vulnerabilities.
 - [ ] Confirm service boundaries and explicit API contracts.
 - [ ] Configure local development using Docker Compose where appropriate.
 - [ ] Configure environment variables and secret handling; no secrets in source control.
 - [ ] Establish database migration workflow.
 - [ ] Establish structured logging and safe error handling.
 - [ ] Establish CI checks for type checking, linting, formatting, and tests.
+- [ ] Add pytest and Ruff when the Python service is introduced; configure test discovery, linting, and formatting commands.
+- [ ] Add Vitest when the TypeScript/React frontend is introduced; configure unit/component test scripts.
+- [ ] Add Semgrep, Gitleaks, and OSV-Scanner to the repository/CI baseline; configure reviewed rules and actionable failure behavior.
+- [ ] Add Playwright when the first browser workflow is available; cover a small critical smoke journey before expanding E2E coverage.
+- [ ] Add Trivy when filesystem/dependency/configuration and container artifacts are present; enable relevant scan types progressively.
+- [ ] Document local commands and CI results for each enabled tool; do not mark a tool configured until its checks run successfully.
 - [ ] Implement individual private workspace/account boundary.
 - [ ] Implement email/password authentication.
 - [ ] Implement Google OAuth and GitHub OAuth, including safe account linking and recovery.
@@ -200,6 +207,12 @@
 - [ ] Add regression tests for every fixed bug.
 - [ ] Run type checks, lint, formatting, and required CI before declaring a slice complete.
 - [ ] Add end-to-end browser, security/dependency, and load/performance tests progressively.
+- [ ] Run Playwright against critical user journeys and retain reproducible failure evidence.
+- [ ] Run Semgrep and review findings; document justified suppressions.
+- [ ] Run Gitleaks against commits/history and ensure secrets are not committed.
+- [ ] Run Trivy against applicable filesystems, configurations, dependencies, and container images.
+- [ ] Run OSV-Scanner against dependency manifests/lockfiles and resolve or explicitly assess findings.
+- [ ] Run pytest, Ruff, and Vitest for the relevant services/frontend; report any tool not yet applicable or not run.
 - [ ] Review migrations for data preservation and rollback/recovery.
 - [ ] Do not delete/weaken tests to obtain a green build without explicit justification.
 - [ ] Report checks not run and why; do not claim no regressions without evidence.

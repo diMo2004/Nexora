@@ -16,9 +16,10 @@
 
 | Item | Status | Evidence / note |
 | --- | --- | --- |
-| `AGENTS.md` | Present | User supplied and reviewed for this planning pass. |
-| `DESIGN.md` | Present | User supplied and reviewed for this planning pass. |
-| Product implementation status | Unknown | The repository/source code was not supplied in this request; inspect before assigning feature statuses. |
+| `AGENTS.md` | Present | Read from repository during audit on 2026-12-24; pre-existing working-tree edits preserved. |
+| `DESIGN.md` | Present | Read from repository during audit on 2026-12-24; pre-existing working-tree edits preserved. |
+| Product implementation status | In progress | NX-002/NX-003 scaffold added: web/API/AI service health endpoints, Compose, minimal tests, and CI. Auth, domain features, migrations, and storage remain absent. |
+| Repository baseline | Verified | Branch `main`; existing user changes in five documentation files and untracked `.agents/`, `.codex/`, `.gemini/`, `.opencode/`, and `GEMINI.md`; Node v24.11.1, npm 11.6.2, Python 3.14.0, Docker 29.8.0 available. |
 
 Do not infer that a feature is implemented because it appears in either document.
 
@@ -28,9 +29,9 @@ Update `Status`, `Owner/agent`, `Evidence`, and `Last updated` as work progresse
 
 | ID | Workstream / deliverable | Dependencies | Priority | Status | Acceptance evidence / test reference | Owner/agent | Last updated |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| NX-001 | Repository and implementation audit | Existing repository | P0 | Unknown | Repository map, baseline checks, implemented/partial/missing inventory | | |
-| NX-002 | Local development and service foundation | NX-001 | P0 | Unknown | Fresh local setup succeeds; service health checks | | |
-| NX-003 | CI, lint, type-check, test baseline | NX-001 | P0 | Unknown | CI run URL/log and known baseline failures | | |
+| NX-001 | Repository and implementation audit | Existing repository | P0 | Verified | `rg --files`; `git status --short --branch`; tool availability checks on 2026-12-24. Repo contains docs/config only; no application scaffold or runnable checks. Existing changes preserved. | Codex | 2026-12-24 |
+| NX-002 | Local development and service foundation | NX-001 | P0 | Implemented | Added web, Express, and FastAPI health services plus Postgres/Redis Compose config. `docker compose config --quiet` passed. Startup/health acceptance is blocked because Docker Desktop Linux engine is unavailable. | Codex | 2026-12-24 |
+| NX-003 | CI, lint, type-check, test baseline | NX-001 | P0 | Implemented | After `npm install`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, and scoped `npm run format:check` passed locally (2026-12-25). Python pytest passed previously (1 test). GitHub CI has not run. Install reported 16 vulnerabilities; `npm audit` could not fetch advisories (`ENOTFOUND registry.npmjs.org`), so findings remain unassessed and unfixed. | Codex | 2026-12-25 |
 | NX-004 | Authentication and private workspace | NX-002 | P0 | Unknown | Email/password, Google/GitHub flows; authorization tests | | |
 | NX-005 | Structured master profile schema | NX-002 | P0 | Unknown | Migration, typed records, ownership/provenance tests | | |
 | NX-006 | Manual profile creation and editing | NX-005 | P0 | Unknown | End-to-end create/edit/reload workflow | | |
@@ -57,6 +58,29 @@ Update `Status`, `Owner/agent`, `Evidence`, and `Last updated` as work progresse
 | NX-027 | End-to-end core journey and regression suite | Core MVP slices | P0 | Unknown | E2E run from profile setup to finalized tailored PDF | | |
 | NX-028 | Production deployment and observability | Core MVP slices | P1 | Unknown | Deployment runbook, monitoring, error tracking, secure config | | |
 | NX-029 | Beta acceptance and release | NX-027, NX-028 | P1 | Unknown | Signed-off acceptance results and known-issues list | | |
+| NX-030 | Developer quality and security toolchain setup | NX-001, NX-002 | P0 | In progress | pytest ran successfully; Ruff and Vitest configured but not installed/run; other scanners remain staged by applicability. See tool table and NX-003 evidence. | Codex | 2026-12-24 |
+
+## Developer tooling setup status
+
+The brief initially listed these tools as not installed/configured. The
+repository audit checked command availability on 2026-12-24. Availability
+does not mean a tool is configured or has passed a project check. Some tools
+become applicable only when their target service, workflow, dependency
+manifests, or container artifacts exist.
+
+| Tool | Intended use | Initial status |
+| --- | --- | --- |
+| pytest | Python unit/integration tests | Configured; `python -m pytest -q` passed (1 test) |
+| Ruff | Python linting/formatting | Configured in requirements/pyproject and CI; not installed or run locally |
+| Vitest | TypeScript/React unit/component tests | Configured in npm manifest; not installed or run locally |
+| Playwright | Browser end-to-end tests | Python CLI available; deferred until browser workflow exists |
+| Semgrep | Static security analysis | Not installed; no application source yet |
+| Gitleaks | Secret scanning | Not installed; no scan run |
+| Trivy | Filesystem/configuration/container scanning | Not installed; no container/dependency artifacts yet |
+| OSV-Scanner | Dependency vulnerability scanning | Not installed; no dependency manifests yet |
+
+Record installation/configuration, versions, commands, CI integration, and
+first-run results in the relevant workstream before changing any status.
 
 ## Deferred / out-of-MVP tracker
 

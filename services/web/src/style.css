@@ -1,0 +1,136 @@
+@import 'tailwindcss';
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e6edf3;
+  background: #0d1117;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 79% 30%, #14251d 0, transparent 35%), #0d1117;
+}
+main {
+  min-height: 100vh;
+  padding: 38px 7.3vw;
+  display: flex;
+  flex-direction: column;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font:
+    500 12px 'DM Mono',
+    monospace;
+  letter-spacing: 0.2em;
+  color: #c9d1d9;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #355b48;
+  border-radius: 8px;
+  color: #56d381;
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: 0;
+}
+section {
+  margin: auto 0;
+  max-width: 760px;
+  padding: 95px 0 115px;
+}
+.eyebrow {
+  font:
+    500 11px 'DM Mono',
+    monospace;
+  letter-spacing: 0.19em;
+  color: #57d487;
+  margin-bottom: 25px;
+}
+h1 {
+  font:
+    600 clamp(42px, 6.8vw, 82px) / 1.07 Manrope,
+    sans-serif;
+  letter-spacing: -0.065em;
+  margin: 0;
+  color: #f0f6fc;
+}
+h1 em {
+  font-style: normal;
+  color: #66d993;
+}
+.intro {
+  max-width: 530px;
+  color: #9da7b3;
+  font-size: 17px;
+  line-height: 1.75;
+  margin: 26px 0 38px;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 16px;
+  border: 1px solid #27363d;
+  border-radius: 8px;
+  background: #111a1c;
+  color: #b7c4c8;
+  font:
+    12px 'DM Mono',
+    monospace;
+}
+.status a {
+  color: #78dfa0;
+  text-decoration: none;
+  margin-left: 20px;
+}
+.pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #53d486;
+  box-shadow: 0 0 12px #53d486;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: #5f6a75;
+  font:
+    10px 'DM Mono',
+    monospace;
+  letter-spacing: 0.12em;
+}
+@media (max-width: 600px) {
+  main {
+    padding: 25px 24px;
+  }
+  section {
+    padding: 75px 0;
+  }
+  h1 {
+    font-size: 48px;
+  }
+  .intro {
+    font-size: 15px;
+  }
+  .status {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .status a {
+    margin-left: 18px;
+  }
+  footer {
+    font-size: 8px;
+  }
+}
