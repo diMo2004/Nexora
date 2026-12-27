@@ -1,12 +1,12 @@
 # Graph Report - Nexora  (2026-12-27)
 
 ## Corpus Check
-- 87 files · ~74,774 words
+- 87 files · ~75,451 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: (none) 10, .mdc 1, .example 1)
 
 ## Summary
-- 705 nodes · 719 edges · 85 communities (67 shown, 18 thin omitted)
+- 710 nodes · 724 edges · 80 communities (62 shown, 18 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
@@ -91,12 +91,7 @@
 - types.d.ts
 - scripts
 - App.tsx
-- main.tsx
-- web/eslint.config.js
-- dependencies
 - auth.test.ts
-- @vitejs/plugin-react
-- scripts
 - Database and local development
 - Development and security checks
 - Initial API contracts
@@ -122,11 +117,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (85 total, 18 thin omitted)
+## Communities (80 total, 18 thin omitted)
 
 ### Community 0 - "web/package.json"
-Cohesion: 0.13
-Nodes (13): jsdom, tailwindcss, @testing-library/jest-dom, @types/react, @types/react-dom, eslint, globals, typescript (+5 more)
+Cohesion: 0.05
+Nodes (40): ref_app_js, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, jsdom, react, react-dom (+32 more)
 
 ### Community 1 - "api/package.json"
 Cohesion: 0.09
@@ -356,45 +351,25 @@ Nodes (9): scripts, build, dev, lint, migrate, postbuild, start, test (+1 more)
 Cohesion: 0.22
 Nodes (4): Account, App(), PrivacyChoices, ProviderState
 
-### Community 76 - "main.tsx"
-Cohesion: 0.29
-Nodes (5): ref_app_js, react, react-dom, @testing-library/react, services_web_src_style
-
-### Community 77 - "web/eslint.config.js"
-Cohesion: 0.38
-Nodes (5): @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, ref_typescript_eslint
-
-### Community 78 - "dependencies"
-Cohesion: 0.29
-Nodes (7): dependencies, react, react-dom, tailwindcss, @tailwindcss/vite, vite, @vitejs/plugin-react
-
 ### Community 79 - "auth.test.ts"
 Cohesion: 0.40
 Nodes (4): ref_node_assert, ref_node_net, ref_node_test, server
-
-### Community 80 - "@vitejs/plugin-react"
-Cohesion: 0.33
-Nodes (4): @tailwindcss/vite, vite, @vitejs/plugin-react, vitest
-
-### Community 81 - "scripts"
-Cohesion: 0.33
-Nodes (6): scripts, build, dev, lint, test, typecheck
 
 ### Community 82 - "Database and local development"
 Cohesion: 0.40
 Nodes (4): Database and local development, Local configuration, Migrations, Runtime and logging
 
 ### Community 83 - "Development and security checks"
-Cohesion: 0.40
-Nodes (4): CI and security scans, Development and security checks, Local Node commands, Python commands
+Cohesion: 0.20
+Nodes (9): CI and security scans, Development and security checks, Local Node commands, Python commands, Run the complete GitHub Actions workflow, Update the AI service virtual environment, User-side Phase 1 completion steps, Verify Google/GitHub OAuth and password recovery (+1 more)
 
 ### Community 84 - "Initial API contracts"
 Cohesion: 0.50
 Nodes (3): Authentication, Initial API contracts, Service boundaries
 
 ## Knowledge Gaps
-- **470 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+465 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 538 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **474 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+469 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 542 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
@@ -407,9 +382,9 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `dependencies` connect `dependencies` to `api/package.json`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **What connects `location`, `singleQuote`, `semi` to the rest of the system?**
-  _470 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _474 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `web/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05053191489361702 - nodes in this community are weakly interconnected._
 - **Should `api/package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `AGENTS.md --- Nexora Engineering Instructions` be split into smaller, more focused modules?**

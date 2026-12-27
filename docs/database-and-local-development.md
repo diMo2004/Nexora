@@ -30,6 +30,21 @@ to user data, take a database backup and provide a reviewed recovery or
 forward-fix plan. In the current MVP there is no production dataset to roll
 back.
 
+Migration `002_master_profile.sql` adds owner-scoped profile source records,
+typed profile facts, immutable version snapshots, pending proposal batches and
+items, and audit events. The original resume bytes are stored only when the
+user opts into retention; extracted text and a content hash are kept as source
+metadata. Active facts are soft-deleted by profile version so prior snapshots
+remain reviewable. Apply it through the normal API migration runner; do not
+manually run it against an existing database.
+
+The local resume extractor uses pinned PyMuPDF for PDF text and Python's
+standard library for DOCX/TXT/Markdown parsing. It has upload, page, archive
+expansion, and extracted-text bounds. `docker compose build ai` installs the
+service dependency. The current natural-language proposal parser supports
+clear skill/project additions and asks for clarification on other or
+ambiguous requests; it does not call an external model.
+
 The API development command applies pending migrations before starting. The
 production build copies SQL migration assets beside compiled code; `npm start`
 applies pending migrations before serving requests.

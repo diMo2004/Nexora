@@ -1,17 +1,17 @@
 # Graph Report - Nexora  (2026-12-27)
 
 ## Corpus Check
-- 87 files · ~75,451 words
+- 93 files · ~82,080 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: (none) 10, .mdc 1, .example 1)
 
 ## Summary
-- 710 nodes · 724 edges · 80 communities (62 shown, 18 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
+- 778 nodes · 843 edges · 87 communities (69 shown, 18 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.89)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f0c26908`
+- Built from commit: `eb923348`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -37,7 +37,7 @@
 - graphify reference: extra exports and benchmark
 - graphify reference: extra exports and benchmark
 - graphify.js
-- main.py
+- test_resume.py
 - graphify reference: query, path, explain
 - graphify reference: query, path, explain
 - 12. Templates and document generation
@@ -91,10 +91,17 @@
 - types.d.ts
 - scripts
 - App.tsx
+- ProfileWorkspace.tsx
+- profile/routes.ts
+- web/eslint.config.js
 - auth.test.ts
+- dependencies
+- vitest
 - Database and local development
 - Development and security checks
 - Initial API contracts
+- scripts
+- react
 
 ## God Nodes (most connected - your core abstractions)
 1. `DESIGN.md --- Nexora Product & System Design` - 22 edges
@@ -102,30 +109,36 @@
 3. `Nexora — Product & Technical Bible` - 17 edges
 4. `compilerOptions` - 16 edges
 5. `Nexora — Master Development Checklist` - 16 edges
-6. `What You Must Do When Invoked` - 12 edges
+6. `extract_resume()` - 12 edges
 7. `What You Must Do When Invoked` - 12 edges
 8. `What You Must Do When Invoked` - 12 edges
 9. `What You Must Do When Invoked` - 12 edges
-10. `scripts` - 11 edges
+10. `What You Must Do When Invoked` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `createApp()` --indirect_call--> `requireUser()`  [INFERRED]
-  services/api/src/app.ts → services/api/src/auth/middleware.ts
-- `createApp()` --calls--> `requireSameOrigin()`  [EXTRACTED]
-  services/api/src/app.ts → services/api/src/auth/middleware.ts
+- `resume_extract()` --uses--> `ResumeExtractionError`  [INFERRED]
+  services/ai/app/main.py → services/ai/app/resume.py
+- `test_rejects_extension_that_does_not_match_file_content()` --uses--> `ResumeExtractionError`  [INFERRED]
+  services/ai/tests/test_resume.py → services/ai/app/resume.py
+- `test_extracts_docx_text()` --calls--> `extract_resume()`  [EXTRACTED]
+  services/ai/tests/test_resume.py → services/ai/app/resume.py
+- `test_extracts_pdf_text()` --calls--> `extract_resume()`  [EXTRACTED]
+  services/ai/tests/test_resume.py → services/ai/app/resume.py
+- `test_extracts_text_resume_into_unverified_profile_sections()` --calls--> `extract_resume()`  [EXTRACTED]
+  services/ai/tests/test_resume.py → services/ai/app/resume.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (80 total, 18 thin omitted)
+## Communities (87 total, 18 thin omitted)
 
 ### Community 0 - "web/package.json"
-Cohesion: 0.05
-Nodes (40): ref_app_js, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, jsdom, react, react-dom (+32 more)
+Cohesion: 0.11
+Nodes (16): jsdom, tailwindcss, @tailwindcss/vite, @testing-library/jest-dom, @types/react, @types/react-dom, vite, @vitejs/plugin-react (+8 more)
 
 ### Community 1 - "api/package.json"
 Cohesion: 0.09
-Nodes (21): connect-pg-simple, helmet, tsx, @types/bcryptjs, @types/cors, @types/express, @types/express-session, @types/node (+13 more)
+Nodes (22): connect-pg-simple, cors, helmet, tsx, @types/bcryptjs, @types/cors, @types/express, @types/express-session (+14 more)
 
 ### Community 2 - "AGENTS.md --- Nexora Engineering Instructions"
 Cohesion: 0.07
@@ -203,9 +216,9 @@ Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only
 Cohesion: 0.32
 Nodes (7): hasGraph(), location, IMPORTANT: keep the reminder string free of backticks and $(...) constructs., server(), setup(), ref_fs, ref_path
 
-### Community 21 - "main.py"
-Cohesion: 0.29
-Nodes (4): fastapi, fastapi_testclient, get, health()
+### Community 21 - "test_resume.py"
+Cohesion: 0.09
+Nodes (29): fastapi, fastapi_responses, fastapi_testclient, fitz, get, io, JSONResponse, pathlib (+21 more)
 
 ### Community 22 - "graphify reference: query, path, explain"
 Cohesion: 0.33
@@ -320,8 +333,8 @@ Cohesion: 0.67
 Nodes (3): 4. Information architecture, Dashboard, Primary navigation
 
 ### Community 68 - "app.ts"
-Cohesion: 0.17
-Nodes (15): cors, express, express-rate-limit, ref_node_crypto, nodemailer, createApp(), log(), PgSession (+7 more)
+Cohesion: 0.20
+Nodes (13): express, express-rate-limit, nodemailer, createApp(), log(), PgSession, requireSameOrigin(), requireUser() (+5 more)
 
 ### Community 69 - "index.ts"
 Cohesion: 0.17
@@ -351,9 +364,29 @@ Nodes (9): scripts, build, dev, lint, migrate, postbuild, start, test (+1 more)
 Cohesion: 0.22
 Nodes (4): Account, App(), PrivacyChoices, ProviderState
 
+### Community 76 - "ProfileWorkspace.tsx"
+Cohesion: 0.16
+Nodes (21): Field, fields, fromRecord(), ProfileRecord, ProfileWorkspace(), clearForm(), importResume(), proposeDelete() (+13 more)
+
+### Community 77 - "profile/routes.ts"
+Cohesion: 0.16
+Nodes (14): ref_node_crypto, applyApprovedItems(), createProposal(), dataSchemas, ProfileData, profileRouter, proposalItemSchema, Section (+6 more)
+
+### Community 78 - "web/eslint.config.js"
+Cohesion: 0.38
+Nodes (5): @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, ref_typescript_eslint
+
 ### Community 79 - "auth.test.ts"
 Cohesion: 0.40
 Nodes (4): ref_node_assert, ref_node_net, ref_node_test, server
+
+### Community 80 - "dependencies"
+Cohesion: 0.29
+Nodes (7): dependencies, react, react-dom, tailwindcss, @tailwindcss/vite, vite, @vitejs/plugin-react
+
+### Community 81 - "vitest"
+Cohesion: 0.40
+Nodes (4): ref_app_js, ref_profileworkspace_js, @testing-library/react, vitest
 
 ### Community 82 - "Database and local development"
 Cohesion: 0.40
@@ -364,28 +397,36 @@ Cohesion: 0.20
 Nodes (9): CI and security scans, Development and security checks, Local Node commands, Python commands, Run the complete GitHub Actions workflow, Update the AI service virtual environment, User-side Phase 1 completion steps, Verify Google/GitHub OAuth and password recovery (+1 more)
 
 ### Community 84 - "Initial API contracts"
+Cohesion: 0.40
+Nodes (4): Authentication, Initial API contracts, Master career profile, Service boundaries
+
+### Community 85 - "scripts"
+Cohesion: 0.33
+Nodes (6): scripts, build, dev, lint, test, typecheck
+
+### Community 86 - "react"
 Cohesion: 0.50
-Nodes (3): Authentication, Initial API contracts, Service boundaries
+Nodes (3): react, react-dom, services_web_src_style
 
 ## Knowledge Gaps
-- **474 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+469 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 542 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **491 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+486 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 571 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `DESIGN.md --- Nexora Product & System Design` connect `DESIGN.md --- Nexora Product & System Design` to `7. Master career profile`, `11. Resume editor and review`, `19. MVP scope`, `6. Agent workspace`, `9. Job description management`, `14. Application screens and navigation`, `13. Version control and virtual file organization`, `4. Information architecture`, `12. Templates and document generation`, `10. Resume tailoring engine`, `15. System architecture`, `5. Visual and interaction design`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+- **Why does `request()` connect `ProfileWorkspace.tsx` to `app.ts`?**
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `web/package.json`, `App.tsx`, `ProfileWorkspace.tsx`?**
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `api/package.json`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `dependencies` to `api/package.json`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **What connects `location`, `singleQuote`, `semi` to the rest of the system?**
-  _474 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _491 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `web/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.05053191489361702 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11052631578947368 - nodes in this community are weakly interconnected._
 - **Should `api/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `AGENTS.md --- Nexora Engineering Instructions` be split into smaller, more focused modules?**
   _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._

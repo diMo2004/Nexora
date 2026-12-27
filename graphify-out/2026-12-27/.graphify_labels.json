@@ -75,12 +75,7 @@
   "73": "types.d.ts",
   "74": "scripts",
   "75": "App.tsx",
-  "76": "main.tsx",
-  "77": "web/eslint.config.js",
-  "78": "dependencies",
   "79": "auth.test.ts",
-  "80": "@vitejs/plugin-react",
-  "81": "scripts",
   "82": "Database and local development",
   "83": "Development and security checks",
   "84": "Initial API contracts"

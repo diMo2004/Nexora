@@ -373,6 +373,28 @@
       "source_location": "L49"
     },
     {
+      "id": "services_api_eslint_config",
+      "label": "api/eslint.config.js",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "api/eslint.config.js",
+      "source_file": "services/api/eslint.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_eslint_config",
+      "label": "web/eslint.config.js",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "web/eslint.config.js",
+      "source_file": "services/web/eslint.config.js",
+      "source_location": "L1"
+    },
+    {
       "id": "services_web_package",
       "label": "web/package.json",
       "_origin": "ast",
@@ -382,6 +404,83 @@
       "norm_label": "web/package.json",
       "source_file": "services/web/package.json",
       "source_location": "L1"
+    },
+    {
+      "id": "services_web_package_dependencies",
+      "label": "dependencies",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "dependencies",
+      "source_file": "services/web/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "services_web_package_dependencies_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "react",
+      "source_file": "services/web/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_web_package_dependencies_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "react-dom",
+      "source_file": "services/web/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_web_package_dependencies_tailwindcss",
+      "label": "tailwindcss",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "tailwindcss",
+      "source_file": "services/web/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_web_package_dependencies_tailwindcss_vite",
+      "label": "@tailwindcss/vite",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "@tailwindcss/vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_web_package_dependencies_vite",
+      "label": "vite",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_web_package_dependencies_vitejs_plugin_react",
+      "label": "@vitejs/plugin-react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "@vitejs/plugin-react",
+      "source_file": "services/web/package.json",
+      "source_location": "L15"
     },
     {
       "id": "services_web_package_name",
@@ -406,6 +505,72 @@
       "source_location": "L3"
     },
     {
+      "id": "services_web_package_scripts",
+      "label": "scripts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "scripts",
+      "source_file": "services/web/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_web_package_scripts_build",
+      "label": "build",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "build",
+      "source_file": "services/web/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "services_web_package_scripts_dev",
+      "label": "dev",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "dev",
+      "source_file": "services/web/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_web_package_scripts_lint",
+      "label": "lint",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "lint",
+      "source_file": "services/web/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_web_package_scripts_test",
+      "label": "test",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "test",
+      "source_file": "services/web/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_web_package_scripts_typecheck",
+      "label": "typecheck",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "typecheck",
+      "source_file": "services/web/package.json",
+      "source_location": "L9"
+    },
+    {
       "id": "services_web_package_type",
       "label": "type",
       "_origin": "ast",
@@ -428,6 +593,28 @@
       "source_location": "L4"
     },
     {
+      "id": "services_web_src_app_test",
+      "label": "app.test.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "app.test.tsx",
+      "source_file": "services/web/src/app.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_src_main",
+      "label": "main.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "main.tsx",
+      "source_file": "services/web/src/main.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "services_web_src_test_setup",
       "label": "setup.ts",
       "_origin": "ast",
@@ -437,6 +624,61 @@
       "norm_label": "setup.ts",
       "source_file": "services/web/src/test/setup.ts",
       "source_location": "L1"
+    },
+    {
+      "id": "services_web_vite_config",
+      "label": "vite.config.ts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "vite.config.ts",
+      "source_file": "services/web/vite.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_vitest_config",
+      "label": "vitest.config.ts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "vitest.config.ts",
+      "source_file": "services/web/vitest.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_eslint_js",
+      "label": "@eslint/js",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "@eslint/js",
+      "source_file": "services/web/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_eslint_plugin_react_hooks",
+      "label": "eslint-plugin-react-hooks",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-hooks",
+      "source_file": "services/web/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "ref_eslint_plugin_react_refresh",
+      "label": "eslint-plugin-react-refresh",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-refresh",
+      "source_file": "services/web/package.json",
+      "source_location": "L27"
     },
     {
       "id": "ref_jsdom",
@@ -450,6 +692,28 @@
       "source_location": "L32"
     },
     {
+      "id": "ref_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "react",
+      "source_file": "services/web/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "ref_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "react-dom",
+      "source_file": "services/web/package.json",
+      "source_location": "L19"
+    },
+    {
       "id": "ref_tailwindcss",
       "label": "tailwindcss",
       "_origin": "ast",
@@ -461,6 +725,17 @@
       "source_location": "L16"
     },
     {
+      "id": "ref_tailwindcss_vite",
+      "label": "@tailwindcss/vite",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "@tailwindcss/vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L14"
+    },
+    {
       "id": "ref_testing_library_jest_dom",
       "label": "@testing-library/jest-dom",
       "_origin": "ast",
@@ -470,6 +745,17 @@
       "norm_label": "@testing-library/jest-dom",
       "source_file": "services/web/package.json",
       "source_location": "L34"
+    },
+    {
+      "id": "ref_testing_library_react",
+      "label": "@testing-library/react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "@testing-library/react",
+      "source_file": "services/web/package.json",
+      "source_location": "L33"
     },
     {
       "id": "ref_types_react",
@@ -492,6 +778,39 @@
       "norm_label": "@types/react-dom",
       "source_file": "services/web/package.json",
       "source_location": "L24"
+    },
+    {
+      "id": "ref_vite",
+      "label": "vite",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_vitejs_plugin_react",
+      "label": "@vitejs/plugin-react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "@vitejs/plugin-react",
+      "source_file": "services/web/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "concept",
+      "norm_label": "vitest",
+      "source_file": "services/web/package.json",
+      "source_location": "L31"
     },
     {
       "id": "services_web_package_json_ref_eslint",
@@ -7052,193 +7371,6 @@
       "source_location": "L1"
     },
     {
-      "id": "services_web_src_app_test",
-      "label": "app.test.tsx",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "app.test.tsx",
-      "source_file": "services/web/src/app.test.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_web_src_main",
-      "label": "main.tsx",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "main.tsx",
-      "file_type": "code",
-      "norm_label": "main.tsx",
-      "source_file": "services/web/src/main.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "main.tsx",
-      "file_type": "concept",
-      "norm_label": "react",
-      "source_file": "services/web/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "ref_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "main.tsx",
-      "file_type": "concept",
-      "norm_label": "react-dom",
-      "source_file": "services/web/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "ref_testing_library_react",
-      "label": "@testing-library/react",
-      "_origin": "ast",
-      "community": 76,
-      "community_name": "main.tsx",
-      "file_type": "concept",
-      "norm_label": "@testing-library/react",
-      "source_file": "services/web/package.json",
-      "source_location": "L33"
-    },
-    {
-      "id": "services_api_eslint_config",
-      "label": "api/eslint.config.js",
-      "_origin": "ast",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "file_type": "code",
-      "norm_label": "api/eslint.config.js",
-      "source_file": "services/api/eslint.config.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_web_eslint_config",
-      "label": "web/eslint.config.js",
-      "_origin": "ast",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "file_type": "code",
-      "norm_label": "web/eslint.config.js",
-      "source_file": "services/web/eslint.config.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_eslint_js",
-      "label": "@eslint/js",
-      "_origin": "ast",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "file_type": "concept",
-      "norm_label": "@eslint/js",
-      "source_file": "services/web/package.json",
-      "source_location": "L22"
-    },
-    {
-      "id": "ref_eslint_plugin_react_hooks",
-      "label": "eslint-plugin-react-hooks",
-      "_origin": "ast",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-hooks",
-      "source_file": "services/web/package.json",
-      "source_location": "L26"
-    },
-    {
-      "id": "ref_eslint_plugin_react_refresh",
-      "label": "eslint-plugin-react-refresh",
-      "_origin": "ast",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-refresh",
-      "source_file": "services/web/package.json",
-      "source_location": "L27"
-    },
-    {
-      "id": "services_web_package_dependencies",
-      "label": "dependencies",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "dependencies",
-      "source_file": "services/web/package.json",
-      "source_location": "L13"
-    },
-    {
-      "id": "services_web_package_dependencies_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "react",
-      "source_file": "services/web/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "services_web_package_dependencies_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "react-dom",
-      "source_file": "services/web/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "services_web_package_dependencies_tailwindcss",
-      "label": "tailwindcss",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "tailwindcss",
-      "source_file": "services/web/package.json",
-      "source_location": "L16"
-    },
-    {
-      "id": "services_web_package_dependencies_tailwindcss_vite",
-      "label": "@tailwindcss/vite",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@tailwindcss/vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L14"
-    },
-    {
-      "id": "services_web_package_dependencies_vite",
-      "label": "vite",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "services_web_package_dependencies_vitejs_plugin_react",
-      "label": "@vitejs/plugin-react",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "dependencies",
-      "file_type": "code",
-      "norm_label": "@vitejs/plugin-react",
-      "source_file": "services/web/package.json",
-      "source_location": "L15"
-    },
-    {
       "id": "services_api_test_auth_test",
       "label": "auth.test.ts",
       "_origin": "ast",
@@ -7569,138 +7701,6 @@
       "source_location": "L26"
     },
     {
-      "id": "services_web_vite_config",
-      "label": "vite.config.ts",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "code",
-      "norm_label": "vite.config.ts",
-      "source_file": "services/web/vite.config.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_web_vitest_config",
-      "label": "vitest.config.ts",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "code",
-      "norm_label": "vitest.config.ts",
-      "source_file": "services/web/vitest.config.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_tailwindcss_vite",
-      "label": "@tailwindcss/vite",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "concept",
-      "norm_label": "@tailwindcss/vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L14"
-    },
-    {
-      "id": "ref_vite",
-      "label": "vite",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "concept",
-      "norm_label": "vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "ref_vitejs_plugin_react",
-      "label": "@vitejs/plugin-react",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "concept",
-      "norm_label": "@vitejs/plugin-react",
-      "source_file": "services/web/package.json",
-      "source_location": "L15"
-    },
-    {
-      "id": "ref_vitest",
-      "label": "vitest",
-      "_origin": "ast",
-      "community": 80,
-      "community_name": "@vitejs/plugin-react",
-      "file_type": "concept",
-      "norm_label": "vitest",
-      "source_file": "services/web/package.json",
-      "source_location": "L31"
-    },
-    {
-      "id": "services_web_package_scripts",
-      "label": "scripts",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "scripts",
-      "source_file": "services/web/package.json",
-      "source_location": "L6"
-    },
-    {
-      "id": "services_web_package_scripts_build",
-      "label": "build",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "build",
-      "source_file": "services/web/package.json",
-      "source_location": "L8"
-    },
-    {
-      "id": "services_web_package_scripts_dev",
-      "label": "dev",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "dev",
-      "source_file": "services/web/package.json",
-      "source_location": "L7"
-    },
-    {
-      "id": "services_web_package_scripts_lint",
-      "label": "lint",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "lint",
-      "source_file": "services/web/package.json",
-      "source_location": "L10"
-    },
-    {
-      "id": "services_web_package_scripts_test",
-      "label": "test",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "test",
-      "source_file": "services/web/package.json",
-      "source_location": "L11"
-    },
-    {
-      "id": "services_web_package_scripts_typecheck",
-      "label": "typecheck",
-      "_origin": "ast",
-      "community": 81,
-      "community_name": "scripts",
-      "file_type": "code",
-      "norm_label": "typecheck",
-      "source_file": "services/web/package.json",
-      "source_location": "L9"
-    },
-    {
       "id": "docs_database_and_local_development",
       "label": "database-and-local-development.md",
       "_origin": "ast",
@@ -7819,6 +7819,66 @@
       "norm_label": "python commands",
       "source_file": "docs/development-tooling.md",
       "source_location": "L24"
+    },
+    {
+      "id": "docs_development_tooling_run_the_complete_github_actions_workflow",
+      "label": "Run the complete GitHub Actions workflow",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "run the complete github actions workflow",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L81"
+    },
+    {
+      "id": "docs_development_tooling_update_the_ai_service_virtual_environment",
+      "label": "Update the AI service virtual environment",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "update the ai service virtual environment",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "label": "User-side Phase 1 completion steps",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "user-side phase 1 completion steps",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L79"
+    },
+    {
+      "id": "docs_development_tooling_verify_google_github_oauth_and_password_recovery",
+      "label": "Verify Google/GitHub OAuth and password recovery",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify google/github oauth and password recovery",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L121"
+    },
+    {
+      "id": "docs_development_tooling_verify_production_tls",
+      "label": "Verify production TLS",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify production tls",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L140"
     },
     {
       "id": "docs_api_contracts",
@@ -8073,6 +8133,54 @@
       "source_location": "L5"
     },
     {
+      "id": "ref_app_js",
+      "label": "ref_app_js",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "web/package.json",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_app_js",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_globals",
+      "label": "ref_globals",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "web/package.json",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_globals",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_typescript_eslint",
+      "label": "ref_typescript_eslint",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "web/package.json",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_typescript_eslint",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "services_web_src_style",
+      "label": "services_web_src_style",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "web/package.json",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "services_web_src_style",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ref_fs",
       "label": "ref_fs",
       "_origin": "semantic",
@@ -8177,54 +8285,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_node_url",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_app_js",
-      "label": "ref_app_js",
-      "_origin": "semantic",
-      "community": 76,
-      "community_name": "main.tsx",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_app_js",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "services_web_src_style",
-      "label": "services_web_src_style",
-      "_origin": "semantic",
-      "community": 76,
-      "community_name": "main.tsx",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "services_web_src_style",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_globals",
-      "label": "ref_globals",
-      "_origin": "semantic",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_globals",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_typescript_eslint",
-      "label": "ref_typescript_eslint",
-      "_origin": "semantic",
-      "community": 77,
-      "community_name": "web/eslint.config.js",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_typescript_eslint",
       "source_file": "",
       "type": "external"
     },
@@ -13172,6 +13232,61 @@
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
       "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_development_and_security_checks",
+      "target": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_update_the_ai_service_virtual_environment",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_verify_google_github_oauth_and_password_recovery",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_verify_production_tls",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_run_the_complete_github_actions_workflow",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L81",
       "weight": 1.0
     },
     {

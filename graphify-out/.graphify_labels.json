@@ -20,7 +20,7 @@
   "18": "graphify reference: extra exports and benchmark",
   "19": "graphify reference: extra exports and benchmark",
   "20": "graphify.js",
-  "21": "main.py",
+  "21": "test_resume.py",
   "22": "graphify reference: query, path, explain",
   "23": "graphify reference: query, path, explain",
   "24": "12. Templates and document generation",
@@ -75,8 +75,15 @@
   "73": "types.d.ts",
   "74": "scripts",
   "75": "App.tsx",
+  "76": "ProfileWorkspace.tsx",
+  "77": "profile/routes.ts",
+  "78": "web/eslint.config.js",
   "79": "auth.test.ts",
+  "80": "dependencies",
+  "81": "vitest",
   "82": "Database and local development",
   "83": "Development and security checks",
-  "84": "Initial API contracts"
+  "84": "Initial API contracts",
+  "85": "scripts",
+  "86": "react"
 }

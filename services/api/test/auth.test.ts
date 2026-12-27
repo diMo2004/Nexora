@@ -47,6 +47,24 @@ describe('authentication boundaries', () => {
     });
   });
 
+  it('requires an authenticated owner for profile records and proposals', async () => {
+    const profile = await fetch(`${baseUrl}/me/profile`);
+    assert.equal(profile.status, 401);
+    assert.deepEqual(await profile.json(), {
+      error: 'authentication_required',
+    });
+
+    const proposal = await fetch(`${baseUrl}/me/profile/proposals`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ items: [] }),
+    });
+    assert.equal(proposal.status, 401);
+    assert.deepEqual(await proposal.json(), {
+      error: 'authentication_required',
+    });
+  });
+
   it('rejects malformed registration before database access', async () => {
     const response = await fetch(`${baseUrl}/auth/register`, {
       method: 'POST',
@@ -57,10 +75,13 @@ describe('authentication boundaries', () => {
     assert.deepEqual(await response.json(), { error: 'invalid_credentials' });
   });
 
-  it('reports OAuth providers as disabled until credentials are configured', async () => {
+  it('reports the configured OAuth providers without exposing credentials', async () => {
     const response = await fetch(`${baseUrl}/auth/providers`);
     assert.equal(response.status, 200);
-    assert.deepEqual(await response.json(), { google: false, github: false });
+    const providers = await response.json();
+    assert.deepEqual(Object.keys(providers).sort(), ['github', 'google']);
+    assert.equal(typeof providers.google, 'boolean');
+    assert.equal(typeof providers.github, 'boolean');
   });
 
   it('rejects cross-origin state-changing requests', async () => {

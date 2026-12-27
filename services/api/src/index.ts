@@ -10,6 +10,7 @@ const runtimeSchema = z
       .enum(['development', 'test', 'production'])
       .default('development'),
     DATABASE_URL: z.string().url(),
+    AI_SERVICE_URL: z.string().url().default('http://ai:8000'),
     WEB_ORIGIN: z.string().url().default('http://localhost:5173'),
     SESSION_SECRET: z.string().min(32).optional(),
     GOOGLE_CLIENT_ID: z.string().optional(),

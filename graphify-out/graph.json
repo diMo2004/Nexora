@@ -4,6 +4,19 @@
   "graph": {},
   "nodes": [
     {
+      "id": "services_ai_app_resume_resumeextractionerror",
+      "label": "ResumeExtractionError",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "resumeextractionerror",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L34"
+    },
+    {
       "id": "services_api_src_auth_oauth_identity",
       "label": "Identity",
       "_callable": true,
@@ -92,7 +105,7 @@
       "file_type": "code",
       "norm_label": "account",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L3"
+      "source_location": "L4"
     },
     {
       "id": "services_web_src_app_privacychoices",
@@ -105,7 +118,7 @@
       "file_type": "code",
       "norm_label": "privacychoices",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L5"
+      "source_location": "L6"
     },
     {
       "id": "services_web_src_app_providerstate",
@@ -118,7 +131,124 @@
       "file_type": "code",
       "norm_label": "providerstate",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L4"
+      "source_location": "L5"
+    },
+    {
+      "id": "services_web_src_profileworkspace_field",
+      "label": "Field",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "field",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profilerecord",
+      "label": "ProfileRecord",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "profilerecord",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_web_src_profileworkspace_proposal",
+      "label": "Proposal",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "proposal",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L37"
+    },
+    {
+      "id": "services_web_src_profileworkspace_proposalitem",
+      "label": "ProposalItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "proposalitem",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L27"
+    },
+    {
+      "id": "services_web_src_profileworkspace_recorddata",
+      "label": "RecordData",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "recorddata",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_web_src_profileworkspace_section",
+      "label": "Section",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "section",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_api_src_profile_routes_profiledata",
+      "label": "ProfileData",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "profiledata",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "services_api_src_profile_routes_section",
+      "label": "Section",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "section",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_api_src_profile_routes_verification",
+      "label": "Verification",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "verification",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L26"
     },
     {
       "id": "opencode_plugins_graphify_hasgraph",
@@ -162,11 +292,83 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "file_type": "code",
       "norm_label": "health()",
       "source_file": "services/ai/app/main.py",
-      "source_location": "L7"
+      "source_location": "L12"
+    },
+    {
+      "id": "services_ai_app_main_resume_extract",
+      "label": "resume_extract()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "resume_extract()",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_ai_app_resume_docx_text",
+      "label": "_docx_text()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "_docx_text()",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L38"
+    },
+    {
+      "id": "services_ai_app_resume_extract_resume",
+      "label": "extract_resume()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "extract_resume()",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L128"
+    },
+    {
+      "id": "services_ai_app_resume_pdf_text",
+      "label": "_pdf_text()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "_pdf_text()",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L59"
+    },
+    {
+      "id": "services_ai_app_resume_provisional_records",
+      "label": "_provisional_records()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "_provisional_records()",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L94"
+    },
+    {
+      "id": "services_ai_app_resume_sections",
+      "label": "_sections()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "_sections()",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L74"
     },
     {
       "id": "services_ai_tests_test_health_test_health",
@@ -174,11 +376,83 @@
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "file_type": "code",
       "norm_label": "test_health()",
       "source_file": "services/ai/tests/test_health.py",
       "source_location": "L6"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_extracts_docx_text",
+      "label": "test_extracts_docx_text()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_extracts_docx_text()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L51"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_extracts_pdf_text",
+      "label": "test_extracts_pdf_text()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_extracts_pdf_text()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L40"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_extracts_text_resume_into_unverified_profile_sections",
+      "label": "test_extracts_text_resume_into_unverified_profile_sections()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_extracts_text_resume_into_unverified_profile_sections()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_rejects_extension_that_does_not_match_file_content",
+      "label": "test_rejects_extension_that_does_not_match_file_content()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_rejects_extension_that_does_not_match_file_content()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L35"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_upload_endpoint_limits_empty_and_oversize_files",
+      "label": "test_upload_endpoint_limits_empty_and_oversize_files()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_upload_endpoint_limits_empty_and_oversize_files()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L82"
+    },
+    {
+      "id": "services_ai_tests_test_resume_test_upload_endpoint_returns_only_provisional_extracted_records",
+      "label": "test_upload_endpoint_returns_only_provisional_extracted_records()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_upload_endpoint_returns_only_provisional_extracted_records()",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L71"
     },
     {
       "id": "services_api_src_app_createapp",
@@ -190,7 +464,7 @@
       "file_type": "code",
       "norm_label": "createapp()",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L31"
+      "source_location": "L32"
     },
     {
       "id": "services_api_src_app_log",
@@ -202,7 +476,7 @@
       "file_type": "code",
       "norm_label": "log()",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L16"
+      "source_location": "L17"
     },
     {
       "id": "services_api_src_auth_middleware_requiresameorigin",
@@ -322,7 +596,7 @@
       "file_type": "code",
       "norm_label": "app()",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L11"
+      "source_location": "L12"
     },
     {
       "id": "services_web_src_app_app_deleteaccount",
@@ -334,7 +608,7 @@
       "file_type": "code",
       "norm_label": "deleteaccount()",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L130"
+      "source_location": "L131"
     },
     {
       "id": "services_web_src_app_app_logout",
@@ -346,7 +620,7 @@
       "file_type": "code",
       "norm_label": "logout()",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L107"
+      "source_location": "L108"
     },
     {
       "id": "services_web_src_app_app_saveprivacy",
@@ -358,7 +632,7 @@
       "file_type": "code",
       "norm_label": "saveprivacy()",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L116"
+      "source_location": "L117"
     },
     {
       "id": "services_web_src_app_app_submit",
@@ -370,29 +644,211 @@
       "file_type": "code",
       "norm_label": "submit()",
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L49"
+      "source_location": "L50"
     },
     {
-      "id": "services_api_eslint_config",
-      "label": "api/eslint.config.js",
+      "id": "services_web_src_profileworkspace_fromrecord",
+      "label": "fromRecord()",
+      "_callable": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
       "file_type": "code",
-      "norm_label": "api/eslint.config.js",
-      "source_file": "services/api/eslint.config.js",
-      "source_location": "L1"
+      "norm_label": "fromrecord()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L122"
     },
     {
-      "id": "services_web_eslint_config",
-      "label": "web/eslint.config.js",
+      "id": "services_web_src_profileworkspace_profileworkspace",
+      "label": "ProfileWorkspace()",
+      "_callable": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
       "file_type": "code",
-      "norm_label": "web/eslint.config.js",
-      "source_file": "services/web/eslint.config.js",
-      "source_location": "L1"
+      "norm_label": "profileworkspace()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L165"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_clearform",
+      "label": "clearForm()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "clearform()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L206"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_importresume",
+      "label": "importResume()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "importresume()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L302"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_proposedelete",
+      "label": "proposeDelete()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "proposedelete()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L254"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "label": "refresh()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "refresh()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L191"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_reviewbatch",
+      "label": "reviewBatch()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "reviewbatch()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L369"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_reviewitem",
+      "label": "reviewItem()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "reviewitem()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L336"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_startedit",
+      "label": "startEdit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "startedit()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L212"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "label": "submitManual()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "submitmanual()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L220"
+    },
+    {
+      "id": "services_web_src_profileworkspace_profileworkspace_submitnatural",
+      "label": "submitNatural()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "submitnatural()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L280"
+    },
+    {
+      "id": "services_web_src_profileworkspace_request",
+      "label": "request()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "request()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L149"
+    },
+    {
+      "id": "services_web_src_profileworkspace_torecord",
+      "label": "toRecord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "torecord()",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L131"
+    },
+    {
+      "id": "services_api_src_profile_routes_applyapproveditems",
+      "label": "applyApprovedItems()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "applyapproveditems()",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L203"
+    },
+    {
+      "id": "services_api_src_profile_routes_createproposal",
+      "label": "createProposal()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "createproposal()",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L83"
+    },
+    {
+      "id": "services_api_src_profile_routes_sourceowned",
+      "label": "sourceOwned()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "sourceowned()",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L71"
+    },
+    {
+      "id": "services_api_src_profile_routes_validaterecord",
+      "label": "validateRecord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "validaterecord()",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L54"
     },
     {
       "id": "services_web_package",
@@ -404,83 +860,6 @@
       "norm_label": "web/package.json",
       "source_file": "services/web/package.json",
       "source_location": "L1"
-    },
-    {
-      "id": "services_web_package_dependencies",
-      "label": "dependencies",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "dependencies",
-      "source_file": "services/web/package.json",
-      "source_location": "L13"
-    },
-    {
-      "id": "services_web_package_dependencies_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "react",
-      "source_file": "services/web/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "services_web_package_dependencies_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "react-dom",
-      "source_file": "services/web/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "services_web_package_dependencies_tailwindcss",
-      "label": "tailwindcss",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "tailwindcss",
-      "source_file": "services/web/package.json",
-      "source_location": "L16"
-    },
-    {
-      "id": "services_web_package_dependencies_tailwindcss_vite",
-      "label": "@tailwindcss/vite",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "@tailwindcss/vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L14"
-    },
-    {
-      "id": "services_web_package_dependencies_vite",
-      "label": "vite",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "vite",
-      "source_file": "services/web/package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "services_web_package_dependencies_vitejs_plugin_react",
-      "label": "@vitejs/plugin-react",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "@vitejs/plugin-react",
-      "source_file": "services/web/package.json",
-      "source_location": "L15"
     },
     {
       "id": "services_web_package_name",
@@ -505,72 +884,6 @@
       "source_location": "L3"
     },
     {
-      "id": "services_web_package_scripts",
-      "label": "scripts",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "scripts",
-      "source_file": "services/web/package.json",
-      "source_location": "L6"
-    },
-    {
-      "id": "services_web_package_scripts_build",
-      "label": "build",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "build",
-      "source_file": "services/web/package.json",
-      "source_location": "L8"
-    },
-    {
-      "id": "services_web_package_scripts_dev",
-      "label": "dev",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "dev",
-      "source_file": "services/web/package.json",
-      "source_location": "L7"
-    },
-    {
-      "id": "services_web_package_scripts_lint",
-      "label": "lint",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "lint",
-      "source_file": "services/web/package.json",
-      "source_location": "L10"
-    },
-    {
-      "id": "services_web_package_scripts_test",
-      "label": "test",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "test",
-      "source_file": "services/web/package.json",
-      "source_location": "L11"
-    },
-    {
-      "id": "services_web_package_scripts_typecheck",
-      "label": "typecheck",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "typecheck",
-      "source_file": "services/web/package.json",
-      "source_location": "L9"
-    },
-    {
       "id": "services_web_package_type",
       "label": "type",
       "_origin": "ast",
@@ -591,28 +904,6 @@
       "norm_label": "version",
       "source_file": "services/web/package.json",
       "source_location": "L4"
-    },
-    {
-      "id": "services_web_src_app_test",
-      "label": "app.test.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "app.test.tsx",
-      "source_file": "services/web/src/app.test.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_web_src_main",
-      "label": "main.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "code",
-      "norm_label": "main.tsx",
-      "source_file": "services/web/src/main.tsx",
-      "source_location": "L1"
     },
     {
       "id": "services_web_src_test_setup",
@@ -648,39 +939,6 @@
       "source_location": "L1"
     },
     {
-      "id": "ref_eslint_js",
-      "label": "@eslint/js",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "@eslint/js",
-      "source_file": "services/web/package.json",
-      "source_location": "L22"
-    },
-    {
-      "id": "ref_eslint_plugin_react_hooks",
-      "label": "eslint-plugin-react-hooks",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-hooks",
-      "source_file": "services/web/package.json",
-      "source_location": "L26"
-    },
-    {
-      "id": "ref_eslint_plugin_react_refresh",
-      "label": "eslint-plugin-react-refresh",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-refresh",
-      "source_file": "services/web/package.json",
-      "source_location": "L27"
-    },
-    {
       "id": "ref_jsdom",
       "label": "jsdom",
       "_origin": "ast",
@@ -690,28 +948,6 @@
       "norm_label": "jsdom",
       "source_file": "services/web/package.json",
       "source_location": "L32"
-    },
-    {
-      "id": "ref_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "react",
-      "source_file": "services/web/package.json",
-      "source_location": "L18"
-    },
-    {
-      "id": "ref_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "react-dom",
-      "source_file": "services/web/package.json",
-      "source_location": "L19"
     },
     {
       "id": "ref_tailwindcss",
@@ -745,17 +981,6 @@
       "norm_label": "@testing-library/jest-dom",
       "source_file": "services/web/package.json",
       "source_location": "L34"
-    },
-    {
-      "id": "ref_testing_library_react",
-      "label": "@testing-library/react",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "@testing-library/react",
-      "source_file": "services/web/package.json",
-      "source_location": "L33"
     },
     {
       "id": "ref_types_react",
@@ -800,17 +1025,6 @@
       "norm_label": "@vitejs/plugin-react",
       "source_file": "services/web/package.json",
       "source_location": "L15"
-    },
-    {
-      "id": "ref_vitest",
-      "label": "vitest",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
-      "file_type": "concept",
-      "norm_label": "vitest",
-      "source_file": "services/web/package.json",
-      "source_location": "L31"
     },
     {
       "id": "services_web_package_json_ref_eslint",
@@ -921,6 +1135,17 @@
       "norm_label": "connect-pg-simple",
       "source_file": "services/api/package.json",
       "source_location": "L18"
+    },
+    {
+      "id": "ref_cors",
+      "label": "cors",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "cors",
+      "source_file": "services/api/package.json",
+      "source_location": "L19"
     },
     {
       "id": "ref_helmet",
@@ -2808,9 +3033,42 @@
       "label": "get",
       "_origin": "ast",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "file_type": "code",
       "norm_label": "get",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "jsonresponse",
+      "label": "JSONResponse",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "jsonresponse",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "post",
+      "label": "post",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "post",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "request",
+      "label": "Request",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "request",
       "source_file": "",
       "source_location": ""
     },
@@ -2819,10 +3077,21 @@
       "label": "main.py",
       "_origin": "ast",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "file_type": "code",
       "norm_label": "main.py",
       "source_file": "services/ai/app/main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_ai_app_resume",
+      "label": "resume.py",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "resume.py",
+      "source_file": "services/ai/app/resume.py",
       "source_location": "L1"
     },
     {
@@ -2830,11 +3099,44 @@
       "label": "test_health.py",
       "_origin": "ast",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "file_type": "code",
       "norm_label": "test_health.py",
       "source_file": "services/ai/tests/test_health.py",
       "source_location": "L1"
+    },
+    {
+      "id": "services_ai_tests_test_resume",
+      "label": "test_resume.py",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "test_resume.py",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "valueerror",
+      "label": "ValueError",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "code",
+      "norm_label": "valueerror",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "services_ai_app_resume_rationale_35",
+      "label": "Raised for unsupported or malformed resume uploads.",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "file_type": "rationale",
+      "norm_label": "raised for unsupported or malformed resume uploads.",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L35"
     },
     {
       "id": "agents_skills_graphify_references_query",
@@ -6205,7 +6507,7 @@
       "file_type": "code",
       "norm_label": "pgsession",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L15"
+      "source_location": "L16"
     },
     {
       "id": "services_api_src_auth_middleware",
@@ -6272,17 +6574,6 @@
       "norm_label": "dummypasswordhash",
       "source_file": "services/api/src/auth/routes.ts",
       "source_location": "L26"
-    },
-    {
-      "id": "ref_cors",
-      "label": "cors",
-      "_origin": "ast",
-      "community": 68,
-      "community_name": "app.ts",
-      "file_type": "concept",
-      "norm_label": "cors",
-      "source_file": "services/api/package.json",
-      "source_location": "L19"
     },
     {
       "id": "ref_express",
@@ -6403,7 +6694,7 @@
       "file_type": "code",
       "norm_label": "port",
       "source_file": "services/api/src/index.ts",
-      "source_location": "L64"
+      "source_location": "L65"
     },
     {
       "id": "services_api_src_index_runtimeschema",
@@ -7371,6 +7662,171 @@
       "source_location": "L1"
     },
     {
+      "id": "services_web_src_profileworkspace",
+      "label": "ProfileWorkspace.tsx",
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "profileworkspace.tsx",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_src_profileworkspace_fields",
+      "label": "fields",
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "fields",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L53"
+    },
+    {
+      "id": "services_web_src_profileworkspace_sectionnames",
+      "label": "sectionNames",
+      "_origin": "ast",
+      "community": 76,
+      "community_name": "ProfileWorkspace.tsx",
+      "file_type": "code",
+      "norm_label": "sectionnames",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "services_api_src_profile_routes",
+      "label": "profile/routes.ts",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "profile/routes.ts",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_profile_routes_dataschemas",
+      "label": "dataSchemas",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "dataschemas",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "services_api_src_profile_routes_profilerouter",
+      "label": "profileRouter",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "profilerouter",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_api_src_profile_routes_proposalitemschema",
+      "label": "proposalItemSchema",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "proposalitemschema",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L62"
+    },
+    {
+      "id": "services_api_src_profile_routes_sections",
+      "label": "sections",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "sections",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "services_api_src_profile_routes_sectionschema",
+      "label": "sectionSchema",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "sectionschema",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_api_src_profile_routes_verificationschema",
+      "label": "verificationSchema",
+      "_origin": "ast",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "file_type": "code",
+      "norm_label": "verificationschema",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_api_eslint_config",
+      "label": "api/eslint.config.js",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "file_type": "code",
+      "norm_label": "api/eslint.config.js",
+      "source_file": "services/api/eslint.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_eslint_config",
+      "label": "web/eslint.config.js",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "file_type": "code",
+      "norm_label": "web/eslint.config.js",
+      "source_file": "services/web/eslint.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_eslint_js",
+      "label": "@eslint/js",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "@eslint/js",
+      "source_file": "services/web/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_eslint_plugin_react_hooks",
+      "label": "eslint-plugin-react-hooks",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-hooks",
+      "source_file": "services/web/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "ref_eslint_plugin_react_refresh",
+      "label": "eslint-plugin-react-refresh",
+      "_origin": "ast",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-refresh",
+      "source_file": "services/web/package.json",
+      "source_location": "L27"
+    },
+    {
       "id": "services_api_test_auth_test",
       "label": "auth.test.ts",
       "_origin": "ast",
@@ -7701,6 +8157,127 @@
       "source_location": "L26"
     },
     {
+      "id": "services_web_package_dependencies",
+      "label": "dependencies",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "dependencies",
+      "source_file": "services/web/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "services_web_package_dependencies_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "react",
+      "source_file": "services/web/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_web_package_dependencies_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "react-dom",
+      "source_file": "services/web/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_web_package_dependencies_tailwindcss",
+      "label": "tailwindcss",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "tailwindcss",
+      "source_file": "services/web/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_web_package_dependencies_tailwindcss_vite",
+      "label": "@tailwindcss/vite",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@tailwindcss/vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_web_package_dependencies_vite",
+      "label": "vite",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "vite",
+      "source_file": "services/web/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_web_package_dependencies_vitejs_plugin_react",
+      "label": "@vitejs/plugin-react",
+      "_origin": "ast",
+      "community": 80,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "@vitejs/plugin-react",
+      "source_file": "services/web/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_web_src_app_test",
+      "label": "app.test.tsx",
+      "_origin": "ast",
+      "community": 81,
+      "community_name": "vitest",
+      "file_type": "code",
+      "norm_label": "app.test.tsx",
+      "source_file": "services/web/src/app.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_src_profileworkspace_test",
+      "label": "ProfileWorkspace.test.tsx",
+      "_origin": "ast",
+      "community": 81,
+      "community_name": "vitest",
+      "file_type": "code",
+      "norm_label": "profileworkspace.test.tsx",
+      "source_file": "services/web/src/ProfileWorkspace.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_testing_library_react",
+      "label": "@testing-library/react",
+      "_origin": "ast",
+      "community": 81,
+      "community_name": "vitest",
+      "file_type": "concept",
+      "norm_label": "@testing-library/react",
+      "source_file": "services/web/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "_origin": "ast",
+      "community": 81,
+      "community_name": "vitest",
+      "file_type": "concept",
+      "norm_label": "vitest",
+      "source_file": "services/web/package.json",
+      "source_location": "L31"
+    },
+    {
       "id": "docs_database_and_local_development",
       "label": "database-and-local-development.md",
       "_origin": "ast",
@@ -7758,7 +8335,7 @@
       "node_kind": "heading",
       "norm_label": "runtime and logging",
       "source_file": "docs/database-and-local-development.md",
-      "source_location": "L37"
+      "source_location": "L52"
     },
     {
       "id": "docs_development_tooling",
@@ -7830,7 +8407,7 @@
       "node_kind": "heading",
       "norm_label": "run the complete github actions workflow",
       "source_file": "docs/development-tooling.md",
-      "source_location": "L81"
+      "source_location": "L79"
     },
     {
       "id": "docs_development_tooling_update_the_ai_service_virtual_environment",
@@ -7842,7 +8419,7 @@
       "node_kind": "heading",
       "norm_label": "update the ai service virtual environment",
       "source_file": "docs/development-tooling.md",
-      "source_location": "L103"
+      "source_location": "L101"
     },
     {
       "id": "docs_development_tooling_user_side_phase_1_completion_steps",
@@ -7854,7 +8431,7 @@
       "node_kind": "heading",
       "norm_label": "user-side phase 1 completion steps",
       "source_file": "docs/development-tooling.md",
-      "source_location": "L79"
+      "source_location": "L77"
     },
     {
       "id": "docs_development_tooling_verify_google_github_oauth_and_password_recovery",
@@ -7866,7 +8443,7 @@
       "node_kind": "heading",
       "norm_label": "verify google/github oauth and password recovery",
       "source_file": "docs/development-tooling.md",
-      "source_location": "L121"
+      "source_location": "L119"
     },
     {
       "id": "docs_development_tooling_verify_production_tls",
@@ -7878,7 +8455,7 @@
       "node_kind": "heading",
       "norm_label": "verify production tls",
       "source_file": "docs/development-tooling.md",
-      "source_location": "L140"
+      "source_location": "L143"
     },
     {
       "id": "docs_api_contracts",
@@ -7917,6 +8494,18 @@
       "source_location": "L1"
     },
     {
+      "id": "docs_api_contracts_master_career_profile",
+      "label": "Master career profile",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "Initial API contracts",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "master career profile",
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L33"
+    },
+    {
       "id": "docs_api_contracts_service_boundaries",
       "label": "Service boundaries",
       "_origin": "ast",
@@ -7926,7 +8515,106 @@
       "node_kind": "heading",
       "norm_label": "service boundaries",
       "source_file": "docs/api-contracts.md",
-      "source_location": "L33"
+      "source_location": "L68"
+    },
+    {
+      "id": "services_web_package_scripts",
+      "label": "scripts",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "scripts",
+      "source_file": "services/web/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_web_package_scripts_build",
+      "label": "build",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "build",
+      "source_file": "services/web/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "services_web_package_scripts_dev",
+      "label": "dev",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "dev",
+      "source_file": "services/web/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_web_package_scripts_lint",
+      "label": "lint",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "lint",
+      "source_file": "services/web/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_web_package_scripts_test",
+      "label": "test",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "test",
+      "source_file": "services/web/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_web_package_scripts_typecheck",
+      "label": "typecheck",
+      "_origin": "ast",
+      "community": 85,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "typecheck",
+      "source_file": "services/web/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "services_web_src_main",
+      "label": "main.tsx",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "react",
+      "file_type": "code",
+      "norm_label": "main.tsx",
+      "source_file": "services/web/src/main.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "react",
+      "file_type": "concept",
+      "norm_label": "react",
+      "source_file": "services/web/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "ref_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "react",
+      "file_type": "concept",
+      "norm_label": "react-dom",
+      "source_file": "services/web/package.json",
+      "source_location": "L19"
     },
     {
       "id": "docs_01_nexora_master_development_checklist",
@@ -8133,54 +8821,6 @@
       "source_location": "L5"
     },
     {
-      "id": "ref_app_js",
-      "label": "ref_app_js",
-      "_origin": "semantic",
-      "community": 0,
-      "community_name": "web/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_app_js",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_globals",
-      "label": "ref_globals",
-      "_origin": "semantic",
-      "community": 0,
-      "community_name": "web/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_globals",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_typescript_eslint",
-      "label": "ref_typescript_eslint",
-      "_origin": "semantic",
-      "community": 0,
-      "community_name": "web/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_typescript_eslint",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "services_web_src_style",
-      "label": "services_web_src_style",
-      "_origin": "semantic",
-      "community": 0,
-      "community_name": "web/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "services_web_src_style",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "ref_fs",
       "label": "ref_fs",
       "_origin": "semantic",
@@ -8209,7 +8849,7 @@
       "label": "fastapi",
       "_origin": "semantic",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "external": true,
       "file_type": "concept",
       "norm_label": "fastapi",
@@ -8221,22 +8861,10 @@
       "label": "fastapi_testclient",
       "_origin": "semantic",
       "community": 21,
-      "community_name": "main.py",
+      "community_name": "test_resume.py",
       "external": true,
       "file_type": "concept",
       "norm_label": "fastapi_testclient",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_node_crypto",
-      "label": "ref_node_crypto",
-      "_origin": "semantic",
-      "community": 68,
-      "community_name": "app.ts",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_node_crypto",
       "source_file": "",
       "type": "external"
     },
@@ -8289,6 +8917,42 @@
       "type": "external"
     },
     {
+      "id": "ref_node_crypto",
+      "label": "ref_node_crypto",
+      "_origin": "semantic",
+      "community": 77,
+      "community_name": "profile/routes.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_crypto",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_globals",
+      "label": "ref_globals",
+      "_origin": "semantic",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_globals",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_typescript_eslint",
+      "label": "ref_typescript_eslint",
+      "_origin": "semantic",
+      "community": 78,
+      "community_name": "web/eslint.config.js",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_typescript_eslint",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ref_node_assert",
       "label": "ref_node_assert",
       "_origin": "semantic",
@@ -8323,6 +8987,140 @@
       "norm_label": "ref_node_test",
       "source_file": "",
       "type": "external"
+    },
+    {
+      "id": "ref_app_js",
+      "label": "ref_app_js",
+      "_origin": "semantic",
+      "community": 81,
+      "community_name": "vitest",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_app_js",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "services_web_src_style",
+      "label": "services_web_src_style",
+      "_origin": "semantic",
+      "community": 86,
+      "community_name": "react",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "services_web_src_style",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "fastapi_responses",
+      "label": "fastapi_responses",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "fastapi_responses",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "fitz",
+      "label": "fitz",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "fitz",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "io",
+      "label": "io",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "io",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "pathlib",
+      "label": "pathlib",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "pathlib",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "pytest",
+      "label": "pytest",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "pytest",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "re",
+      "label": "re",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "re",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "urllib_parse",
+      "label": "urllib_parse",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "urllib_parse",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "xml_etree",
+      "label": "xml_etree",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "xml_etree",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "zipfile",
+      "label": "zipfile",
+      "community": 21,
+      "community_name": "test_resume.py",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "zipfile",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_profileworkspace_js",
+      "label": "ref_profileworkspace_js",
+      "community": 81,
+      "community_name": "vitest",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_profileworkspace_js",
+      "source_file": "",
+      "type": "external"
     }
   ],
   "links": [
@@ -8351,6 +9149,150 @@
       "weight": 1.0
     },
     {
+      "source": "services_ai_app_main_resume_extract",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_docx_text",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_extract_resume",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_extract_resume",
+      "target": "services_ai_app_resume_pdf_text",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_extract_resume",
+      "target": "services_ai_app_resume_docx_text",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_extract_resume",
+      "target": "services_ai_app_resume_provisional_records",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L154",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_pdf_text",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume_provisional_records",
+      "target": "services_ai_app_resume_sections",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume_test_extracts_docx_text",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume_test_extracts_pdf_text",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume_test_extracts_text_resume_into_unverified_profile_sections",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume_test_rejects_extension_that_does_not_match_file_content",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
       "source": "services_api_src_app_createapp",
       "target": "services_api_src_app_log",
       "relation": "calls",
@@ -8359,7 +9301,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -8371,7 +9313,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L71",
+      "source_location": "L72",
       "weight": 1.0
     },
     {
@@ -8383,7 +9325,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L93",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -8395,7 +9337,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -8435,6 +9377,222 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_src_profile_routes_applyapproveditems",
+      "target": "services_api_src_profile_routes_validaterecord",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes_createproposal",
+      "target": "services_api_src_profile_routes_validaterecord",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes_createproposal",
+      "target": "services_api_src_profile_routes_sourceowned",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_importresume",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L326",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_proposedelete",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L256",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_proposedelete",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L270",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L193",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_reviewbatch",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L374",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_reviewbatch",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L383",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_reviewitem",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L344",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_reviewitem",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L361",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_startedit",
+      "target": "services_web_src_profileworkspace_fromrecord",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L215",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "target": "services_web_src_profileworkspace_torecord",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "target": "services_web_src_profileworkspace_profileworkspace_clearform",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L242",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitnatural",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L284",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace_submitnatural",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
       "source": "services_api_src_auth_routes",
       "target": "services_api_src_auth_routes_publicuser",
       "relation": "contains",
@@ -8459,6 +9617,102 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_applyapproveditems",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L203",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_validaterecord",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_createproposal",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_refresh",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_startedit",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_proposedelete",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_reviewitem",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L336",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_reviewbatch",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L369",
+      "weight": 1.0
+    },
+    {
       "source": "services_ai_app_main_health",
       "target": "get",
       "relation": "references",
@@ -8467,7 +9721,19 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "services/ai/app/main.py",
-      "source_location": "L6",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main_resume_extract",
+      "target": "post",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -8504,6 +9770,114 @@
       "context": "import",
       "source_file": "package.json",
       "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "re",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "zipfile",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "fitz",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "fitz",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "pytest",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -8904,6 +10278,18 @@
     },
     {
       "source": "services_api_src_app",
+      "target": "services_api_src_profile_routes_profilerouter",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
       "target": "services_api_src_auth_routes_authrouter",
       "relation": "imports",
       "_origin": "ast",
@@ -9044,6 +10430,18 @@
       "context": "import",
       "source_file": "services/api/src/me/routes.ts",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -9312,7 +10710,7 @@
     },
     {
       "source": "services_ai_app_main",
-      "target": "fastapi",
+      "target": "urllib_parse",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -9320,6 +10718,78 @@
       "context": "import",
       "source_file": "services/ai/app/main.py",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "services_ai_app_resume",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "io",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "xml_etree",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -9344,6 +10814,66 @@
       "context": "import",
       "source_file": "services/ai/tests/test_health.py",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_app_main",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_app_resume",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "io",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "zipfile",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "fastapi_testclient",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -9440,6 +10970,18 @@
       "context": "import",
       "source_file": "services/api/src/app.ts",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_profile_routes",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -9949,6 +11491,67 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_src_profile_routes",
+      "target": "ref_node_crypto",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "ref_express",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "ref_zod",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "ref_pg",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L4",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
       "source": "services_api_src_types_connect_pg_simple_d",
       "target": "ref_express_session",
       "relation": "imports_from",
@@ -10120,6 +11723,18 @@
       "weight": 1.0
     },
     {
+      "source": "services_web_src_app",
+      "target": "ref_profileworkspace_js",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
       "source": "services_web_src_app_test",
       "target": "ref_testing_library_react",
       "relation": "imports_from",
@@ -10204,6 +11819,54 @@
       "weight": 1.0
     },
     {
+      "source": "services_web_src_profileworkspace",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_test",
+      "target": "ref_testing_library_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/ProfileWorkspace.test.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_test",
+      "target": "ref_vitest",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/ProfileWorkspace.test.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_test",
+      "target": "ref_profileworkspace_js",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/ProfileWorkspace.test.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
       "source": "services_web_src_test_setup",
       "target": "ref_testing_library_jest_dom",
       "relation": "imports_from",
@@ -10273,6 +11936,30 @@
       "context": "import",
       "source_file": "services/web/vitest.config.ts",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main_resume_extract",
+      "target": "request",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main_resume_extract",
+      "target": "jsonresponse",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "return_type",
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -13137,13 +14824,24 @@
     },
     {
       "source": "docs_api_contracts_initial_api_contracts",
-      "target": "docs_api_contracts_service_boundaries",
+      "target": "docs_api_contracts_master_career_profile",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/api-contracts.md",
       "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_api_contracts_initial_api_contracts",
+      "target": "docs_api_contracts_service_boundaries",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -13187,7 +14885,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/database-and-local-development.md",
-      "source_location": "L37",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -13242,7 +14940,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
-      "source_location": "L79",
+      "source_location": "L77",
       "weight": 1.0
     },
     {
@@ -13253,7 +14951,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
-      "source_location": "L103",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -13264,7 +14962,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
-      "source_location": "L121",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -13275,7 +14973,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
-      "source_location": "L140",
+      "source_location": "L143",
       "weight": 1.0
     },
     {
@@ -13286,7 +14984,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/development-tooling.md",
-      "source_location": "L81",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -14804,7 +16502,84 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/ai/app/main.py",
-      "source_location": "L7",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main",
+      "target": "services_ai_app_main_resume_extract",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_extract_resume",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_docx_text",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_pdf_text",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_sections",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_resume",
+      "target": "services_ai_app_resume_provisional_records",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L94",
       "weight": 1.0
     },
     {
@@ -14816,6 +16591,72 @@
       "confidence_score": 1.0,
       "source_file": "services/ai/tests/test_health.py",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_extracts_text_resume_into_unverified_profile_sections",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_rejects_extension_that_does_not_match_file_content",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_extracts_pdf_text",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_extracts_docx_text",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_upload_endpoint_returns_only_provisional_extracted_records",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_tests_test_resume",
+      "target": "services_ai_tests_test_resume_test_upload_endpoint_limits_empty_and_oversize_files",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -15310,7 +17151,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/app.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -15321,7 +17162,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/app.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -15332,7 +17173,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/app.ts",
-      "source_location": "L31",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -15574,7 +17415,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/index.ts",
-      "source_location": "L64",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -15597,6 +17438,116 @@
       "confidence_score": 1.0,
       "source_file": "services/api/src/me/routes.ts",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_sectionschema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_verificationschema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_section",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_verification",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_profiledata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_dataschemas",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_proposalitemschema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_profilerouter",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_sourceowned",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_profile_routes",
+      "target": "services_api_src_profile_routes_sections",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/profile/routes.ts",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -16102,7 +18053,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -16113,7 +18064,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -16124,7 +18075,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -16135,7 +18086,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -16146,7 +18097,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L107",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -16157,7 +18108,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L116",
+      "source_location": "L117",
       "weight": 1.0
     },
     {
@@ -16168,7 +18119,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L130",
+      "source_location": "L131",
       "weight": 1.0
     },
     {
@@ -16179,7 +18130,183 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/src/App.tsx",
-      "source_location": "L49",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_fromrecord",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_torecord",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_section",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_recorddata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_profilerecord",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_proposalitem",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_proposal",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_sectionnames",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_field",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace",
+      "target": "services_web_src_profileworkspace_fields",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_clearform",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_submitmanual",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L220",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_submitnatural",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L280",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_profileworkspace_profileworkspace",
+      "target": "services_web_src_profileworkspace_profileworkspace_importresume",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/ProfileWorkspace.tsx",
+      "source_location": "L302",
       "weight": 1.0
     },
     {
@@ -16419,6 +18546,17 @@
       "source_file": "services/api/test/health.test.ts"
     },
     {
+      "source": "services_ai_app_resume_resumeextractionerror",
+      "target": "valueerror",
+      "relation": "inherits",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
       "source": "opencode_plugins_graphify_rationale_10",
       "target": "opencode_plugins_graphify",
       "relation": "rationale_for",
@@ -16430,6 +18568,17 @@
       "weight": 1.0
     },
     {
+      "source": "services_ai_app_resume_rationale_35",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/ai/app/resume.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
       "source": "services_api_src_app_createapp",
       "target": "services_api_src_auth_middleware_requireuser",
       "relation": "indirect_call",
@@ -16438,7 +18587,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "services/api/src/app.ts",
-      "source_location": "L93",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -16452,8 +18601,42 @@
       "source_file": "services/api/src/auth/routes.ts",
       "source_location": "L125",
       "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_web_src_profileworkspace_request",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L266",
+      "weight": 1.0
+    },
+    {
+      "source": "services_ai_app_main_resume_extract",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "uses",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "services/ai/app/main.py",
+      "source_location": "L23",
+      "weight": 0.8
+    },
+    {
+      "source": "services_ai_tests_test_resume_test_rejects_extension_that_does_not_match_file_content",
+      "target": "services_ai_app_resume_resumeextractionerror",
+      "relation": "uses",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "services/ai/tests/test_resume.py",
+      "source_location": "L36",
+      "weight": 0.8
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f0c2690851e71def3665f35e17c794d975838c0d"
+  "built_at_commit": "eb923348bddb78cff2f2408f12b25200a05247bc"
 }

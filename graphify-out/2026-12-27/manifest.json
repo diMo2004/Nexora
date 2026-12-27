@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "services/api/src/app.ts": {
-    "mtime": 1798202485.5071385,
-    "seen": 1798203905.601666,
-    "ast_hash": "8f4ccbb7c645a25bd473dd5a4c89b7dc",
+    "mtime": 1798368290.5423613,
+    "seen": 1798369464.8983011,
+    "ast_hash": "6d01d79466c9c137c350c2666011088a",
     "semantic_hash": ""
   },
   "services/api/src/index.ts": {
@@ -390,15 +390,15 @@
     "semantic_hash": ""
   },
   "compose.yaml": {
-    "mtime": 1798356484.1782362,
-    "seen": 1798366117.3866782,
-    "ast_hash": "dedcd5f966e441d8e95b05bf3a35edd3",
+    "mtime": 1798368353.886511,
+    "seen": 1798369464.9066772,
+    "ast_hash": "54bb4ce3f7ba56a83a804ca754b03f4f",
     "semantic_hash": ""
   },
   "docs/01_Nexora_Master_Development_Checklist.md": {
-    "mtime": 1798366097.2355375,
-    "seen": 1798366117.3866796,
-    "ast_hash": "4c4f96d6d6fd81ed6f20d439ff14f9bf",
+    "mtime": 1798369246.53749,
+    "seen": 1798369464.9066787,
+    "ast_hash": "ad5944f88c5274065bbc39f97240ec10",
     "semantic_hash": ""
   },
   "docs/02_Nexora_Product_and_Technical_Bible.md": {
@@ -408,15 +408,15 @@
     "semantic_hash": ""
   },
   "docs/03_Nexora_Implementation_Tracker.md": {
-    "mtime": 1798366150.1699352,
-    "seen": 1798366156.7821014,
-    "ast_hash": "3406df4801c7b0f480dcca3f0fe182d7",
+    "mtime": 1798369246.7087495,
+    "seen": 1798369464.9067974,
+    "ast_hash": "89c0dd2c73f76d57d89561776727bc8b",
     "semantic_hash": ""
   },
   "services/ai/requirements.txt": {
-    "mtime": 1798146953.7289352,
-    "seen": 1798147231.231214,
-    "ast_hash": "e1377148e82c0d1277fc7429a9f45273",
+    "mtime": 1798368807.5540123,
+    "seen": 1798369464.9070199,
+    "ast_hash": "be7c5813a22d3655eb8da57656af4832",
     "semantic_hash": ""
   },
   "services/web/index.html": {
@@ -528,9 +528,9 @@
     "semantic_hash": ""
   },
   "docs/development-tooling.md": {
-    "mtime": 1798356493.7300627,
-    "seen": 1798366117.3869946,
-    "ast_hash": "d68b33b650a74a271a3f4c670c17ea29",
+    "mtime": 1798369292.4567564,
+    "seen": 1798369464.9070182,
+    "ast_hash": "a093705c07dffeacc434bdb2216afef6",
     "semantic_hash": ""
   }
 }

@@ -10,6 +10,7 @@ import { requireUser, requireSameOrigin } from './auth/middleware.js';
 import { configureOAuth, passport } from './auth/oauth.js';
 import { pool } from './db/pool.js';
 import { meRouter } from './me/routes.js';
+import { profileRouter } from './profile/routes.js';
 
 configureOAuth();
 const PgSession = connectPgSimple(session);
@@ -90,6 +91,12 @@ export function createApp() {
     response.json({ status: 'ok', service: 'api' }),
   );
   app.use('/auth', authRouter);
+  app.use(
+    '/me/profile',
+    requireUser,
+    requireSameOrigin(webOrigin),
+    profileRouter,
+  );
   app.use('/me', requireUser, requireSameOrigin(webOrigin), meRouter);
   app.use(
     (

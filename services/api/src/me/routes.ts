@@ -81,7 +81,15 @@ meRouter.patch('/privacy', async (request, response, next) => {
 
 meRouter.get('/export', async (request, response, next) => {
   try {
-    const [user, workspace, privacy, providers] = await Promise.all([
+    const [
+      user,
+      workspace,
+      privacy,
+      providers,
+      profileRecords,
+      profileVersions,
+      profileSources,
+    ] = await Promise.all([
       pool.query('SELECT id, email, created_at FROM users WHERE id = $1', [
         request.user!.id,
       ]),
@@ -97,6 +105,26 @@ meRouter.get('/export', async (request, response, next) => {
         'SELECT provider, created_at FROM oauth_accounts WHERE user_id = $1',
         [request.user!.id],
       ),
+      pool.query(
+        `SELECT id, section, data, source_id, verification_state, supporting_record_id,
+                created_profile_version, updated_profile_version, deleted_profile_version,
+                used_in_resume_versions, created_at, updated_at
+         FROM profile_records WHERE user_id = $1 ORDER BY created_at, id`,
+        [request.user!.id],
+      ),
+      pool.query(
+        `SELECT version, snapshot, change_summary, created_at FROM profile_versions
+         WHERE user_id = $1 ORDER BY version`,
+        [request.user!.id],
+      ),
+      pool.query(
+        `SELECT id, source_type, original_filename, media_type, content_sha256,
+                extracted_text, retained_original,
+                CASE WHEN retained_original THEN encode(original_file, 'base64') ELSE NULL END AS original_file_base64,
+                created_at
+         FROM profile_sources WHERE user_id = $1 ORDER BY created_at, id`,
+        [request.user!.id],
+      ),
     ]);
     response.setHeader(
       'Content-Disposition',
@@ -108,6 +136,11 @@ meRouter.get('/export', async (request, response, next) => {
       workspace: workspace.rows[0],
       privacy: privacy.rows[0],
       linkedProviders: providers.rows,
+      masterProfile: {
+        records: profileRecords.rows,
+        versions: profileVersions.rows,
+        sources: profileSources.rows,
+      },
     });
   } catch (error) {
     next(error);

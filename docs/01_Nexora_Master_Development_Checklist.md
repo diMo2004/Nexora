@@ -53,21 +53,23 @@
 
 ## Phase 2 — Master career profile and provenance
 
-- [ ] Define structured, typed records for skills, experiences, internships, projects, education, achievements, certifications, and relevant additional sections.
-- [ ] Define profile versions and change history.
-- [ ] Define evidence/source records and provenance metadata: source type, supporting experience/project, verification state, timestamps, active profile version, and resume versions using the claim where applicable.
-- [ ] Support manual structured profile creation and editing.
-- [ ] Support resume upload and extraction into provisional structured records.
-- [ ] Preserve the original uploaded resume as a source reference according to retention choices.
-- [ ] Clearly distinguish extracted, user-confirmed, and evidence-supported facts.
-- [ ] Never treat model extraction alone as independent verification.
-- [ ] Support natural-language profile updates as structured proposals, not direct mutations.
-- [ ] Resolve ambiguous references by asking the user; do not guess which internship/project/record is intended.
-- [ ] Group proposals by profile section and show additions, deletions, and modifications.
-- [ ] Allow individual and whole-batch approval/rejection.
-- [ ] Validate proposals and provenance even after user approval.
-- [ ] Commit only approved changes transactionally; create a profile version and audit event.
-- [ ] Keep agent preferences separate from career facts.
+- [x] Define structured, typed records for skills, experiences, internships, projects, education, achievements, certifications, and relevant additional sections.
+- [x] Define profile versions and change history.
+- [x] Define evidence/source records and provenance metadata: source type, supporting experience/project, verification state, timestamps, active profile version, and resume versions using the claim where applicable.
+- [x] Support manual structured profile creation and editing.
+- [x] Support resume upload and extraction into provisional structured records.
+- [x] Preserve the original uploaded resume as a source reference according to retention choices.
+- [x] Clearly distinguish extracted, user-confirmed, and evidence-supported facts.
+- [x] Never treat model extraction alone as independent verification.
+- [x] Support natural-language profile updates as structured proposals, not direct mutations.
+- [x] Resolve ambiguous references by asking the user; do not guess which internship/project/record is intended.
+- [x] Group proposals by profile section and show additions, deletions, and modifications.
+- [x] Allow individual and whole-batch approval/rejection.
+- [x] Validate proposals and provenance even after user approval.
+- [x] Commit only approved changes transactionally; create a profile version and audit event.
+- [x] Keep agent preferences separate from career facts.
+
+**Completion evidence (2026-12-27):** Migration `002_master_profile.sql` applied to a disposable PostgreSQL database; API workflow verified create/approve, evidence-backed claims, edit, batch approval, rejection without mutation, ambiguous-update clarification, resume extraction, and retained-file account export. `npm run typecheck`, `npm run lint`, `npm test` (10 tests), `npm run format:check`, AI Ruff check/format, and AI pytest (7 tests) passed. Resume extraction is local and deterministic; the current natural-language parser intentionally handles explicit skill/project additions and requests clarification otherwise. No external model is called.
 
 **Gate:** The profile is structured and editable; extracted data is reviewable; updates follow proposal → validation → diff → approval → transactional commit; every important claim has appropriate provenance.
 

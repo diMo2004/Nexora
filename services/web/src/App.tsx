@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { ProfileWorkspace } from './ProfileWorkspace.js';
 
 type Account = { id: string; email: string };
 type ProviderState = { google: boolean; github: boolean };
@@ -172,7 +173,7 @@ export function App() {
           every claim grounded, and stay in control.
         </p>
         {user ? (
-          <div className="auth-card" aria-live="polite">
+          <div className="auth-card account-card" aria-live="polite">
             <p className="eyebrow">PRIVATE WORKSPACE</p>
             <p className="signed-in">Signed in as {user.email}</p>
             <div className="oauth-actions">
@@ -239,6 +240,7 @@ export function App() {
                 Delete account
               </button>
             </div>
+            <ProfileWorkspace />
             {message && (
               <p className="form-message" role="status">
                 {message}
