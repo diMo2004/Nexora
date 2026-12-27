@@ -1,5 +1,8 @@
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# The pytest console script does not put the working directory on sys.path.
+# Without this, `from app.main import app` fails during collection.
+pythonpath = ["."]
 
 [tool.ruff]
 line-length = 100

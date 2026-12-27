@@ -66,5 +66,17 @@
   "64": "GEMINI.md",
   "65": ".gemini/skills/graphify/references/extraction-spec.md",
   "66": ".opencode/skills/graphify/references/extraction-spec.md",
-  "67": "__init__.py"
+  "67": "__init__.py",
+  "68": "app.ts",
+  "69": "index.ts",
+  "70": "devDependencies",
+  "71": "dependencies",
+  "72": "oauth.ts",
+  "73": "types.d.ts",
+  "74": "scripts",
+  "75": "App.tsx",
+  "79": "auth.test.ts",
+  "82": "Database and local development",
+  "83": "Development and security checks",
+  "84": "Initial API contracts"
 }

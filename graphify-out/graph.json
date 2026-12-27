@@ -4,27 +4,120 @@
   "graph": {},
   "nodes": [
     {
-      "id": "services_web_src_main_app",
-      "label": "App()",
+      "id": "services_api_src_auth_oauth_identity",
+      "label": "Identity",
       "_callable": true,
+      "_callable_class": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "web/package.json",
+      "community": 72,
+      "community_name": "oauth.ts",
       "file_type": "code",
-      "norm_label": "app()",
-      "source_file": "services/web/src/main.tsx",
+      "norm_label": "identity",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "services_api_src_auth_oauth_provider",
+      "label": "Provider",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "provider",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_api_src_auth_oauth_provideremail",
+      "label": "ProviderEmail",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "provideremail",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_api_src_auth_types_d_sessiondata",
+      "label": "SessionData",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "sessiondata",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_api_src_auth_types_d_user",
+      "label": "User",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "user",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_api_src_types_connect_pg_simple_d_options",
+      "label": "Options",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "options",
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
       "source_location": "L5"
     },
     {
-      "id": "services_api_src_app_createapp",
-      "label": "createApp()",
+      "id": "services_web_src_app_account",
+      "label": "Account",
       "_callable": true,
+      "_callable_class": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
+      "community": 75,
+      "community_name": "App.tsx",
       "file_type": "code",
-      "norm_label": "createapp()",
-      "source_file": "services/api/src/app.ts",
+      "norm_label": "account",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_web_src_app_privacychoices",
+      "label": "PrivacyChoices",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "privacychoices",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "services_web_src_app_providerstate",
+      "label": "ProviderState",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "providerstate",
+      "source_file": "services/web/src/App.tsx",
       "source_location": "L4"
     },
     {
@@ -86,6 +179,198 @@
       "norm_label": "test_health()",
       "source_file": "services/ai/tests/test_health.py",
       "source_location": "L6"
+    },
+    {
+      "id": "services_api_src_app_createapp",
+      "label": "createApp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "createapp()",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L31"
+    },
+    {
+      "id": "services_api_src_app_log",
+      "label": "log()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "log()",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_api_src_auth_middleware_requiresameorigin",
+      "label": "requireSameOrigin()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "requiresameorigin()",
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_api_src_auth_middleware_requireuser",
+      "label": "requireUser()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "requireuser()",
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_api_src_auth_routes_emailtransport",
+      "label": "emailTransport()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "emailtransport()",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L32"
+    },
+    {
+      "id": "services_api_src_auth_routes_publicuser",
+      "label": "publicUser()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "publicuser()",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L28"
+    },
+    {
+      "id": "services_api_src_auth_oauth_configureoauth",
+      "label": "configureOAuth()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "configureoauth()",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L136"
+    },
+    {
+      "id": "services_api_src_auth_oauth_oauthenabled",
+      "label": "oauthEnabled()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "oauthenabled()",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L182"
+    },
+    {
+      "id": "services_api_src_auth_oauth_resolveidentity",
+      "label": "resolveIdentity()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "resolveidentity()",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_api_src_auth_oauth_selectverifiedprovideremail",
+      "label": "selectVerifiedProviderEmail()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "selectverifiedprovideremail()",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "services_api_src_auth_oauth_verifier",
+      "label": "verifier()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "verifier()",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L107"
+    },
+    {
+      "id": "services_web_src_app_app",
+      "label": "App()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "app()",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_web_src_app_app_deleteaccount",
+      "label": "deleteAccount()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "deleteaccount()",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L130"
+    },
+    {
+      "id": "services_web_src_app_app_logout",
+      "label": "logout()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "logout()",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L107"
+    },
+    {
+      "id": "services_web_src_app_app_saveprivacy",
+      "label": "savePrivacy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "saveprivacy()",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L116"
+    },
+    {
+      "id": "services_web_src_app_app_submit",
+      "label": "submit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "submit()",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L49"
     },
     {
       "id": "services_api_eslint_config",
@@ -352,6 +637,17 @@
       "source_location": "L1"
     },
     {
+      "id": "services_web_vitest_config",
+      "label": "vitest.config.ts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "web/package.json",
+      "file_type": "code",
+      "norm_label": "vitest.config.ts",
+      "source_file": "services/web/vitest.config.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "ref_eslint_js",
       "label": "@eslint/js",
       "_origin": "ast",
@@ -572,149 +868,6 @@
       "source_location": "L1"
     },
     {
-      "id": "services_api_package_dependencies",
-      "label": "dependencies",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "dependencies",
-      "source_file": "services/api/package.json",
-      "source_location": "L14"
-    },
-    {
-      "id": "services_api_package_dependencies_cors",
-      "label": "cors",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "cors",
-      "source_file": "services/api/package.json",
-      "source_location": "L15"
-    },
-    {
-      "id": "services_api_package_dependencies_express",
-      "label": "express",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "express",
-      "source_file": "services/api/package.json",
-      "source_location": "L16"
-    },
-    {
-      "id": "services_api_package_dependencies_zod",
-      "label": "zod",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "zod",
-      "source_file": "services/api/package.json",
-      "source_location": "L17"
-    },
-    {
-      "id": "services_api_package_devdependencies",
-      "label": "devDependencies",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "devdependencies",
-      "source_file": "services/api/package.json",
-      "source_location": "L19"
-    },
-    {
-      "id": "services_api_package_devdependencies_eslint",
-      "label": "eslint",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "eslint",
-      "source_file": "services/api/package.json",
-      "source_location": "L23"
-    },
-    {
-      "id": "services_api_package_devdependencies_globals",
-      "label": "globals",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "globals",
-      "source_file": "services/api/package.json",
-      "source_location": "L24"
-    },
-    {
-      "id": "services_api_package_devdependencies_tsx",
-      "label": "tsx",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "tsx",
-      "source_file": "services/api/package.json",
-      "source_location": "L25"
-    },
-    {
-      "id": "services_api_package_devdependencies_types_cors",
-      "label": "@types/cors",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "@types/cors",
-      "source_file": "services/api/package.json",
-      "source_location": "L20"
-    },
-    {
-      "id": "services_api_package_devdependencies_types_express",
-      "label": "@types/express",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "@types/express",
-      "source_file": "services/api/package.json",
-      "source_location": "L21"
-    },
-    {
-      "id": "services_api_package_devdependencies_types_node",
-      "label": "@types/node",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "@types/node",
-      "source_file": "services/api/package.json",
-      "source_location": "L22"
-    },
-    {
-      "id": "services_api_package_devdependencies_typescript",
-      "label": "typescript",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "typescript",
-      "source_file": "services/api/package.json",
-      "source_location": "L26"
-    },
-    {
-      "id": "services_api_package_devdependencies_typescript_eslint",
-      "label": "typescript-eslint",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "typescript-eslint",
-      "source_file": "services/api/package.json",
-      "source_location": "L27"
-    },
-    {
       "id": "services_api_package_name",
       "label": "name",
       "_origin": "ast",
@@ -735,83 +888,6 @@
       "norm_label": "private",
       "source_file": "services/api/package.json",
       "source_location": "L3"
-    },
-    {
-      "id": "services_api_package_scripts",
-      "label": "scripts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "scripts",
-      "source_file": "services/api/package.json",
-      "source_location": "L6"
-    },
-    {
-      "id": "services_api_package_scripts_build",
-      "label": "build",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "build",
-      "source_file": "services/api/package.json",
-      "source_location": "L8"
-    },
-    {
-      "id": "services_api_package_scripts_dev",
-      "label": "dev",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "dev",
-      "source_file": "services/api/package.json",
-      "source_location": "L7"
-    },
-    {
-      "id": "services_api_package_scripts_lint",
-      "label": "lint",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "lint",
-      "source_file": "services/api/package.json",
-      "source_location": "L10"
-    },
-    {
-      "id": "services_api_package_scripts_start",
-      "label": "start",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "start",
-      "source_file": "services/api/package.json",
-      "source_location": "L12"
-    },
-    {
-      "id": "services_api_package_scripts_test",
-      "label": "test",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "test",
-      "source_file": "services/api/package.json",
-      "source_location": "L11"
-    },
-    {
-      "id": "services_api_package_scripts_typecheck",
-      "label": "typecheck",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "typecheck",
-      "source_file": "services/api/package.json",
-      "source_location": "L9"
     },
     {
       "id": "services_api_package_type",
@@ -836,70 +912,26 @@
       "source_location": "L4"
     },
     {
-      "id": "services_api_src_app",
-      "label": "app.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "app.ts",
-      "source_file": "services/api/src/app.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_api_src_index",
-      "label": "index.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "index.ts",
-      "source_file": "services/api/src/index.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "services_api_src_index_port",
-      "label": "port",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "port",
-      "source_file": "services/api/src/index.ts",
-      "source_location": "L4"
-    },
-    {
-      "id": "services_api_test_health_test",
-      "label": "health.test.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "api/package.json",
-      "file_type": "code",
-      "norm_label": "health.test.ts",
-      "source_file": "services/api/test/health.test.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_cors",
-      "label": "cors",
+      "id": "ref_connect_pg_simple",
+      "label": "connect-pg-simple",
       "_origin": "ast",
       "community": 1,
       "community_name": "api/package.json",
       "file_type": "concept",
-      "norm_label": "cors",
+      "norm_label": "connect-pg-simple",
       "source_file": "services/api/package.json",
-      "source_location": "L15"
+      "source_location": "L18"
     },
     {
-      "id": "ref_express",
-      "label": "express",
+      "id": "ref_helmet",
+      "label": "helmet",
       "_origin": "ast",
       "community": 1,
       "community_name": "api/package.json",
       "file_type": "concept",
-      "norm_label": "express",
+      "norm_label": "helmet",
       "source_file": "services/api/package.json",
-      "source_location": "L16"
+      "source_location": "L24"
     },
     {
       "id": "ref_tsx",
@@ -910,7 +942,18 @@
       "file_type": "concept",
       "norm_label": "tsx",
       "source_file": "services/api/package.json",
-      "source_location": "L25"
+      "source_location": "L45"
+    },
+    {
+      "id": "ref_types_bcryptjs",
+      "label": "@types/bcryptjs",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/bcryptjs",
+      "source_file": "services/api/package.json",
+      "source_location": "L33"
     },
     {
       "id": "ref_types_cors",
@@ -921,7 +964,7 @@
       "file_type": "concept",
       "norm_label": "@types/cors",
       "source_file": "services/api/package.json",
-      "source_location": "L20"
+      "source_location": "L34"
     },
     {
       "id": "ref_types_express",
@@ -932,7 +975,18 @@
       "file_type": "concept",
       "norm_label": "@types/express",
       "source_file": "services/api/package.json",
-      "source_location": "L21"
+      "source_location": "L35"
+    },
+    {
+      "id": "ref_types_express_session",
+      "label": "@types/express-session",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/express-session",
+      "source_file": "services/api/package.json",
+      "source_location": "L36"
     },
     {
       "id": "ref_types_node",
@@ -943,18 +997,62 @@
       "file_type": "concept",
       "norm_label": "@types/node",
       "source_file": "services/api/package.json",
-      "source_location": "L22"
+      "source_location": "L38"
     },
     {
-      "id": "ref_zod",
-      "label": "zod",
+      "id": "ref_types_nodemailer",
+      "label": "@types/nodemailer",
       "_origin": "ast",
       "community": 1,
       "community_name": "api/package.json",
       "file_type": "concept",
-      "norm_label": "zod",
+      "norm_label": "@types/nodemailer",
       "source_file": "services/api/package.json",
-      "source_location": "L17"
+      "source_location": "L37"
+    },
+    {
+      "id": "ref_types_passport",
+      "label": "@types/passport",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/passport",
+      "source_file": "services/api/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "ref_types_passport_github2",
+      "label": "@types/passport-github2",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/passport-github2",
+      "source_file": "services/api/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "ref_types_passport_google_oauth20",
+      "label": "@types/passport-google-oauth20",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/passport-google-oauth20",
+      "source_file": "services/api/package.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "ref_types_pg",
+      "label": "@types/pg",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "api/package.json",
+      "file_type": "concept",
+      "norm_label": "@types/pg",
+      "source_file": "services/api/package.json",
+      "source_location": "L42"
     },
     {
       "id": "services_api_package_json_ref_eslint",
@@ -965,7 +1063,7 @@
       "file_type": "concept",
       "norm_label": "eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L23"
+      "source_location": "L43"
     },
     {
       "id": "services_api_package_json_ref_globals",
@@ -976,7 +1074,7 @@
       "file_type": "concept",
       "norm_label": "globals",
       "source_file": "services/api/package.json",
-      "source_location": "L24"
+      "source_location": "L44"
     },
     {
       "id": "services_api_package_json_ref_typescript",
@@ -987,7 +1085,7 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "services/api/package.json",
-      "source_location": "L26"
+      "source_location": "L46"
     },
     {
       "id": "services_api_package_json_ref_typescript_eslint",
@@ -998,7 +1096,7 @@
       "file_type": "concept",
       "norm_label": "typescript-eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L27"
+      "source_location": "L47"
     },
     {
       "id": "services_web_tsconfig_app",
@@ -1108,7 +1206,7 @@
       "file_type": "code",
       "norm_label": "nounusedlocals",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L15"
+      "source_location": "L16"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_nounusedparameters",
@@ -1119,7 +1217,7 @@
       "file_type": "code",
       "norm_label": "nounusedparameters",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L16"
+      "source_location": "L17"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_resolvejsonmodule",
@@ -1152,7 +1250,7 @@
       "file_type": "code",
       "norm_label": "strict",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L14"
+      "source_location": "L15"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_target",
@@ -1164,6 +1262,17 @@
       "norm_label": "target",
       "source_file": "services/web/tsconfig.app.json",
       "source_location": "L3"
+    },
+    {
+      "id": "services_web_tsconfig_app_compileroptions_types",
+      "label": "types",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "compilerOptions",
+      "file_type": "code",
+      "norm_label": "types",
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L14"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_usedefineforclassfields",
@@ -1185,7 +1294,7 @@
       "file_type": "code",
       "norm_label": "include",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L18"
+      "source_location": "L19"
     },
     {
       "id": "design",
@@ -4805,7 +4914,7 @@
       "node_kind": "heading",
       "norm_label": "current limits",
       "source_file": "README.md",
-      "source_location": "L28"
+      "source_location": "L43"
     },
     {
       "id": "readme_local_development",
@@ -6077,6 +6186,292 @@
       "source_location": "L1"
     },
     {
+      "id": "services_api_src_app",
+      "label": "app.ts",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "app.ts",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_app_pgsession",
+      "label": "PgSession",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "pgsession",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_api_src_auth_middleware",
+      "label": "middleware.ts",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "middleware.ts",
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_auth_routes",
+      "label": "auth/routes.ts",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "auth/routes.ts",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_auth_routes_authlimiter",
+      "label": "authLimiter",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "authlimiter",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_api_src_auth_routes_authrouter",
+      "label": "authRouter",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "authrouter",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "services_api_src_auth_routes_credentials",
+      "label": "credentials",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "credentials",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_api_src_auth_routes_dummypasswordhash",
+      "label": "dummyPasswordHash",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "code",
+      "norm_label": "dummypasswordhash",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "ref_cors",
+      "label": "cors",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "concept",
+      "norm_label": "cors",
+      "source_file": "services/api/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "ref_express",
+      "label": "express",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "concept",
+      "norm_label": "express",
+      "source_file": "services/api/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "ref_express_rate_limit",
+      "label": "express-rate-limit",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "concept",
+      "norm_label": "express-rate-limit",
+      "source_file": "services/api/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_nodemailer",
+      "label": "nodemailer",
+      "_origin": "ast",
+      "community": 68,
+      "community_name": "app.ts",
+      "file_type": "concept",
+      "norm_label": "nodemailer",
+      "source_file": "services/api/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_api_scripts_copy_migrations",
+      "label": "copy-migrations.mjs",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "copy-migrations.mjs",
+      "source_file": "services/api/scripts/copy-migrations.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_db_migrate",
+      "label": "migrate.ts",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "migrate.ts",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_db_migrate_migrationdirectory",
+      "label": "migrationDirectory",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "migrationdirectory",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_api_src_db_pool",
+      "label": "pool.ts",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "pool.ts",
+      "source_file": "services/api/src/db/pool.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_db_pool_pool",
+      "label": "pool",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "pool",
+      "source_file": "services/api/src/db/pool.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "services_api_src_env",
+      "label": "env.ts",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "env.ts",
+      "source_file": "services/api/src/env.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_index",
+      "label": "index.ts",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "index.ts",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_index_port",
+      "label": "port",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "port",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L64"
+    },
+    {
+      "id": "services_api_src_index_runtimeschema",
+      "label": "runtimeSchema",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "runtimeschema",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_api_src_me_routes",
+      "label": "me/routes.ts",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "me/routes.ts",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_me_routes_merouter",
+      "label": "meRouter",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "code",
+      "norm_label": "merouter",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "ref_bcryptjs",
+      "label": "bcryptjs",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "concept",
+      "norm_label": "bcryptjs",
+      "source_file": "services/api/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_dotenv",
+      "label": "dotenv",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "concept",
+      "norm_label": "dotenv",
+      "source_file": "services/api/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "ref_zod",
+      "label": "zod",
+      "_origin": "ast",
+      "community": 69,
+      "community_name": "index.ts",
+      "file_type": "concept",
+      "norm_label": "zod",
+      "source_file": "services/api/package.json",
+      "source_location": "L30"
+    },
+    {
       "id": "opencode_skills_graphify_skill",
       "label": ".opencode/skills/graphify/SKILL.md",
       "_origin": "ast",
@@ -6393,6 +6788,622 @@
       "source_location": "L54"
     },
     {
+      "id": "services_api_package_devdependencies",
+      "label": "devDependencies",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "devdependencies",
+      "source_file": "services/api/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "services_api_package_devdependencies_eslint",
+      "label": "eslint",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "eslint",
+      "source_file": "services/api/package.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "services_api_package_devdependencies_globals",
+      "label": "globals",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "globals",
+      "source_file": "services/api/package.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "services_api_package_devdependencies_tsx",
+      "label": "tsx",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "tsx",
+      "source_file": "services/api/package.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_bcryptjs",
+      "label": "@types/bcryptjs",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/bcryptjs",
+      "source_file": "services/api/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_cors",
+      "label": "@types/cors",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/cors",
+      "source_file": "services/api/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_express",
+      "label": "@types/express",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/express",
+      "source_file": "services/api/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_express_session",
+      "label": "@types/express-session",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/express-session",
+      "source_file": "services/api/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_node",
+      "label": "@types/node",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/node",
+      "source_file": "services/api/package.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_nodemailer",
+      "label": "@types/nodemailer",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/nodemailer",
+      "source_file": "services/api/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_passport",
+      "label": "@types/passport",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/passport",
+      "source_file": "services/api/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_passport_github2",
+      "label": "@types/passport-github2",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/passport-github2",
+      "source_file": "services/api/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_passport_google_oauth20",
+      "label": "@types/passport-google-oauth20",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/passport-google-oauth20",
+      "source_file": "services/api/package.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "services_api_package_devdependencies_types_pg",
+      "label": "@types/pg",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@types/pg",
+      "source_file": "services/api/package.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "services_api_package_devdependencies_typescript",
+      "label": "typescript",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "typescript",
+      "source_file": "services/api/package.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "services_api_package_devdependencies_typescript_eslint",
+      "label": "typescript-eslint",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "typescript-eslint",
+      "source_file": "services/api/package.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "services_api_package_dependencies",
+      "label": "dependencies",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "dependencies",
+      "source_file": "services/api/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "services_api_package_dependencies_bcryptjs",
+      "label": "bcryptjs",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "bcryptjs",
+      "source_file": "services/api/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "services_api_package_dependencies_connect_pg_simple",
+      "label": "connect-pg-simple",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "connect-pg-simple",
+      "source_file": "services/api/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_api_package_dependencies_cors",
+      "label": "cors",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "cors",
+      "source_file": "services/api/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "services_api_package_dependencies_dotenv",
+      "label": "dotenv",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "dotenv",
+      "source_file": "services/api/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_api_package_dependencies_express",
+      "label": "express",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "express",
+      "source_file": "services/api/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "services_api_package_dependencies_express_rate_limit",
+      "label": "express-rate-limit",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "express-rate-limit",
+      "source_file": "services/api/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "services_api_package_dependencies_express_session",
+      "label": "express-session",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "express-session",
+      "source_file": "services/api/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "services_api_package_dependencies_helmet",
+      "label": "helmet",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "helmet",
+      "source_file": "services/api/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "services_api_package_dependencies_nodemailer",
+      "label": "nodemailer",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "nodemailer",
+      "source_file": "services/api/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_api_package_dependencies_passport",
+      "label": "passport",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "passport",
+      "source_file": "services/api/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "services_api_package_dependencies_passport_github2",
+      "label": "passport-github2",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "passport-github2",
+      "source_file": "services/api/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "services_api_package_dependencies_passport_google_oauth20",
+      "label": "passport-google-oauth20",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "passport-google-oauth20",
+      "source_file": "services/api/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "services_api_package_dependencies_pg",
+      "label": "pg",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "pg",
+      "source_file": "services/api/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "services_api_package_dependencies_zod",
+      "label": "zod",
+      "_origin": "ast",
+      "community": 71,
+      "community_name": "dependencies",
+      "file_type": "code",
+      "norm_label": "zod",
+      "source_file": "services/api/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "services_api_src_auth_oauth",
+      "label": "oauth.ts",
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "oauth.ts",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_auth_oauth_configuredproviders",
+      "label": "configuredProviders",
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "code",
+      "norm_label": "configuredproviders",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "ref_passport_github2",
+      "label": "passport-github2",
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "concept",
+      "norm_label": "passport-github2",
+      "source_file": "services/api/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "ref_passport_google_oauth20",
+      "label": "passport-google-oauth20",
+      "_origin": "ast",
+      "community": 72,
+      "community_name": "oauth.ts",
+      "file_type": "concept",
+      "norm_label": "passport-google-oauth20",
+      "source_file": "services/api/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "services_api_src_auth_types_d",
+      "label": "types.d.ts",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "types.d.ts",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_auth_types_d_express",
+      "label": "Express",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "express",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "services_api_src_auth_types_d_express_session",
+      "label": "express-session",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "express-session",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "services_api_src_types_connect_pg_simple_d",
+      "label": "connect-pg-simple.d.ts",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "connect-pg-simple.d.ts",
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_src_types_connect_pg_simple_d_connect_pg_simple",
+      "label": "connect-pg-simple",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "code",
+      "norm_label": "connect-pg-simple",
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_express_session",
+      "label": "express-session",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "concept",
+      "norm_label": "express-session",
+      "source_file": "services/api/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "ref_passport",
+      "label": "passport",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "concept",
+      "norm_label": "passport",
+      "source_file": "services/api/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "ref_pg",
+      "label": "pg",
+      "_origin": "ast",
+      "community": 73,
+      "community_name": "types.d.ts",
+      "file_type": "concept",
+      "norm_label": "pg",
+      "source_file": "services/api/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "services_api_package_scripts",
+      "label": "scripts",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "scripts",
+      "source_file": "services/api/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_api_package_scripts_build",
+      "label": "build",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "build",
+      "source_file": "services/api/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "services_api_package_scripts_dev",
+      "label": "dev",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "dev",
+      "source_file": "services/api/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "services_api_package_scripts_lint",
+      "label": "lint",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "lint",
+      "source_file": "services/api/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "services_api_package_scripts_migrate",
+      "label": "migrate",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "migrate",
+      "source_file": "services/api/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "services_api_package_scripts_postbuild",
+      "label": "postbuild",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "postbuild",
+      "source_file": "services/api/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "services_api_package_scripts_start",
+      "label": "start",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "start",
+      "source_file": "services/api/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "services_api_package_scripts_test",
+      "label": "test",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "test",
+      "source_file": "services/api/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "services_api_package_scripts_typecheck",
+      "label": "typecheck",
+      "_origin": "ast",
+      "community": 74,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "typecheck",
+      "source_file": "services/api/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_web_src_app",
+      "label": "App.tsx",
+      "_origin": "ast",
+      "community": 75,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "app.tsx",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_test_auth_test",
+      "label": "auth.test.ts",
+      "_origin": "ast",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "file_type": "code",
+      "norm_label": "auth.test.ts",
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_api_test_auth_test_server",
+      "label": "server",
+      "_origin": "ast",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "file_type": "code",
+      "norm_label": "server",
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_api_test_health_test",
+      "label": "health.test.ts",
+      "_origin": "ast",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "file_type": "code",
+      "norm_label": "health.test.ts",
+      "source_file": "services/api/test/health.test.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "package",
       "label": "package.json",
       "_origin": "ast",
@@ -6412,7 +7423,18 @@
       "file_type": "code",
       "norm_label": "devdependencies",
       "source_file": "package.json",
-      "source_location": "L20"
+      "source_location": "L24"
+    },
+    {
+      "id": "package_devdependencies_playwright_test",
+      "label": "@playwright/test",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "@playwright/test",
+      "source_file": "package.json",
+      "source_location": "L25"
     },
     {
       "id": "package_devdependencies_prettier",
@@ -6423,7 +7445,7 @@
       "file_type": "code",
       "norm_label": "prettier",
       "source_file": "package.json",
-      "source_location": "L21"
+      "source_location": "L26"
     },
     {
       "id": "package_devdependencies_typescript",
@@ -6434,7 +7456,29 @@
       "file_type": "code",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L22"
+      "source_location": "L27"
+    },
+    {
+      "id": "package_engines",
+      "label": "engines",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "engines",
+      "source_file": "package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "package_engines_node",
+      "label": "node",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "node",
+      "source_file": "package.json",
+      "source_location": "L6"
     },
     {
       "id": "package_name",
@@ -6467,7 +7511,7 @@
       "file_type": "code",
       "norm_label": "scripts",
       "source_file": "package.json",
-      "source_location": "L9"
+      "source_location": "L12"
     },
     {
       "id": "package_scripts_build",
@@ -6478,7 +7522,7 @@
       "file_type": "code",
       "norm_label": "build",
       "source_file": "package.json",
-      "source_location": "L12"
+      "source_location": "L15"
     },
     {
       "id": "package_scripts_build_api",
@@ -6489,7 +7533,7 @@
       "file_type": "code",
       "norm_label": "build:api",
       "source_file": "package.json",
-      "source_location": "L14"
+      "source_location": "L17"
     },
     {
       "id": "package_scripts_build_web",
@@ -6500,7 +7544,7 @@
       "file_type": "code",
       "norm_label": "build:web",
       "source_file": "package.json",
-      "source_location": "L13"
+      "source_location": "L16"
     },
     {
       "id": "package_scripts_dev_api",
@@ -6511,7 +7555,7 @@
       "file_type": "code",
       "norm_label": "dev:api",
       "source_file": "package.json",
-      "source_location": "L11"
+      "source_location": "L14"
     },
     {
       "id": "package_scripts_dev_web",
@@ -6522,7 +7566,7 @@
       "file_type": "code",
       "norm_label": "dev:web",
       "source_file": "package.json",
-      "source_location": "L10"
+      "source_location": "L13"
     },
     {
       "id": "package_scripts_format_check",
@@ -6533,7 +7577,7 @@
       "file_type": "code",
       "norm_label": "format:check",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L20"
     },
     {
       "id": "package_scripts_lint",
@@ -6544,7 +7588,7 @@
       "file_type": "code",
       "norm_label": "lint",
       "source_file": "package.json",
-      "source_location": "L16"
+      "source_location": "L19"
     },
     {
       "id": "package_scripts_test",
@@ -6555,7 +7599,18 @@
       "file_type": "code",
       "norm_label": "test",
       "source_file": "package.json",
-      "source_location": "L18"
+      "source_location": "L21"
+    },
+    {
+      "id": "package_scripts_test_e2e",
+      "label": "test:e2e",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "test:e2e",
+      "source_file": "package.json",
+      "source_location": "L22"
     },
     {
       "id": "package_scripts_typecheck",
@@ -6566,7 +7621,7 @@
       "file_type": "code",
       "norm_label": "typecheck",
       "source_file": "package.json",
-      "source_location": "L15"
+      "source_location": "L18"
     },
     {
       "id": "package_version",
@@ -6588,7 +7643,29 @@
       "file_type": "code",
       "norm_label": "workspaces",
       "source_file": "package.json",
-      "source_location": "L5"
+      "source_location": "L8"
+    },
+    {
+      "id": "playwright_config",
+      "label": "playwright.config.ts",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "playwright.config.ts",
+      "source_file": "playwright.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_web_e2e_account_entry_spec",
+      "label": "account-entry.spec.ts",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "code",
+      "norm_label": "account-entry.spec.ts",
+      "source_file": "services/web/e2e/account-entry.spec.ts",
+      "source_location": "L1"
     },
     {
       "id": "package_json_ref_typescript",
@@ -6599,7 +7676,18 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L22"
+      "source_location": "L27"
+    },
+    {
+      "id": "ref_playwright_test",
+      "label": "@playwright/test",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "scripts",
+      "file_type": "concept",
+      "norm_label": "@playwright/test",
+      "source_file": "package.json",
+      "source_location": "L25"
     },
     {
       "id": "ref_prettier",
@@ -6610,7 +7698,235 @@
       "file_type": "concept",
       "norm_label": "prettier",
       "source_file": "package.json",
-      "source_location": "L21"
+      "source_location": "L26"
+    },
+    {
+      "id": "docs_database_and_local_development",
+      "label": "database-and-local-development.md",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "Database and local development",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "database-and-local-development.md",
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_database_and_local_development_database_and_local_development",
+      "label": "Database and local development",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "Database and local development",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "database and local development",
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_database_and_local_development_local_configuration",
+      "label": "Local configuration",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "Database and local development",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "local configuration",
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L3"
+    },
+    {
+      "id": "docs_database_and_local_development_migrations",
+      "label": "Migrations",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "Database and local development",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "migrations",
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L18"
+    },
+    {
+      "id": "docs_database_and_local_development_runtime_and_logging",
+      "label": "Runtime and logging",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "Database and local development",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "runtime and logging",
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L37"
+    },
+    {
+      "id": "docs_development_tooling",
+      "label": "development-tooling.md",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "development-tooling.md",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_development_tooling_ci_and_security_scans",
+      "label": "CI and security scans",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "ci and security scans",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "docs_development_tooling_development_and_security_checks",
+      "label": "Development and security checks",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "development and security checks",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_development_tooling_local_node_commands",
+      "label": "Local Node commands",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "local node commands",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L3"
+    },
+    {
+      "id": "docs_development_tooling_python_commands",
+      "label": "Python commands",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "python commands",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L24"
+    },
+    {
+      "id": "docs_development_tooling_run_the_complete_github_actions_workflow",
+      "label": "Run the complete GitHub Actions workflow",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "run the complete github actions workflow",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L81"
+    },
+    {
+      "id": "docs_development_tooling_update_the_ai_service_virtual_environment",
+      "label": "Update the AI service virtual environment",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "update the ai service virtual environment",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L103"
+    },
+    {
+      "id": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "label": "User-side Phase 1 completion steps",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "user-side phase 1 completion steps",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L79"
+    },
+    {
+      "id": "docs_development_tooling_verify_google_github_oauth_and_password_recovery",
+      "label": "Verify Google/GitHub OAuth and password recovery",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify google/github oauth and password recovery",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L121"
+    },
+    {
+      "id": "docs_development_tooling_verify_production_tls",
+      "label": "Verify production TLS",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Development and security checks",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verify production tls",
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L140"
+    },
+    {
+      "id": "docs_api_contracts",
+      "label": "api-contracts.md",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "Initial API contracts",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "api-contracts.md",
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_api_contracts_authentication",
+      "label": "Authentication",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "Initial API contracts",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "authentication",
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L10"
+    },
+    {
+      "id": "docs_api_contracts_initial_api_contracts",
+      "label": "Initial API contracts",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "Initial API contracts",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "initial api contracts",
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_api_contracts_service_boundaries",
+      "label": "Service boundaries",
+      "_origin": "ast",
+      "community": 84,
+      "community_name": "Initial API contracts",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "service boundaries",
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L33"
     },
     {
       "id": "docs_01_nexora_master_development_checklist",
@@ -6817,6 +8133,18 @@
       "source_location": "L5"
     },
     {
+      "id": "ref_app_js",
+      "label": "ref_app_js",
+      "_origin": "semantic",
+      "community": 0,
+      "community_name": "web/package.json",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_app_js",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "ref_globals",
       "label": "ref_globals",
       "_origin": "semantic",
@@ -6849,42 +8177,6 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "services_web_src_style",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_node_assert",
-      "label": "ref_node_assert",
-      "_origin": "semantic",
-      "community": 1,
-      "community_name": "api/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_node_assert",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_node_test",
-      "label": "ref_node_test",
-      "_origin": "semantic",
-      "community": 1,
-      "community_name": "api/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_node_test",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "ref_node_url",
-      "label": "ref_node_url",
-      "_origin": "semantic",
-      "community": 1,
-      "community_name": "api/package.json",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "ref_node_url",
       "source_file": "",
       "type": "external"
     },
@@ -6935,6 +8227,102 @@
       "norm_label": "fastapi_testclient",
       "source_file": "",
       "type": "external"
+    },
+    {
+      "id": "ref_node_crypto",
+      "label": "ref_node_crypto",
+      "_origin": "semantic",
+      "community": 68,
+      "community_name": "app.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_crypto",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "services_api_src_auth_oauth_passport",
+      "label": "services_api_src_auth_oauth_passport",
+      "_origin": "semantic",
+      "community": 68,
+      "community_name": "app.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "services_api_src_auth_oauth_passport",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_fs",
+      "label": "ref_node_fs",
+      "_origin": "semantic",
+      "community": 69,
+      "community_name": "index.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_fs",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_path",
+      "label": "ref_node_path",
+      "_origin": "semantic",
+      "community": 69,
+      "community_name": "index.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_path",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_url",
+      "label": "ref_node_url",
+      "_origin": "semantic",
+      "community": 69,
+      "community_name": "index.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_url",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_assert",
+      "label": "ref_node_assert",
+      "_origin": "semantic",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_assert",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_net",
+      "label": "ref_node_net",
+      "_origin": "semantic",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_net",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "ref_node_test",
+      "label": "ref_node_test",
+      "_origin": "semantic",
+      "community": 79,
+      "community_name": "auth.test.ts",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "ref_node_test",
+      "source_file": "",
+      "type": "external"
     }
   ],
   "links": [
@@ -6963,6 +8351,114 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_src_app_createapp",
+      "target": "services_api_src_app_log",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app_createapp",
+      "target": "services_api_src_app_pgsession",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app_createapp",
+      "target": "services_api_src_auth_middleware_requiresameorigin",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app_log",
+      "target": "services_api_src_app_log",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth_configureoauth",
+      "target": "services_api_src_auth_oauth_verifier",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L155",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth_verifier",
+      "target": "services_api_src_auth_oauth_selectverifiedprovideremail",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth_verifier",
+      "target": "services_api_src_auth_oauth_resolveidentity",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_publicuser",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_emailtransport",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
       "source": "services_ai_app_main_health",
       "target": "get",
       "relation": "references",
@@ -6976,6 +8472,18 @@
     },
     {
       "source": "package",
+      "target": "ref_playwright_test",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
       "target": "ref_prettier",
       "relation": "imports",
       "_origin": "ast",
@@ -6983,7 +8491,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -6995,36 +8503,12 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
       "source": "services_api_package",
-      "target": "ref_cors",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/api/package.json",
-      "source_location": "L15",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package",
-      "target": "ref_express",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/api/package.json",
-      "source_location": "L16",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package",
-      "target": "ref_zod",
+      "target": "ref_bcryptjs",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7036,7 +8520,31 @@
     },
     {
       "source": "services_api_package",
-      "target": "ref_types_cors",
+      "target": "ref_connect_pg_simple",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_cors",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_dotenv",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7048,7 +8556,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "ref_types_express",
+      "target": "ref_express",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7060,7 +8568,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "ref_types_node",
+      "target": "ref_express_rate_limit",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7072,7 +8580,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "services_api_package_json_ref_eslint",
+      "target": "ref_express_session",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7084,7 +8592,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "services_api_package_json_ref_globals",
+      "target": "ref_helmet",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7096,7 +8604,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "ref_tsx",
+      "target": "ref_nodemailer",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7108,7 +8616,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "services_api_package_json_ref_typescript",
+      "target": "ref_passport",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7120,7 +8628,7 @@
     },
     {
       "source": "services_api_package",
-      "target": "services_api_package_json_ref_typescript_eslint",
+      "target": "ref_passport_github2",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7128,6 +8636,378 @@
       "context": "import",
       "source_file": "services/api/package.json",
       "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_passport_google_oauth20",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_pg",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_zod",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_bcryptjs",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_cors",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_express",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_express_session",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_nodemailer",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_node",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_passport",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_passport_github2",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_passport_google_oauth20",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_types_pg",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_json_ref_eslint",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_json_ref_globals",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_tsx",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_json_ref_typescript",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_json_ref_typescript_eslint",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_oauth_configureoauth",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_oauth_passport",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_me_routes_merouter",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_routes_authrouter",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_middleware_requiresameorigin",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_middleware_requireuser",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_middleware_requiresameorigin",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_oauth_oauthenabled",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_oauth_passport",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -7139,19 +9019,31 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/src/index.ts",
-      "source_location": "L2",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
-      "source": "services_api_test_health_test",
-      "target": "services_api_src_app_createapp",
+      "source": "services_api_src_index",
+      "target": "services_api_src_db_pool_pool",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "import",
-      "source_file": "services/api/test/health.test.ts",
-      "source_location": "L3",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -7407,6 +9299,18 @@
       "weight": 1.0
     },
     {
+      "source": "playwright_config",
+      "target": "ref_playwright_test",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "playwright.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
       "source": "services_ai_app_main",
       "target": "fastapi",
       "relation": "imports_from",
@@ -7479,8 +9383,20 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_scripts_copy_migrations",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/scripts/copy-migrations.mjs",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
       "source": "services_api_src_app",
-      "target": "ref_cors",
+      "target": "services_api_src_env",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7492,6 +9408,78 @@
     },
     {
       "source": "services_api_src_app",
+      "target": "services_api_src_auth_oauth",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_me_routes",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "ref_node_crypto",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "ref_connect_pg_simple",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "ref_cors",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
       "target": "ref_express",
       "relation": "imports_from",
       "_origin": "ast",
@@ -7499,6 +9487,380 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/src/app.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "ref_express_session",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "ref_helmet",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_routes",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_auth_middleware",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_middleware",
+      "target": "ref_express",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L1",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "ref_passport",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "ref_express",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L2",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "ref_passport_google_oauth20",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "ref_passport_github2",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_node_crypto",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_bcryptjs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_express",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_express_rate_limit",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_nodemailer",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "ref_zod",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_middleware",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_oauth",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "ref_express_session",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "ref_passport",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "services_api_src_env",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "ref_node_url",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_pool",
+      "target": "ref_pg",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/db/pool.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_env",
+      "target": "ref_dotenv",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/env.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_env",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/env.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_index",
+      "target": "services_api_src_env",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_index",
+      "target": "ref_zod",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/index.ts",
       "source_location": "L2",
       "weight": 1.0
     },
@@ -7511,7 +9873,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/src/index.ts",
-      "source_location": "L1",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -7523,7 +9885,130 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/src/index.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_index",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "ref_bcryptjs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "ref_express",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/me/routes.ts",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "ref_zod",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "services_api_src_db_pool",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_types_connect_pg_simple_d",
+      "target": "ref_express_session",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L2",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_types_connect_pg_simple_d",
+      "target": "ref_pg",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L3",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_test_auth_test",
+      "target": "ref_node_assert",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_test_auth_test",
+      "target": "ref_node_test",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_test_auth_test",
+      "target": "ref_node_net",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L3",
+      "type_only": true,
       "weight": 1.0
     },
     {
@@ -7551,15 +10036,15 @@
       "weight": 1.0
     },
     {
-      "source": "services_api_test_health_test",
-      "target": "services_api_src_app",
+      "source": "services_web_e2e_account_entry_spec",
+      "target": "ref_playwright_test",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "import",
-      "source_file": "services/api/test/health.test.ts",
-      "source_location": "L3",
+      "source_file": "services/web/e2e/account-entry.spec.ts",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -7623,6 +10108,30 @@
       "weight": 1.0
     },
     {
+      "source": "services_web_src_app",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_test",
+      "target": "ref_testing_library_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/app.test.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
       "source": "services_web_src_app_test",
       "target": "ref_vitest",
       "relation": "imports_from",
@@ -7631,7 +10140,19 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/src/app.test.tsx",
-      "source_location": "L1",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_test",
+      "target": "ref_app_js",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/app.test.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -7660,7 +10181,7 @@
     },
     {
       "source": "services_web_src_main",
-      "target": "services_web_src_style",
+      "target": "ref_app_js",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7668,6 +10189,18 @@
       "context": "import",
       "source_file": "services/web/src/main.tsx",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_main",
+      "target": "services_web_src_style",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/src/main.tsx",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -7684,7 +10217,7 @@
     },
     {
       "source": "services_web_vite_config",
-      "target": "ref_vitest",
+      "target": "ref_vite",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7716,6 +10249,30 @@
       "context": "import",
       "source_file": "services/web/vite.config.ts",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_vitest_config",
+      "target": "ref_vitest",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/vitest.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_vitest_config",
+      "target": "ref_vitejs_plugin_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/vitest.config.ts",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -10557,6 +13114,182 @@
       "weight": 1.0
     },
     {
+      "source": "docs_api_contracts",
+      "target": "docs_api_contracts_initial_api_contracts",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_api_contracts_initial_api_contracts",
+      "target": "docs_api_contracts_authentication",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_api_contracts_initial_api_contracts",
+      "target": "docs_api_contracts_service_boundaries",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/api-contracts.md",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_database_and_local_development",
+      "target": "docs_database_and_local_development_database_and_local_development",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_database_and_local_development_database_and_local_development",
+      "target": "docs_database_and_local_development_migrations",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_database_and_local_development_database_and_local_development",
+      "target": "docs_database_and_local_development_local_configuration",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_database_and_local_development_database_and_local_development",
+      "target": "docs_database_and_local_development_runtime_and_logging",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/database-and-local-development.md",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling",
+      "target": "docs_development_tooling_development_and_security_checks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_development_and_security_checks",
+      "target": "docs_development_tooling_python_commands",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_development_and_security_checks",
+      "target": "docs_development_tooling_local_node_commands",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_development_and_security_checks",
+      "target": "docs_development_tooling_ci_and_security_scans",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_development_and_security_checks",
+      "target": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_update_the_ai_service_virtual_environment",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_verify_google_github_oauth_and_password_recovery",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_verify_production_tls",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_development_tooling_user_side_phase_1_completion_steps",
+      "target": "docs_development_tooling_run_the_complete_github_actions_workflow",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/development-tooling.md",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
       "source": "gemini",
       "target": "gemini_graphify",
       "relation": "contains",
@@ -11779,6 +14512,17 @@
     },
     {
       "source": "package",
+      "target": "package_scripts",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
       "target": "package_name",
       "relation": "contains",
       "_origin": "ast",
@@ -11796,7 +14540,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L20",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -11823,7 +14567,7 @@
     },
     {
       "source": "package",
-      "target": "package_workspaces",
+      "target": "package_engines",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11834,13 +14578,24 @@
     },
     {
       "source": "package",
-      "target": "package_scripts",
+      "target": "package_workspaces",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L9",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_playwright_test",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -11851,7 +14606,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -11862,7 +14617,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "package_engines",
+      "target": "package_engines_node",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -11873,7 +14639,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L10",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -11884,7 +14650,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L11",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -11895,7 +14661,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -11906,7 +14672,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L13",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -11917,7 +14683,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L14",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -11928,7 +14694,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -11939,7 +14705,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -11950,7 +14716,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -11961,7 +14727,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L18",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_test_e2e",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -12005,7 +14782,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L28",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -12049,18 +14826,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package",
-      "target": "services_api_package_devdependencies",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L19",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -12083,6 +14849,17 @@
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_devdependencies",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -12120,13 +14897,46 @@
     },
     {
       "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_bcryptjs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_connect_pg_simple",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
       "target": "services_api_package_dependencies_cors",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L15",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_dotenv",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -12137,7 +14947,95 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L16",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_express_rate_limit",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_express_session",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_helmet",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_nodemailer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_passport",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_passport_github2",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_passport_google_oauth20",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_dependencies",
+      "target": "services_api_package_dependencies_pg",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -12148,7 +15046,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L17",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_bcryptjs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -12159,7 +15068,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L20",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -12170,7 +15079,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L21",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_express_session",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_nodemailer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L37",
       "weight": 1.0
     },
     {
@@ -12181,7 +15112,51 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L22",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_passport",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_passport_github2",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_passport_google_oauth20",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_types_pg",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -12192,7 +15167,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L23",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -12203,7 +15178,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L24",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -12214,7 +15189,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L25",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -12225,7 +15200,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L26",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -12236,12 +15211,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L27",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
       "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_lint",
+      "target": "services_api_package_scripts_typecheck",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12252,7 +15227,7 @@
     },
     {
       "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_test",
+      "target": "services_api_package_scripts_lint",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12263,13 +15238,35 @@
     },
     {
       "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_start",
+      "target": "services_api_package_scripts_test",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_scripts",
+      "target": "services_api_package_scripts_migrate",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_scripts",
+      "target": "services_api_package_scripts_start",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -12296,7 +15293,7 @@
     },
     {
       "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_typecheck",
+      "target": "services_api_package_scripts_postbuild",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12307,13 +15304,266 @@
     },
     {
       "source": "services_api_src_app",
+      "target": "services_api_src_app_pgsession",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
+      "target": "services_api_src_app_log",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app",
       "target": "services_api_src_app_createapp",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/app.ts",
-      "source_location": "L4",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_middleware",
+      "target": "services_api_src_auth_middleware_requiresameorigin",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_middleware",
+      "target": "services_api_src_auth_middleware_requireuser",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/middleware.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_verifier",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_configureoauth",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_provideremail",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_oauthenabled",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_configuredproviders",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_selectverifiedprovideremail",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_resolveidentity",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_provider",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_oauth",
+      "target": "services_api_src_auth_oauth_identity",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/oauth.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_credentials",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_authlimiter",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_dummypasswordhash",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_routes_authrouter",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "services_api_src_auth_types_d_express_session",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "services_api_src_auth_types_d_sessiondata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "services_api_src_auth_types_d_express",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_types_d",
+      "target": "services_api_src_auth_types_d_user",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/auth/types.d.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_migrate",
+      "target": "services_api_src_db_migrate_migrationdirectory",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/db/migrate.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_db_pool",
+      "target": "services_api_src_db_pool_pool",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/db/pool.ts",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -12324,7 +15574,62 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/src/index.ts",
-      "source_location": "L4",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_index",
+      "target": "services_api_src_index_runtimeschema",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/index.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_me_routes",
+      "target": "services_api_src_me_routes_merouter",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/me/routes.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_types_connect_pg_simple_d",
+      "target": "services_api_src_types_connect_pg_simple_d_connect_pg_simple",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_types_connect_pg_simple_d",
+      "target": "services_api_src_types_connect_pg_simple_d_options",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/src/types/connect-pg-simple.d.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_test_auth_test",
+      "target": "services_api_test_auth_test_server",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/test/auth.test.ts",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -12790,14 +16095,91 @@
       "weight": 1.0
     },
     {
-      "source": "services_web_src_main",
-      "target": "services_web_src_main_app",
+      "source": "services_web_src_app",
+      "target": "services_web_src_app_app",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "services/web/src/main.tsx",
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app",
+      "target": "services_web_src_app_account",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app",
+      "target": "services_web_src_app_providerstate",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app",
+      "target": "services_web_src_app_privacychoices",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_app",
+      "target": "services_web_src_app_app_logout",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_app",
+      "target": "services_web_src_app_app_saveprivacy",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_app",
+      "target": "services_web_src_app_app_deleteaccount",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_src_app_app",
+      "target": "services_web_src_app_app_submit",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/src/App.tsx",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -12830,7 +16212,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -12890,7 +16272,7 @@
     },
     {
       "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_strict",
+      "target": "services_web_tsconfig_app_compileroptions_types",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12901,7 +16283,7 @@
     },
     {
       "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_nounusedlocals",
+      "target": "services_web_tsconfig_app_compileroptions_strict",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12912,13 +16294,24 @@
     },
     {
       "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_nounusedparameters",
+      "target": "services_web_tsconfig_app_compileroptions_nounusedlocals",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
       "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_nounusedparameters",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -12999,6 +16392,33 @@
       "weight": 1.0
     },
     {
+      "source": "services_api_test_auth_test",
+      "target": "services_api_src_app",
+      "relation": "dynamic_import",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/test/auth.test.ts"
+    },
+    {
+      "source": "services_api_test_auth_test",
+      "target": "services_api_src_auth_oauth",
+      "relation": "dynamic_import",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/test/auth.test.ts"
+    },
+    {
+      "source": "services_api_test_health_test",
+      "target": "services_api_src_app",
+      "relation": "dynamic_import",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/test/health.test.ts"
+    },
+    {
       "source": "opencode_plugins_graphify_rationale_10",
       "target": "opencode_plugins_graphify",
       "relation": "rationale_for",
@@ -13008,8 +16428,32 @@
       "source_file": ".opencode/plugins/graphify.js",
       "source_location": "L10",
       "weight": 1.0
+    },
+    {
+      "source": "services_api_src_app_createapp",
+      "target": "services_api_src_auth_middleware_requireuser",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "services/api/src/app.ts",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_src_auth_routes",
+      "target": "services_api_src_auth_middleware_requireuser",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "services/api/src/auth/routes.ts",
+      "source_location": "L125",
+      "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "4f3702cff8dbb69af8d68ea6d5fab3cff090e17a"
+  "built_at_commit": "f0c2690851e71def3665f35e17c794d975838c0d"
 }

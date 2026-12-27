@@ -1,9 +1,13 @@
 node_modules/
 dist/
+*.tsbuildinfo
+test-results/
+playwright-report/
 services/ai/.venv/
-services/ai/__pycache__/
-services/ai/.pytest_cache/
-services/ai/.ruff_cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
 .env
 .env.*
 !.env.example

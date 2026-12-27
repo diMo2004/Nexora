@@ -2,6 +2,9 @@
   "name": "nexora",
   "private": true,
   "version": "0.1.0",
+  "engines": {
+    "node": ">=22"
+  },
   "workspaces": [
     "services/web",
     "services/api"
@@ -14,10 +17,12 @@
     "build:api": "npm --workspace @nexora/api run build",
     "typecheck": "npm --workspace @nexora/web run typecheck && npm --workspace @nexora/api run typecheck",
     "lint": "npm --workspace @nexora/web run lint && npm --workspace @nexora/api run lint",
-    "format:check": "prettier --check \"services/**/*.{ts,tsx,js,json,css,html}\" package.json compose.yaml .github/workflows/ci.yml",
-    "test": "npm --workspace @nexora/web run test && npm --workspace @nexora/api run test"
+    "format:check": "prettier --check \"services/**/*.{ts,tsx,js,json,css,html}\" package.json compose.yaml .github/workflows/ci.yml playwright.config.ts",
+    "test": "npm --workspace @nexora/web run test && npm --workspace @nexora/api run test",
+    "test:e2e": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.1",
     "prettier": "3.5.3",
     "typescript": "5.8.3"
   }

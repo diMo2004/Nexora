@@ -1,17 +1,17 @@
-# Graph Report - Nexora  (2026-12-25)
+# Graph Report - Nexora  (2026-12-27)
 
 ## Corpus Check
-- 68 files · ~68,526 words
+- 87 files · ~75,451 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 13 file(s) not represented in the graph (top: (none) 10, .example 1, .css 1)
+- Unclassified: 14 file(s) not represented in the graph (top: (none) 10, .mdc 1, .example 1)
 
 ## Summary
-- 589 nodes · 546 edges · 68 communities (50 shown, 18 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 710 nodes · 724 edges · 80 communities (62 shown, 18 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4f3702cf`
+- Built from commit: `f0c26908`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -83,34 +83,49 @@
 - GEMINI.md
 - .gemini/skills/graphify/references/extraction-spec.md
 - .opencode/skills/graphify/references/extraction-spec.md
+- app.ts
+- index.ts
+- devDependencies
+- dependencies
+- oauth.ts
+- types.d.ts
+- scripts
+- App.tsx
+- auth.test.ts
+- Database and local development
+- Development and security checks
+- Initial API contracts
 
 ## God Nodes (most connected - your core abstractions)
 1. `DESIGN.md --- Nexora Product & System Design` - 22 edges
 2. `AGENTS.md --- Nexora Engineering Instructions` - 21 edges
 3. `Nexora — Product & Technical Bible` - 17 edges
-4. `Nexora — Master Development Checklist` - 16 edges
-5. `compilerOptions` - 15 edges
+4. `compilerOptions` - 16 edges
+5. `Nexora — Master Development Checklist` - 16 edges
 6. `What You Must Do When Invoked` - 12 edges
 7. `What You Must Do When Invoked` - 12 edges
 8. `What You Must Do When Invoked` - 12 edges
 9. `What You Must Do When Invoked` - 12 edges
-10. `/graphify` - 11 edges
+10. `scripts` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `createApp()` --indirect_call--> `requireUser()`  [INFERRED]
+  services/api/src/app.ts → services/api/src/auth/middleware.ts
+- `createApp()` --calls--> `requireSameOrigin()`  [EXTRACTED]
+  services/api/src/app.ts → services/api/src/auth/middleware.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (68 total, 18 thin omitted)
+## Communities (80 total, 18 thin omitted)
 
 ### Community 0 - "web/package.json"
 Cohesion: 0.05
-Nodes (39): @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, jsdom, react, react-dom, tailwindcss (+31 more)
+Nodes (40): ref_app_js, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, ref_globals, jsdom, react, react-dom (+32 more)
 
 ### Community 1 - "api/package.json"
-Cohesion: 0.05
-Nodes (40): cors, express, ref_node_assert, ref_node_test, ref_node_url, tsx, @types/cors, @types/express (+32 more)
+Cohesion: 0.09
+Nodes (21): connect-pg-simple, helmet, tsx, @types/bcryptjs, @types/cors, @types/express, @types/express-session, @types/node (+13 more)
 
 ### Community 2 - "AGENTS.md --- Nexora Engineering Instructions"
 Cohesion: 0.07
@@ -137,16 +152,16 @@ Cohesion: 0.08
 Nodes (25): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Graphify Cloud (hosted), Honesty Rules, Interpreter guard for subcommands (+17 more)
 
 ### Community 8 - "scripts"
-Cohesion: 0.10
-Nodes (19): devDependencies, prettier, typescript, typescript, name, private, scripts, build (+11 more)
+Cohesion: 0.07
+Nodes (24): devDependencies, @playwright/test, prettier, typescript, engines, node, typescript, name (+16 more)
 
 ### Community 9 - "Nexora — Master Development Checklist"
 Cohesion: 0.12
 Nodes (16): Broader roadmap (after core MVP or as separately approved work), Definition of Done for every feature, Explicit MVP exclusions — do not add without a scope decision, Nexora — Master Development Checklist, Phase 0 — Repository and project-context audit, Phase 10 — Deployment and MVP release, Phase 1 — Foundation, authentication, and local development, Phase 2 — Master career profile and provenance (+8 more)
 
 ### Community 10 - "compilerOptions"
-Cohesion: 0.12
-Nodes (16): compilerOptions, allowImportingTsExtensions, isolatedModules, jsx, lib, module, moduleResolution, noEmit (+8 more)
+Cohesion: 0.11
+Nodes (17): compilerOptions, allowImportingTsExtensions, isolatedModules, jsx, lib, module, moduleResolution, noEmit (+9 more)
 
 ### Community 11 - "DESIGN.md --- Nexora Product & System Design"
 Cohesion: 0.14
@@ -304,25 +319,73 @@ Nodes (3): 13. Version control and virtual file organization, Git-inspired model
 Cohesion: 0.67
 Nodes (3): 4. Information architecture, Dashboard, Primary navigation
 
+### Community 68 - "app.ts"
+Cohesion: 0.17
+Nodes (15): cors, express, express-rate-limit, ref_node_crypto, nodemailer, createApp(), log(), PgSession (+7 more)
+
+### Community 69 - "index.ts"
+Cohesion: 0.17
+Nodes (11): bcryptjs, dotenv, ref_node_fs, ref_node_path, ref_node_url, zod, migrationDirectory, pool (+3 more)
+
+### Community 70 - "devDependencies"
+Cohesion: 0.12
+Nodes (16): devDependencies, eslint, globals, tsx, @types/bcryptjs, @types/cors, @types/express, @types/express-session (+8 more)
+
+### Community 71 - "dependencies"
+Cohesion: 0.13
+Nodes (15): dependencies, bcryptjs, connect-pg-simple, cors, dotenv, express, express-rate-limit, express-session (+7 more)
+
+### Community 72 - "oauth.ts"
+Cohesion: 0.21
+Nodes (11): passport-github2, passport-google-oauth20, configuredProviders, configureOAuth(), Identity, oauthEnabled(), Provider, ProviderEmail (+3 more)
+
+### Community 73 - "types.d.ts"
+Cohesion: 0.18
+Nodes (9): express-session, passport, pg, Express, express-session, SessionData, User, connect-pg-simple (+1 more)
+
+### Community 74 - "scripts"
+Cohesion: 0.22
+Nodes (9): scripts, build, dev, lint, migrate, postbuild, start, test (+1 more)
+
+### Community 75 - "App.tsx"
+Cohesion: 0.22
+Nodes (4): Account, App(), PrivacyChoices, ProviderState
+
+### Community 79 - "auth.test.ts"
+Cohesion: 0.40
+Nodes (4): ref_node_assert, ref_node_net, ref_node_test, server
+
+### Community 82 - "Database and local development"
+Cohesion: 0.40
+Nodes (4): Database and local development, Local configuration, Migrations, Runtime and logging
+
+### Community 83 - "Development and security checks"
+Cohesion: 0.20
+Nodes (9): CI and security scans, Development and security checks, Local Node commands, Python commands, Run the complete GitHub Actions workflow, Update the AI service virtual environment, User-side Phase 1 completion steps, Verify Google/GitHub OAuth and password recovery (+1 more)
+
+### Community 84 - "Initial API contracts"
+Cohesion: 0.50
+Nodes (3): Authentication, Initial API contracts, Service boundaries
+
 ## Knowledge Gaps
-- **415 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+410 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 475 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **474 isolated node(s):** `location`, `singleQuote`, `semi`, `name`, `private` (+469 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 542 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `DESIGN.md --- Nexora Product & System Design` connect `DESIGN.md --- Nexora Product & System Design` to `7. Master career profile`, `11. Resume editor and review`, `19. MVP scope`, `6. Agent workspace`, `9. Job description management`, `14. Application screens and navigation`, `13. Version control and virtual file organization`, `4. Information architecture`, `12. Templates and document generation`, `10. Resume tailoring engine`, `15. System architecture`, `5. Visual and interaction design`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
-- **Why does `devDependencies` connect `devDependencies` to `web/package.json`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
-- **Why does `14. Application screens and navigation` connect `14. Application screens and navigation` to `DESIGN.md --- Nexora Product & System Design`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+- **Why does `devDependencies` connect `devDependencies` to `api/package.json`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `dependencies` to `api/package.json`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **What connects `location`, `singleQuote`, `semi` to the rest of the system?**
-  _415 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _474 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `web/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.04902867715078631 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05053191489361702 - nodes in this community are weakly interconnected._
 - **Should `api/package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.048625792811839326 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `AGENTS.md --- Nexora Engineering Instructions` be split into smaller, more focused modules?**
   _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._

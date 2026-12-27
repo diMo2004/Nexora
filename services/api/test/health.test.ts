@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { createApp } from '../src/app.js';
+
+process.env.NODE_ENV = 'test';
+process.env.SESSION_SECRET = 'nexora-test-session-secret-at-least-32';
+const { createApp } = await import('../src/app.js');
 
 describe('GET /health', () => {
   it('returns the API service status', async () => {

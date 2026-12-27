@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | `AGENTS.md` | Present | Read from repository during audit on 2026-12-24; pre-existing working-tree edits preserved. |
 | `DESIGN.md` | Present | Read from repository during audit on 2026-12-24; pre-existing working-tree edits preserved. |
-| Product implementation status | In progress | NX-002/NX-003 scaffold added: web/API/AI service health endpoints, Compose, minimal tests, and CI. Auth, domain features, migrations, and storage remain absent. |
+| Product implementation status | In progress | NX-002/NX-003 foundation and Phase 1 authentication slice added. Web/API/AI services, Compose, PostgreSQL migrations, PostgreSQL-backed sessions, private account workspaces, consent, export/deletion, CI and local tests are present. User confirmed GitHub account linking, Google OAuth, and emailed recovery work locally; deployed TLS and hosted CI/security workflow results remain unverified. |
 | Repository baseline | Verified | Branch `main`; existing user changes in five documentation files and untracked `.agents/`, `.codex/`, `.gemini/`, `.opencode/`, and `GEMINI.md`; Node v24.11.1, npm 11.6.2, Python 3.14.0, Docker 29.8.0 available. |
 
 Do not infer that a feature is implemented because it appears in either document.
@@ -30,9 +30,9 @@ Update `Status`, `Owner/agent`, `Evidence`, and `Last updated` as work progresse
 | ID | Workstream / deliverable | Dependencies | Priority | Status | Acceptance evidence / test reference | Owner/agent | Last updated |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NX-001 | Repository and implementation audit | Existing repository | P0 | Verified | `rg --files`; `git status --short --branch`; tool availability checks on 2026-12-24. Repo contains docs/config only; no application scaffold or runnable checks. Existing changes preserved. | Codex | 2026-12-24 |
-| NX-002 | Local development and service foundation | NX-001 | P0 | Implemented | Added web, Express, and FastAPI health services plus Postgres/Redis Compose config. `docker compose config --quiet` passed. Startup/health acceptance is blocked because Docker Desktop Linux engine is unavailable. | Codex | 2026-12-24 |
-| NX-003 | CI, lint, type-check, test baseline | NX-001 | P0 | Implemented | After `npm install`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, and scoped `npm run format:check` passed locally (2026-12-25). Python pytest passed previously (1 test). GitHub CI has not run. Install reported 16 vulnerabilities; `npm audit` could not fetch advisories (`ENOTFOUND registry.npmjs.org`), so findings remain unassessed and unfixed. | Codex | 2026-12-25 |
-| NX-004 | Authentication and private workspace | NX-002 | P0 | Unknown | Email/password, Google/GitHub flows; authorization tests | | |
+| NX-002 | Local development and service foundation | NX-001 | P0 | Verified | Compose config passed and Docker services started; PostgreSQL migration applied; web and API HTTP smoke returned 200. Host mappings use 5180/3100/55433 because standard ports were unavailable. Redis is running as a service; queue workers are not implemented. | Codex | 2026-12-25 |
+| NX-003 | CI, lint, type-check, test baseline | NX-001 | P0 | Implemented | `npm run typecheck`, `npm run lint`, frontend + API tests (8 total), `npm run format:check`, composite `npm run build` (exit 0), Python 3.12.16 pytest/Ruff in Docker, local Python pytest/Ruff, Playwright smoke, and actionlint passed. OSV-Scanner 2.8.0 reports no issues; Semgrep 1.190.0 reports 0; Gitleaks filesystem scan reports no leaks; Trivy 0.77.0 reports 0 HIGH/CRITICAL. `pyproject.toml` fixes console-script pytest collection. GitHub-hosted jobs/full-history Gitleaks remain pending. | Codex | 2026-12-27 |
+| NX-004 | Authentication and private workspace | NX-002 | P0 | Implemented | PostgreSQL-backed sessions, bcrypt password auth, OAuth strategies with explicit linking, ownership middleware, private workspace migration, recovery tokens, consent/export/deletion routes. Compose smoke verified registration, owned workspace read, consent update, export, and account deletion; user confirmed GitHub account linking, Google OAuth, and emailed password recovery work locally. `npm test` passed. | Codex | 2026-12-27 |
 | NX-005 | Structured master profile schema | NX-002 | P0 | Unknown | Migration, typed records, ownership/provenance tests | | |
 | NX-006 | Manual profile creation and editing | NX-005 | P0 | Unknown | End-to-end create/edit/reload workflow | | |
 | NX-007 | Resume upload and structured extraction | NX-005, storage | P0 | Unknown | Fixture tests; extracted data remains provisional | | |
@@ -53,12 +53,12 @@ Update `Status`, `Owner/agent`, `Evidence`, and `Last updated` as work progresse
 | NX-022 | Durable background tasks and workers | Relevant long-running slices | P1 | Unknown | Retry/idempotency/restart recovery/cancellation tests | | |
 | NX-023 | WebSocket task progress and reconnect | NX-022 | P1 | Unknown | Reconnect fetches authoritative task state | | |
 | NX-024 | Core agent workspace | NX-009, NX-014, NX-017, NX-022 | P1 | Unknown | Conversation, task timeline, context, diff, artifact, task history | | |
-| NX-025 | Privacy, consent, export/deletion | NX-004, storage, AI provider | P0 | Unknown | Consent and per-user isolation tests; deletion/retention evidence | | |
+| NX-025 | Privacy, consent, export/deletion | NX-004, storage, AI provider | P0 | Implemented | Per-user consent update, account export, and password-confirmed account deletion passed against Compose PostgreSQL; temporary synthetic account was deleted. Full retention coverage depends on future storage integration. | Codex | 2026-12-25 |
 | NX-026 | Backup and restore | Database, object storage | P1 | Unknown | Successful restore test and documented procedure | | |
 | NX-027 | End-to-end core journey and regression suite | Core MVP slices | P0 | Unknown | E2E run from profile setup to finalized tailored PDF | | |
 | NX-028 | Production deployment and observability | Core MVP slices | P1 | Unknown | Deployment runbook, monitoring, error tracking, secure config | | |
 | NX-029 | Beta acceptance and release | NX-027, NX-028 | P1 | Unknown | Signed-off acceptance results and known-issues list | | |
-| NX-030 | Developer quality and security toolchain setup | NX-001, NX-002 | P0 | In progress | pytest ran successfully; Ruff and Vitest configured but not installed/run; other scanners remain staged by applicability. See tool table and NX-003 evidence. | Codex | 2026-12-24 |
+| NX-030 | Developer quality and security toolchain setup | NX-001, NX-002 | P0 | Implemented | Vitest, Playwright, Python 3.12.16 pytest 9.0.3, Ruff 0.11.5, Semgrep 1.190.0, Gitleaks 8.30.1 filesystem, Trivy 0.77.0, and OSV-Scanner 2.8.0 checks passed locally. OSV reported no issues; Trivy found zero HIGH/CRITICAL issues after fixes. GitHub full-history Gitleaks and hosted CI remain pending; stepwise guide in `docs/development-tooling.md`. | Codex | 2026-12-27 |
 
 ## Developer tooling setup status
 

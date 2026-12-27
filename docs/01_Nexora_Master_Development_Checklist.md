@@ -28,28 +28,28 @@
 
 ## Phase 1 — Foundation, authentication, and local development
 
-- [ ] Confirm the current stack against `AGENTS.md`: React + TypeScript + Vite + Tailwind; Node.js/Express application API; Python/FastAPI AI/document service; PostgreSQL; Redis-backed background queue when needed; private S3-compatible object storage; Docker Compose.
-- [ ] Confirm the quality toolchain: pytest and Ruff for Python; Vitest for frontend unit/component tests; Playwright for browser E2E; Semgrep for static security analysis; Gitleaks for secret scanning; Trivy for filesystem/configuration/container scanning; OSV-Scanner for dependency vulnerabilities.
-- [ ] Confirm service boundaries and explicit API contracts.
-- [ ] Configure local development using Docker Compose where appropriate.
-- [ ] Configure environment variables and secret handling; no secrets in source control.
-- [ ] Establish database migration workflow.
-- [ ] Establish structured logging and safe error handling.
-- [ ] Establish CI checks for type checking, linting, formatting, and tests.
-- [ ] Add pytest and Ruff when the Python service is introduced; configure test discovery, linting, and formatting commands.
-- [ ] Add Vitest when the TypeScript/React frontend is introduced; configure unit/component test scripts.
-- [ ] Add Semgrep, Gitleaks, and OSV-Scanner to the repository/CI baseline; configure reviewed rules and actionable failure behavior.
-- [ ] Add Playwright when the first browser workflow is available; cover a small critical smoke journey before expanding E2E coverage.
-- [ ] Add Trivy when filesystem/dependency/configuration and container artifacts are present; enable relevant scan types progressively.
-- [ ] Document local commands and CI results for each enabled tool; do not mark a tool configured until its checks run successfully.
-- [ ] Implement individual private workspace/account boundary.
-- [ ] Implement email/password authentication.
-- [ ] Implement Google OAuth and GitHub OAuth, including safe account linking and recovery.
-- [ ] Implement secure sessions/tokens, password hashing, TLS in deployed environments, and authorization middleware.
-- [ ] Enforce authenticated-user ownership checks for every resource and background task.
-- [ ] Add account recovery, data export/deletion foundations, and privacy/consent settings.
+- [x] Confirm the current stack against `AGENTS.md`: React + TypeScript + Vite + Tailwind; Node.js/Express application API; Python/FastAPI AI/document service; PostgreSQL; Redis-backed background queue when needed; private S3-compatible object storage; Docker Compose. (Stack and boundaries are documented; current web/API/AI/PostgreSQL/Redis Compose slice is running. Queue workers and private object storage are recorded as later vertical-slice dependencies, not silently claimed as implemented in Phase 1.)
+- [x] Confirm the quality toolchain: pytest and Ruff for Python; Vitest for frontend unit/component tests; Playwright for browser E2E; Semgrep for static security analysis; Gitleaks for secret scanning; Trivy for filesystem/configuration/container scanning; OSV-Scanner for dependency vulnerabilities. (pytest, Ruff, Vitest, Playwright, Semgrep, Gitleaks, Trivy, and OSV-Scanner all passed local checks on 2026-12-27; GitHub-hosted runs are still pending.)
+- [x] Confirm service boundaries and explicit API contracts. (Recorded in `docs/api-contracts.md`.)
+- [x] Configure local development using Docker Compose where appropriate. (Compose services started; local host mappings use 5180 web, 3100 API, and 55433 PostgreSQL because the standard host ports were unavailable.)
+- [x] Configure environment variables and secret handling; no secrets in source control. (Ignored local `.env`; `.env.example` contains placeholders.)
+- [x] Establish database migration workflow. (Transactional numbered SQL migrations applied at API startup.)
+- [x] Establish structured logging and safe error handling. (API smoke requests emitted structured fields; generic errors avoid request data.)
+- [x] Establish CI checks for type checking, linting, formatting, and tests. (Workflow passes actionlint; every configured command passed locally, including Python 3.12 Docker checks. GitHub-hosted execution remains pending; see `docs/development-tooling.md`.)
+- [x] Add pytest and Ruff when the Python service is introduced; configure test discovery, linting, and formatting commands. (`pythonpath = ["."]` fixes collection for both commands; pytest and Ruff checks passed in the pinned Python 3.12.16 Docker image and in the local virtualenv.)
+- [x] Add Vitest when the TypeScript/React frontend is introduced; configure unit/component test scripts. (Vitest passed.)
+- [x] Add Semgrep, Gitleaks, and OSV-Scanner to the repository/CI baseline; configure reviewed rules and actionable failure behavior. (CI steps configured; local Semgrep 1.190.0, redacted Gitleaks filesystem scan, and OSV-Scanner 2.8.0 passed. Full-history Gitleaks and GitHub-runner execution remain pending.)
+- [x] Add Playwright when the first browser workflow is available; cover a small critical smoke journey before expanding E2E coverage. (Chromium account-entry smoke passed locally.)
+- [x] Add Trivy when filesystem/dependency/configuration and container artifacts are present; enable relevant scan types progressively. (CI scan configured; local Trivy 0.77.0 filesystem vulnerability, misconfiguration, and secret scan reported zero HIGH/CRITICAL findings.)
+- [~] Document local commands and CI results for each enabled tool; do not mark a tool configured until its checks run successfully. (Commands and local results are recorded in `docs/development-tooling.md`; CI and scanner results remain pending.)
+- [x] Implement individual private workspace/account boundary. (Registration creates one owned workspace; authenticated `/me` smoke read succeeded.)
+- [x] Implement email/password authentication. (Registration and password-protected deletion passed in the Compose smoke flow; malformed credentials and session/authorization boundaries pass automated tests.)
+- [x] Implement Google OAuth and GitHub OAuth, including safe account linking and recovery. (GitHub account linking, Google OAuth, and emailed password recovery were confirmed working by the user on 2026-12-27. See the verification procedure in `docs/development-tooling.md`.)
+- [~] Implement secure sessions/tokens, password hashing, TLS in deployed environments, and authorization middleware. (PostgreSQL sessions, bcrypt, origin checks, and authorization are implemented and locally exercised; deployed TLS remains unverified. See the TLS guide in `docs/development-tooling.md`.)
+- [x] Enforce authenticated-user ownership checks for every resource and background task. (All existing private account/workspace endpoints derive identity from the server session and pass ownership through the authenticated principal; no background task resources exist yet in Phase 1.)
+- [x] Add account recovery, data export/deletion foundations, and privacy/consent settings. (Export, deletion, and consent smoke passed; the user confirmed emailed password recovery works on 2026-12-27.)
 
-**Gate:** A user can securely sign in and access only their own private workspace; the development environment and baseline CI work.
+**Gate:** In progress. The local account/workspace flow, Google OAuth, GitHub account linking, emailed password recovery, browser smoke, Python 3.12 checks, and local security scans pass. Deployed TLS and the GitHub-hosted CI/full-history secret scan remain unverified; see `docs/development-tooling.md` for the remaining steps.
 
 ## Phase 2 — Master career profile and provenance
 
