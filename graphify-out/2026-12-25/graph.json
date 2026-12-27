@@ -140,7 +140,7 @@
       "file_type": "code",
       "norm_label": "react",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L18"
     },
     {
       "id": "services_web_package_dependencies_react_dom",
@@ -151,7 +151,7 @@
       "file_type": "code",
       "norm_label": "react-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L19"
     },
     {
       "id": "services_web_package_dependencies_tailwindcss",
@@ -162,7 +162,7 @@
       "file_type": "code",
       "norm_label": "tailwindcss",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L16"
     },
     {
       "id": "services_web_package_dependencies_tailwindcss_vite",
@@ -173,7 +173,7 @@
       "file_type": "code",
       "norm_label": "@tailwindcss/vite",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L14"
     },
     {
       "id": "services_web_package_dependencies_vite",
@@ -184,7 +184,7 @@
       "file_type": "code",
       "norm_label": "vite",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L17"
     },
     {
       "id": "services_web_package_dependencies_vitejs_plugin_react",
@@ -195,7 +195,7 @@
       "file_type": "code",
       "norm_label": "@vitejs/plugin-react",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L15"
     },
     {
       "id": "services_web_package_name",
@@ -360,7 +360,7 @@
       "file_type": "concept",
       "norm_label": "@eslint/js",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L22"
     },
     {
       "id": "ref_eslint_plugin_react_hooks",
@@ -371,7 +371,7 @@
       "file_type": "concept",
       "norm_label": "eslint-plugin-react-hooks",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L26"
     },
     {
       "id": "ref_eslint_plugin_react_refresh",
@@ -382,7 +382,7 @@
       "file_type": "concept",
       "norm_label": "eslint-plugin-react-refresh",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L27"
     },
     {
       "id": "ref_jsdom",
@@ -393,7 +393,7 @@
       "file_type": "concept",
       "norm_label": "jsdom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L32"
     },
     {
       "id": "ref_react",
@@ -404,7 +404,7 @@
       "file_type": "concept",
       "norm_label": "react",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L18"
     },
     {
       "id": "ref_react_dom",
@@ -415,7 +415,7 @@
       "file_type": "concept",
       "norm_label": "react-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L19"
     },
     {
       "id": "ref_tailwindcss",
@@ -426,7 +426,7 @@
       "file_type": "concept",
       "norm_label": "tailwindcss",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L16"
     },
     {
       "id": "ref_tailwindcss_vite",
@@ -437,7 +437,7 @@
       "file_type": "concept",
       "norm_label": "@tailwindcss/vite",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L14"
     },
     {
       "id": "ref_testing_library_jest_dom",
@@ -448,7 +448,7 @@
       "file_type": "concept",
       "norm_label": "@testing-library/jest-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L34"
     },
     {
       "id": "ref_testing_library_react",
@@ -459,7 +459,7 @@
       "file_type": "concept",
       "norm_label": "@testing-library/react",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L33"
     },
     {
       "id": "ref_types_react",
@@ -470,7 +470,7 @@
       "file_type": "concept",
       "norm_label": "@types/react",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L23"
     },
     {
       "id": "ref_types_react_dom",
@@ -481,7 +481,7 @@
       "file_type": "concept",
       "norm_label": "@types/react-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L24"
     },
     {
       "id": "ref_vite",
@@ -492,7 +492,7 @@
       "file_type": "concept",
       "norm_label": "vite",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L17"
     },
     {
       "id": "ref_vitejs_plugin_react",
@@ -503,7 +503,7 @@
       "file_type": "concept",
       "norm_label": "@vitejs/plugin-react",
       "source_file": "services/web/package.json",
-      "source_location": "L13"
+      "source_location": "L15"
     },
     {
       "id": "ref_vitest",
@@ -514,7 +514,7 @@
       "file_type": "concept",
       "norm_label": "vitest",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L31"
     },
     {
       "id": "services_web_package_json_ref_eslint",
@@ -525,7 +525,7 @@
       "file_type": "concept",
       "norm_label": "eslint",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L25"
     },
     {
       "id": "services_web_package_json_ref_globals",
@@ -536,7 +536,7 @@
       "file_type": "concept",
       "norm_label": "globals",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L28"
     },
     {
       "id": "services_web_package_json_ref_typescript",
@@ -547,7 +547,7 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L29"
     },
     {
       "id": "services_web_package_json_ref_typescript_eslint",
@@ -558,7 +558,7 @@
       "file_type": "concept",
       "norm_label": "typescript-eslint",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L30"
     },
     {
       "id": "services_api_package",
@@ -580,7 +580,7 @@
       "file_type": "code",
       "norm_label": "dependencies",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L14"
     },
     {
       "id": "services_api_package_dependencies_cors",
@@ -591,7 +591,7 @@
       "file_type": "code",
       "norm_label": "cors",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L15"
     },
     {
       "id": "services_api_package_dependencies_express",
@@ -602,7 +602,7 @@
       "file_type": "code",
       "norm_label": "express",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L16"
     },
     {
       "id": "services_api_package_dependencies_zod",
@@ -613,7 +613,7 @@
       "file_type": "code",
       "norm_label": "zod",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L17"
     },
     {
       "id": "services_api_package_devdependencies",
@@ -624,7 +624,7 @@
       "file_type": "code",
       "norm_label": "devdependencies",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L19"
     },
     {
       "id": "services_api_package_devdependencies_eslint",
@@ -635,7 +635,7 @@
       "file_type": "code",
       "norm_label": "eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L23"
     },
     {
       "id": "services_api_package_devdependencies_globals",
@@ -646,7 +646,7 @@
       "file_type": "code",
       "norm_label": "globals",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L24"
     },
     {
       "id": "services_api_package_devdependencies_tsx",
@@ -657,7 +657,7 @@
       "file_type": "code",
       "norm_label": "tsx",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L25"
     },
     {
       "id": "services_api_package_devdependencies_types_cors",
@@ -668,7 +668,7 @@
       "file_type": "code",
       "norm_label": "@types/cors",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L20"
     },
     {
       "id": "services_api_package_devdependencies_types_express",
@@ -679,7 +679,7 @@
       "file_type": "code",
       "norm_label": "@types/express",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L21"
     },
     {
       "id": "services_api_package_devdependencies_types_node",
@@ -690,7 +690,7 @@
       "file_type": "code",
       "norm_label": "@types/node",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L22"
     },
     {
       "id": "services_api_package_devdependencies_typescript",
@@ -701,7 +701,7 @@
       "file_type": "code",
       "norm_label": "typescript",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L26"
     },
     {
       "id": "services_api_package_devdependencies_typescript_eslint",
@@ -712,7 +712,7 @@
       "file_type": "code",
       "norm_label": "typescript-eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L27"
     },
     {
       "id": "services_api_package_name",
@@ -756,7 +756,7 @@
       "file_type": "code",
       "norm_label": "build",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L8"
     },
     {
       "id": "services_api_package_scripts_dev",
@@ -767,7 +767,7 @@
       "file_type": "code",
       "norm_label": "dev",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L7"
     },
     {
       "id": "services_api_package_scripts_lint",
@@ -778,7 +778,7 @@
       "file_type": "code",
       "norm_label": "lint",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L10"
     },
     {
       "id": "services_api_package_scripts_start",
@@ -789,7 +789,7 @@
       "file_type": "code",
       "norm_label": "start",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L12"
     },
     {
       "id": "services_api_package_scripts_test",
@@ -800,7 +800,7 @@
       "file_type": "code",
       "norm_label": "test",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L11"
     },
     {
       "id": "services_api_package_scripts_typecheck",
@@ -811,7 +811,7 @@
       "file_type": "code",
       "norm_label": "typecheck",
       "source_file": "services/api/package.json",
-      "source_location": "L6"
+      "source_location": "L9"
     },
     {
       "id": "services_api_package_type",
@@ -888,7 +888,7 @@
       "file_type": "concept",
       "norm_label": "cors",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L15"
     },
     {
       "id": "ref_express",
@@ -899,7 +899,7 @@
       "file_type": "concept",
       "norm_label": "express",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L16"
     },
     {
       "id": "ref_tsx",
@@ -910,7 +910,7 @@
       "file_type": "concept",
       "norm_label": "tsx",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L25"
     },
     {
       "id": "ref_types_cors",
@@ -921,7 +921,7 @@
       "file_type": "concept",
       "norm_label": "@types/cors",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L20"
     },
     {
       "id": "ref_types_express",
@@ -932,7 +932,7 @@
       "file_type": "concept",
       "norm_label": "@types/express",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L21"
     },
     {
       "id": "ref_types_node",
@@ -943,7 +943,7 @@
       "file_type": "concept",
       "norm_label": "@types/node",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L22"
     },
     {
       "id": "ref_zod",
@@ -954,7 +954,7 @@
       "file_type": "concept",
       "norm_label": "zod",
       "source_file": "services/api/package.json",
-      "source_location": "L7"
+      "source_location": "L17"
     },
     {
       "id": "services_api_package_json_ref_eslint",
@@ -965,7 +965,7 @@
       "file_type": "concept",
       "norm_label": "eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L23"
     },
     {
       "id": "services_api_package_json_ref_globals",
@@ -976,7 +976,7 @@
       "file_type": "concept",
       "norm_label": "globals",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L24"
     },
     {
       "id": "services_api_package_json_ref_typescript",
@@ -987,7 +987,7 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L26"
     },
     {
       "id": "services_api_package_json_ref_typescript_eslint",
@@ -998,7 +998,7 @@
       "file_type": "concept",
       "norm_label": "typescript-eslint",
       "source_file": "services/api/package.json",
-      "source_location": "L8"
+      "source_location": "L27"
     },
     {
       "id": "services_web_tsconfig_app",
@@ -1020,7 +1020,7 @@
       "file_type": "code",
       "norm_label": "compileroptions",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L2"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_allowimportingtsextensions",
@@ -1031,7 +1031,7 @@
       "file_type": "code",
       "norm_label": "allowimportingtsextensions",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L9"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_isolatedmodules",
@@ -1042,7 +1042,7 @@
       "file_type": "code",
       "norm_label": "isolatedmodules",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L11"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_jsx",
@@ -1053,7 +1053,7 @@
       "file_type": "code",
       "norm_label": "jsx",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L13"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_lib",
@@ -1064,7 +1064,7 @@
       "file_type": "code",
       "norm_label": "lib",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L5"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_module",
@@ -1075,7 +1075,7 @@
       "file_type": "code",
       "norm_label": "module",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L6"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_moduleresolution",
@@ -1086,7 +1086,7 @@
       "file_type": "code",
       "norm_label": "moduleresolution",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L8"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_noemit",
@@ -1097,7 +1097,7 @@
       "file_type": "code",
       "norm_label": "noemit",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L12"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_nounusedlocals",
@@ -1108,7 +1108,7 @@
       "file_type": "code",
       "norm_label": "nounusedlocals",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L15"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_nounusedparameters",
@@ -1119,7 +1119,7 @@
       "file_type": "code",
       "norm_label": "nounusedparameters",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L16"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_resolvejsonmodule",
@@ -1130,7 +1130,7 @@
       "file_type": "code",
       "norm_label": "resolvejsonmodule",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L10"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_skiplibcheck",
@@ -1141,7 +1141,7 @@
       "file_type": "code",
       "norm_label": "skiplibcheck",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L7"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_strict",
@@ -1152,7 +1152,7 @@
       "file_type": "code",
       "norm_label": "strict",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L14"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_target",
@@ -1163,7 +1163,7 @@
       "file_type": "code",
       "norm_label": "target",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L3"
     },
     {
       "id": "services_web_tsconfig_app_compileroptions_usedefineforclassfields",
@@ -1174,7 +1174,7 @@
       "file_type": "code",
       "norm_label": "usedefineforclassfields",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L4"
     },
     {
       "id": "services_web_tsconfig_app_include",
@@ -1185,7 +1185,7 @@
       "file_type": "code",
       "norm_label": "include",
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1"
+      "source_location": "L18"
     },
     {
       "id": "design",
@@ -1375,7 +1375,7 @@
       "file_type": "code",
       "norm_label": "compileroptions",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L2"
     },
     {
       "id": "services_api_tsconfig_compileroptions_esmoduleinterop",
@@ -1386,7 +1386,7 @@
       "file_type": "code",
       "norm_label": "esmoduleinterop",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L9"
     },
     {
       "id": "services_api_tsconfig_compileroptions_forceconsistentcasinginfilenames",
@@ -1397,7 +1397,7 @@
       "file_type": "code",
       "norm_label": "forceconsistentcasinginfilenames",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L11"
     },
     {
       "id": "services_api_tsconfig_compileroptions_module",
@@ -1408,7 +1408,7 @@
       "file_type": "code",
       "norm_label": "module",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L4"
     },
     {
       "id": "services_api_tsconfig_compileroptions_moduleresolution",
@@ -1419,7 +1419,7 @@
       "file_type": "code",
       "norm_label": "moduleresolution",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L5"
     },
     {
       "id": "services_api_tsconfig_compileroptions_outdir",
@@ -1430,7 +1430,7 @@
       "file_type": "code",
       "norm_label": "outdir",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L6"
     },
     {
       "id": "services_api_tsconfig_compileroptions_rootdir",
@@ -1441,7 +1441,7 @@
       "file_type": "code",
       "norm_label": "rootdir",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L7"
     },
     {
       "id": "services_api_tsconfig_compileroptions_skiplibcheck",
@@ -1452,7 +1452,7 @@
       "file_type": "code",
       "norm_label": "skiplibcheck",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L10"
     },
     {
       "id": "services_api_tsconfig_compileroptions_strict",
@@ -1463,7 +1463,7 @@
       "file_type": "code",
       "norm_label": "strict",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L8"
     },
     {
       "id": "services_api_tsconfig_compileroptions_target",
@@ -1474,7 +1474,7 @@
       "file_type": "code",
       "norm_label": "target",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L3"
     },
     {
       "id": "services_api_tsconfig_include",
@@ -1485,7 +1485,7 @@
       "file_type": "code",
       "norm_label": "include",
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1"
+      "source_location": "L13"
     },
     {
       "id": "services_web_package_devdependencies",
@@ -1496,7 +1496,7 @@
       "file_type": "code",
       "norm_label": "devdependencies",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L21"
     },
     {
       "id": "services_web_package_devdependencies_eslint",
@@ -1507,7 +1507,7 @@
       "file_type": "code",
       "norm_label": "eslint",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L25"
     },
     {
       "id": "services_web_package_devdependencies_eslint_js",
@@ -1518,7 +1518,7 @@
       "file_type": "code",
       "norm_label": "@eslint/js",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L22"
     },
     {
       "id": "services_web_package_devdependencies_eslint_plugin_react_hooks",
@@ -1529,7 +1529,7 @@
       "file_type": "code",
       "norm_label": "eslint-plugin-react-hooks",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L26"
     },
     {
       "id": "services_web_package_devdependencies_eslint_plugin_react_refresh",
@@ -1540,7 +1540,7 @@
       "file_type": "code",
       "norm_label": "eslint-plugin-react-refresh",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L27"
     },
     {
       "id": "services_web_package_devdependencies_globals",
@@ -1551,7 +1551,7 @@
       "file_type": "code",
       "norm_label": "globals",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L28"
     },
     {
       "id": "services_web_package_devdependencies_jsdom",
@@ -1562,7 +1562,7 @@
       "file_type": "code",
       "norm_label": "jsdom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L32"
     },
     {
       "id": "services_web_package_devdependencies_testing_library_jest_dom",
@@ -1573,7 +1573,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/jest-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L34"
     },
     {
       "id": "services_web_package_devdependencies_testing_library_react",
@@ -1584,7 +1584,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/react",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L33"
     },
     {
       "id": "services_web_package_devdependencies_types_react",
@@ -1595,7 +1595,7 @@
       "file_type": "code",
       "norm_label": "@types/react",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L23"
     },
     {
       "id": "services_web_package_devdependencies_types_react_dom",
@@ -1606,7 +1606,7 @@
       "file_type": "code",
       "norm_label": "@types/react-dom",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L24"
     },
     {
       "id": "services_web_package_devdependencies_typescript",
@@ -1617,7 +1617,7 @@
       "file_type": "code",
       "norm_label": "typescript",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L29"
     },
     {
       "id": "services_web_package_devdependencies_typescript_eslint",
@@ -1628,7 +1628,7 @@
       "file_type": "code",
       "norm_label": "typescript-eslint",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L30"
     },
     {
       "id": "services_web_package_devdependencies_vitest",
@@ -1639,7 +1639,7 @@
       "file_type": "code",
       "norm_label": "vitest",
       "source_file": "services/web/package.json",
-      "source_location": "L14"
+      "source_location": "L31"
     },
     {
       "id": "docs_03_nexora_implementation_tracker",
@@ -6412,7 +6412,7 @@
       "file_type": "code",
       "norm_label": "devdependencies",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L20"
     },
     {
       "id": "package_devdependencies_prettier",
@@ -6423,7 +6423,7 @@
       "file_type": "code",
       "norm_label": "prettier",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L21"
     },
     {
       "id": "package_devdependencies_typescript",
@@ -6434,7 +6434,7 @@
       "file_type": "code",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L22"
     },
     {
       "id": "package_name",
@@ -6467,7 +6467,7 @@
       "file_type": "code",
       "norm_label": "scripts",
       "source_file": "package.json",
-      "source_location": "L6"
+      "source_location": "L9"
     },
     {
       "id": "package_scripts_build",
@@ -6478,7 +6478,7 @@
       "file_type": "code",
       "norm_label": "build",
       "source_file": "package.json",
-      "source_location": "L9"
+      "source_location": "L12"
     },
     {
       "id": "package_scripts_build_api",
@@ -6489,7 +6489,7 @@
       "file_type": "code",
       "norm_label": "build:api",
       "source_file": "package.json",
-      "source_location": "L11"
+      "source_location": "L14"
     },
     {
       "id": "package_scripts_build_web",
@@ -6500,7 +6500,7 @@
       "file_type": "code",
       "norm_label": "build:web",
       "source_file": "package.json",
-      "source_location": "L10"
+      "source_location": "L13"
     },
     {
       "id": "package_scripts_dev_api",
@@ -6511,7 +6511,7 @@
       "file_type": "code",
       "norm_label": "dev:api",
       "source_file": "package.json",
-      "source_location": "L8"
+      "source_location": "L11"
     },
     {
       "id": "package_scripts_dev_web",
@@ -6522,7 +6522,7 @@
       "file_type": "code",
       "norm_label": "dev:web",
       "source_file": "package.json",
-      "source_location": "L7"
+      "source_location": "L10"
     },
     {
       "id": "package_scripts_format_check",
@@ -6533,7 +6533,7 @@
       "file_type": "code",
       "norm_label": "format:check",
       "source_file": "package.json",
-      "source_location": "L14"
+      "source_location": "L17"
     },
     {
       "id": "package_scripts_lint",
@@ -6544,7 +6544,7 @@
       "file_type": "code",
       "norm_label": "lint",
       "source_file": "package.json",
-      "source_location": "L13"
+      "source_location": "L16"
     },
     {
       "id": "package_scripts_test",
@@ -6555,7 +6555,7 @@
       "file_type": "code",
       "norm_label": "test",
       "source_file": "package.json",
-      "source_location": "L15"
+      "source_location": "L18"
     },
     {
       "id": "package_scripts_typecheck",
@@ -6566,7 +6566,7 @@
       "file_type": "code",
       "norm_label": "typecheck",
       "source_file": "package.json",
-      "source_location": "L12"
+      "source_location": "L15"
     },
     {
       "id": "package_version",
@@ -6599,7 +6599,7 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L22"
     },
     {
       "id": "ref_prettier",
@@ -6610,7 +6610,7 @@
       "file_type": "concept",
       "norm_label": "prettier",
       "source_file": "package.json",
-      "source_location": "L17"
+      "source_location": "L21"
     },
     {
       "id": "docs_01_nexora_master_development_checklist",
@@ -6976,18 +6976,6 @@
     },
     {
       "source": "package",
-      "target": "package_json_ref_typescript",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "package.json",
-      "source_location": "L17",
-      "weight": 1.0
-    },
-    {
-      "source": "package",
       "target": "ref_prettier",
       "relation": "imports",
       "_origin": "ast",
@@ -6995,7 +6983,19 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_json_ref_typescript",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "package.json",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -7007,7 +7007,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L7",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -7019,7 +7019,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L7",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -7031,19 +7031,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package",
-      "target": "ref_tsx",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -7055,7 +7043,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -7067,7 +7055,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -7079,7 +7067,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -7091,7 +7079,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -7103,7 +7091,19 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "ref_tsx",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/api/package.json",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -7115,7 +7115,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -7127,7 +7127,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -7156,42 +7156,6 @@
     },
     {
       "source": "services_web_package",
-      "target": "ref_react",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_react_dom",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_tailwindcss",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
       "target": "ref_tailwindcss_vite",
       "relation": "imports",
       "_origin": "ast",
@@ -7199,19 +7163,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_vite",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -7223,7 +7175,55 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L13",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_tailwindcss",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_vite",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_react",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_react_dom",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -7235,67 +7235,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_eslint_plugin_react_hooks",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_eslint_plugin_react_refresh",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_jsdom",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_testing_library_jest_dom",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_testing_library_react",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -7307,7 +7247,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -7319,19 +7259,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
-      "target": "ref_vitest",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -7343,7 +7271,31 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_eslint_plugin_react_hooks",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_eslint_plugin_react_refresh",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -7355,7 +7307,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -7367,7 +7319,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -7379,7 +7331,55 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_jsdom",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_testing_library_react",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "ref_testing_library_jest_dom",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "services/web/package.json",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -11779,17 +11779,6 @@
     },
     {
       "source": "package",
-      "target": "package_devdependencies",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L17",
-      "weight": 1.0
-    },
-    {
-      "source": "package",
       "target": "package_name",
       "relation": "contains",
       "_origin": "ast",
@@ -11797,6 +11786,17 @@
       "confidence_score": 1.0,
       "source_file": "package.json",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_devdependencies",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -11840,7 +11840,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L6",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -11851,7 +11851,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -11862,73 +11862,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L17",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_build_web",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_build_api",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L11",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_typecheck",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L12",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_lint",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_format_check",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "package_scripts",
-      "target": "package_scripts_test",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -11939,7 +11873,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L7",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -11950,7 +11884,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L8",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -11961,7 +11895,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
-      "source_location": "L9",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_build_web",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_build_api",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_typecheck",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_lint",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_format_check",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_test",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -12043,6 +12043,28 @@
     },
     {
       "source": "services_api_package",
+      "target": "services_api_package_dependencies",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
+      "target": "services_api_package_devdependencies",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package",
       "target": "services_api_package_name",
       "relation": "contains",
       "_origin": "ast",
@@ -12097,28 +12119,6 @@
       "weight": 1.0
     },
     {
-      "source": "services_api_package",
-      "target": "services_api_package_dependencies",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package",
-      "target": "services_api_package_devdependencies",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
       "source": "services_api_package_dependencies",
       "target": "services_api_package_dependencies_cors",
       "relation": "contains",
@@ -12126,7 +12126,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L7",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -12137,7 +12137,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L7",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -12148,40 +12148,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_devdependencies",
-      "target": "services_api_package_devdependencies_eslint",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_devdependencies",
-      "target": "services_api_package_devdependencies_globals",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_devdependencies",
-      "target": "services_api_package_devdependencies_tsx",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -12192,7 +12159,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -12203,7 +12170,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -12214,7 +12181,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_eslint",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_globals",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_devdependencies",
+      "target": "services_api_package_devdependencies_tsx",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -12225,7 +12225,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L8",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -12236,29 +12236,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_build",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_dev",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L6",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -12269,18 +12247,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_package_scripts",
-      "target": "services_api_package_scripts_start",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/package.json",
-      "source_location": "L6",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -12291,7 +12258,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L6",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_scripts",
+      "target": "services_api_package_scripts_start",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_scripts",
+      "target": "services_api_package_scripts_dev",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_package_scripts",
+      "target": "services_api_package_scripts_build",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/package.json",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -12302,7 +12302,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/package.json",
-      "source_location": "L6",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -12329,90 +12329,24 @@
     },
     {
       "source": "services_api_tsconfig",
-      "target": "services_api_tsconfig_compileroptions",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig",
       "target": "services_api_tsconfig_include",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_esmoduleinterop",
+      "source": "services_api_tsconfig",
+      "target": "services_api_tsconfig_compileroptions",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_forceconsistentcasinginfilenames",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_module",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_moduleresolution",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_outdir",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_rootdir",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -12423,18 +12357,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
       "source": "services_api_tsconfig_compileroptions",
-      "target": "services_api_tsconfig_compileroptions_strict",
+      "target": "services_api_tsconfig_compileroptions_forceconsistentcasinginfilenames",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -12445,7 +12379,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/api/tsconfig.json",
-      "source_location": "L1",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_module",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_moduleresolution",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_outdir",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_rootdir",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_strict",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_api_tsconfig_compileroptions",
+      "target": "services_api_tsconfig_compileroptions_esmoduleinterop",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/api/tsconfig.json",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -12461,17 +12461,6 @@
     },
     {
       "source": "services_web_package",
-      "target": "services_web_package_devdependencies",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package",
       "target": "services_web_package_name",
       "relation": "contains",
       "_origin": "ast",
@@ -12479,6 +12468,17 @@
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package",
+      "target": "services_web_package_devdependencies",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -12527,57 +12527,13 @@
     },
     {
       "source": "services_web_package_dependencies",
-      "target": "services_web_package_dependencies_react",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_dependencies",
-      "target": "services_web_package_dependencies_react_dom",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_dependencies",
-      "target": "services_web_package_dependencies_tailwindcss",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_dependencies",
       "target": "services_web_package_dependencies_tailwindcss_vite",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_dependencies",
-      "target": "services_web_package_dependencies_vite",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -12588,18 +12544,51 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_eslint",
+      "source": "services_web_package_dependencies",
+      "target": "services_web_package_dependencies_tailwindcss",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_dependencies",
+      "target": "services_web_package_dependencies_vite",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_dependencies",
+      "target": "services_web_package_dependencies_react",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_dependencies",
+      "target": "services_web_package_dependencies_react_dom",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -12610,73 +12599,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_eslint_plugin_react_hooks",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_eslint_plugin_react_refresh",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_globals",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_jsdom",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_testing_library_jest_dom",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_package_devdependencies",
-      "target": "services_web_package_devdependencies_testing_library_react",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -12687,7 +12610,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -12698,7 +12621,51 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_eslint",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_eslint_plugin_react_hooks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_eslint_plugin_react_refresh",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_globals",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -12709,7 +12676,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -12720,7 +12687,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -12731,7 +12698,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/package.json",
-      "source_location": "L14",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_jsdom",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_testing_library_react",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_package_devdependencies",
+      "target": "services_web_package_devdependencies_testing_library_jest_dom",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/package.json",
+      "source_location": "L34",
       "weight": 1.0
     },
     {
@@ -12824,123 +12824,24 @@
     },
     {
       "source": "services_web_tsconfig_app",
-      "target": "services_web_tsconfig_app_compileroptions",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app",
       "target": "services_web_tsconfig_app_include",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_allowimportingtsextensions",
+      "source": "services_web_tsconfig_app",
+      "target": "services_web_tsconfig_app_compileroptions",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_isolatedmodules",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_jsx",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_lib",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_module",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_moduleresolution",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_noemit",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_nounusedlocals",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_nounusedparameters",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -12951,18 +12852,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
       "source": "services_web_tsconfig_app_compileroptions",
-      "target": "services_web_tsconfig_app_compileroptions_skiplibcheck",
+      "target": "services_web_tsconfig_app_compileroptions_isolatedmodules",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_noemit",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_jsx",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -12973,7 +12896,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_nounusedlocals",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_nounusedparameters",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -12984,7 +12929,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -12995,7 +12940,62 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "services/web/tsconfig.app.json",
-      "source_location": "L1",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_lib",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_module",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_skiplibcheck",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_moduleresolution",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "services_web_tsconfig_app_compileroptions",
+      "target": "services_web_tsconfig_app_compileroptions_allowimportingtsextensions",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "services/web/tsconfig.app.json",
+      "source_location": "L9",
       "weight": 1.0
     },
     {

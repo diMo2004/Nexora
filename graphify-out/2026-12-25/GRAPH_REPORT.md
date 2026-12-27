@@ -1,9 +1,9 @@
 # Graph Report - Nexora  (2026-12-25)
 
 ## Corpus Check
-- 68 files · ~68,402 words
+- 68 files · ~68,526 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 12 file(s) not represented in the graph (top: (none) 10, .example 1, .css 1)
+- Unclassified: 13 file(s) not represented in the graph (top: (none) 10, .example 1, .css 1)
 
 ## Summary
 - 589 nodes · 546 edges · 68 communities (50 shown, 18 thin omitted)
